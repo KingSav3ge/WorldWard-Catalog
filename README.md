@@ -89,8 +89,8 @@ Continue toward the shared Alpha 4.0 functional gates and World Builder plan.
 
 Current stage: **3.4.3 Pre-Alpha**. Development target: **functional 4.0.0 Alpha**.
 Start with [the Alpha plan](docs/ALPHA_4_0_PLAN.md),
-[owner work order](docs/history/COORDINATOR_WORK_ORDER.md) and
-[continuation](docs/history/CHAT_CONTINUATION.md). All 3.x editions are Pre-Alpha.
+owner work order and
+continuation. All 3.x editions are Pre-Alpha.
 The reviewed start/communication set is already integrated in unified 3.4.3;
 older pending-adoption claims below are dated history, not the current task.
 The new plan does not claim Alpha is implemented or qualified.
@@ -99,38 +99,38 @@ Current coordinated edition: **3.4.3**; previous release: **3.3.3**.
 See [version policy](docs/VERSION_POLICY.md). Earlier baseline tables and execution
 records below retain their original tested development identities.
 
-Current development: [guide](DEVELOPMENT.md) · [chat continuation](docs/history/CHAT_CONTINUATION.md).
+Current development: [guide](DEVELOPMENT.md) · chat continuation.
 
 [Current ordinary communication consumers](catalog/evaluation/current_ordinary_communication_v1/README.md)
 independently check reviewed R00 introductions and the fictional quay contact
 against exact published App and Engine sources. The Engine and Catalog selections
-are explicit overrides of App's earlier pins; [execution and gaps](docs/validation/CURRENT_ORDINARY_VALIDATION.json)
+are explicit overrides of App's earlier pins; execution and gaps
 do not claim an adopted dependency set or Alpha qualification.
 
 [Alpha candidate contexts and communication evaluation](catalog/evaluation/alpha_contexts_v1/README.md)
 records two provisional campaign contexts, source/rule gaps and independent 3.4.3
 bridge checks. Their original Engine selection exposes no ordinary channels;
-neither candidate is qualified for Alpha. [Executed evidence](docs/validation/ALPHA_CONTEXT_VALIDATION.json)
+neither candidate is qualified for Alpha. Executed evidence
 separates actual results from remaining owner dependencies.
 
 [Partial multi-session journey evaluation](catalog/evaluation/alpha_journeys_v1/README.md)
 adds actual reviewed fictional quay-contact and R00 journeys at a newer Engine
 candidate and the current selected App. App still pins the earlier Engine;
-candidate testing does not change that pin. [Executed evidence](docs/validation/ALPHA_JOURNEY_VALIDATION.json)
+candidate testing does not change that pin. Executed evidence
 records restart, retry, identical-byte restore and outstanding Alpha gaps.
 
 [Player-start requirements and baseline diagnostics](catalog/evaluation/player_starts_v1/README.md)
 separate verified historical references, eligible characters, explicit limited
 modes and actual executable slices. The John/1415 requirements retain source and
 actor-access gaps; the working fictional new-character and R00 loops are tested
-separately. [Evidence](docs/validation/PLAYER_START_VALIDATION.json) identifies pending Engine/App
+separately. Evidence identifies pending Engine/App
 readiness and civil-date work. A verified snapshot alone does not establish a
 playable existing-person start.
 
 [Published Engine start-context qualification](catalog/evaluation/start_context_v1/README.md)
 adds the optional sourced Henry observation separately from default Henry, held
 John, new-character modes and R00. It preserves source uncertainty, received
-civil-day precision and actual local elapsed results. [Evidence](docs/validation/START_CONTEXT_VALIDATION.json)
+civil-day precision and actual local elapsed results. Evidence
 separates executed Engine consumers from pending adopted-App acceptance.
 
 Independent campaign catalogue data and design source for [IRGS](https://github.com/KingSav3ge/WorldWard). The App viewer remains in [IRGS-APP-WEB](https://github.com/KingSav3ge/WORLDWARD-APP-WEB); technical content libraries, profiles, campaign canon and initializers remain in [IRGS-Engine](https://github.com/KingSav3ge/Fulcrum-Engine).
@@ -192,7 +192,7 @@ mapping to Engine/App. The original 325-variant Rise compatibility pack remains
 byte-identical under its separate identity. Reference rendering makes no provider
 request and retains exact committed receipts. Catalog supplies content and a
 reference validator/formatter; Engine owns its runtime implementation and App
-owns the integration layer. See [validation](docs/validation/RESPONSE_DEPOT_VALIDATION.json) for
+owns the integration layer. See validation for
 executed checks. The qualified Engine/App set now consumes the depot through
 its owned layers; measured production token savings remain separate.
 
@@ -202,20 +202,20 @@ The non-Rise case selects the existing optional fictional quay opening in the
 1415 campaign; it adds no campaign rules or playable starts. Nine reference
 cases cover actual outcomes and elapsed spans, unsuccessful attempts, conserved
 delivery and recovery. Exact dependencies and fresh test scope are recorded in
-[shared validation](docs/validation/SHARED_RESPONSE_VALIDATION.json). The depot content remains
+shared validation. The depot content remains
 unchanged; consumer adoption and measured savings are reported separately.
 
 The [integrated-pair follow-up](catalog/evaluation/integrated_responses_v1/README.md)
 adds native App HTTP `local_responses` and saved `presentation` qualification for
 the already integrated Engine/App pair. It preserves the original fixture and
-consumer declarations. [Fresh evidence](docs/validation/INTEGRATED_RESPONSE_VALIDATION.json)
+consumer declarations. Fresh evidence
 records outcome, draft, restart/retry/restore, failed-save and source-fallback
 checks. Historical consumer selections retain their original scope.
 
 [Development interoperability](catalog/evaluation/development_interop_v1/README.md)
 checks the pulled Engine/App heads and App's pinned Engine separately from
 Catalog. It includes native responses and received observation/work phases with
-zero routine inference. [Current evidence](docs/validation/DEVELOPMENT_INTEROP_VALIDATION.json)
+zero routine inference. Current evidence
 records the exact sources and unchanged App pointers; compatibility tests alone
 do not adopt a dependency update or approve joined publication.
 
@@ -223,6 +223,6 @@ do not adopt a dependency update or approve joined publication.
 now covers App's adopted Engine-selected starts and continuations for actual
 non-Rise observation and Rise work. It preserves complete phase receipts, zero
 routine API calls and explicit acceptance through save failure, restart, retry
-and restore. [Fresh evidence](docs/validation/PHASE_RESPONSE_VALIDATION.json) records the exact
+and restore. Fresh evidence records the exact
 pinned Engine/App pair and Catalog candidate. Communication/source controls and
 coordinator joined qualification remain separate dependencies.

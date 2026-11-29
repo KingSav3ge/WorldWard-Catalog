@@ -33,7 +33,7 @@ class AlphaCommunicationConsumers(unittest.TestCase):
         for component, commit in (('Engine', consumers['engine_commit']), ('Catalog', consumers['app_catalog_pin'])):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip() != commit:
                 raise RuntimeError('App dependency mismatch')
-        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
+        engine, app = component_dir(Path(ENGINE).resolve(), 'FulcrumEngine'), component_dir(Path(APP).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(base.CATALOG)
         sys.path[:0] = [str(app / 'tests'), str(app), str(engine / 'runtime')]
         for name in ('server', 'rise_campaigns', 'gameplay_views', 'local_presentation', 'app_communication_fixtures',
@@ -110,7 +110,7 @@ class AlphaCommunicationConsumers(unittest.TestCase):
             'runtime/settlement_runtime.py': '77703de381e8b4e8724d9fdde4b502b50da9bb3f8948f03cf4da3f0e87c9915b',
         }
         for name, sha in expected.items():
-            self.assertEqual(hashlib.sha256((Path(ENGINE) / 'fulcrum' / name).read_bytes()).hexdigest(), sha)
+            self.assertEqual(hashlib.sha256((component_dir(Path(ENGINE), 'FulcrumEngine') / name).read_bytes()).hexdigest(), sha)
 
     def test_selected_fixture_speech_preserves_testimony_acceptance_and_recovery(self):
         key = self.app_communication_fixtures.install(self.store)['quay']

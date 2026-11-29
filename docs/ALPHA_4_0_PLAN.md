@@ -86,7 +86,7 @@ No Alpha gate is qualified by this instruction update.
 ## Mandatory Alpha gates
 
 All gates below must be independently qualified against the same compatible
-release candidate. The companion [acceptance register](validation/ALPHA_4_0_ACCEPTANCE.json)
+release candidate. The companion acceptance register
 records planned requirements and starts with every gate not qualified.
 Implementation evidence may be partial without implying product acceptance.
 

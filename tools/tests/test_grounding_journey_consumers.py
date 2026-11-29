@@ -31,8 +31,8 @@ class AdoptedJourneyConsumers(prior.AlphaJourneyConsumers):
         for name, sha in (('Engine', selected.ENGINE_SHA), ('Catalog', selected.CATALOG_PIN)):
             if subprocess.check_output(['git', '-C', selected.APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != sha:
                 raise RuntimeError('Unexpected App gitlink')
-        engine = component_dir(Path(selected.ENGINE).resolve(), 'fulcrum')
-        app = component_dir(Path(selected.APP).resolve(), 'app')
+        engine = component_dir(Path(selected.ENGINE).resolve(), 'FulcrumEngine')
+        app = component_dir(Path(selected.APP).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(prior.alpha.base.CATALOG)
         sys.path[:0] = [str(app / 'tests'), str(app), str(engine / 'runtime')]
         for name in ('server', 'rise_campaigns', 'gameplay_views', 'local_presentation', 'app_communication_fixtures',
