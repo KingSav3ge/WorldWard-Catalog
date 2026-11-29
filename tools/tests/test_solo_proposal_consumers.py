@@ -64,8 +64,8 @@ class ProposalConsumerTests(unittest.TestCase):
                 raise RuntimeError('Unselected proposal consumer commit: ' + kind)
             if subprocess.check_output(['git', '-C', root, 'status', '--porcelain', '--untracked-files=no'], text=True).strip():
                 raise RuntimeError('Proposal qualification requires unedited dependency sources')
-        engine = component_dir(Path(ENGINE).resolve(), 'fulcrum')
-        app = component_dir(Path(APP).resolve(), 'app')
+        engine = component_dir(Path(ENGINE).resolve(), 'FulcrumEngine')
+        app = component_dir(Path(APP).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(CATALOG)
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         import server

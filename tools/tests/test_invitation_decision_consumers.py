@@ -52,7 +52,7 @@ class InvitationDecisionConsumers(previous.AdoptedConsequencesConsumers):
         for component in ('Engine', 'Catalog'):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip() != expected_selection['app_' + component.lower() + '_pin']:
                 raise RuntimeError('Wrong App committed pin')
-        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
+        engine, app = component_dir(Path(ENGINE).resolve(), 'FulcrumEngine'), component_dir(Path(APP).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(ROOT)
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name, source in [('server', app), ('solo_provider', engine), ('openai_proposals', engine),

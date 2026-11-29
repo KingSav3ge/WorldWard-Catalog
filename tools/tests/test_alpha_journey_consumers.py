@@ -32,7 +32,7 @@ class AlphaJourneyConsumers(alpha.AlphaCommunicationConsumers):
         for name, sha in (('Engine', contract['app_engine_pin']), ('Catalog', contract['app_catalog_pin'])):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != sha:
                 raise RuntimeError('Unexpected committed App pin')
-        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
+        engine, app = component_dir(Path(ENGINE).resolve(), 'FulcrumEngine'), component_dir(Path(APP).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(alpha.base.CATALOG)
         sys.path[:0] = [str(app / 'tests'), str(app), str(engine / 'runtime')]
         for name in ('server', 'rise_campaigns', 'gameplay_views', 'local_presentation', 'app_communication_fixtures',

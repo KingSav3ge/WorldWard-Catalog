@@ -33,7 +33,7 @@ class GroundingOrdinaryConsumers(current.CurrentOrdinaryConsumers):
         for name, sha in (('Engine', ENGINE_SHA), ('Catalog', CATALOG_PIN)):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != sha:
                 raise RuntimeError('Unexpected committed App gitlink')
-        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
+        engine, app = component_dir(Path(ENGINE).resolve(), 'FulcrumEngine'), component_dir(Path(APP).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(current.ROOT / 'catalog')
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name, source in [('server', app), ('solo_provider', engine), ('openai_proposals', engine),

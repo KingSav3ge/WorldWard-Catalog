@@ -37,7 +37,7 @@ class CurrentOrdinaryConsumers(unittest.TestCase):
         for name, sha in PINS.items():
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != sha:
                 raise RuntimeError('App committed pin changed')
-        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
+        engine, app = component_dir(Path(ENGINE).resolve(), 'FulcrumEngine'), component_dir(Path(APP).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'] = str(engine)
         os.environ['IRGS_CATALOG_ROOT'] = str(ROOT / 'catalog')
         sys.path[:0] = [str(app), str(engine / 'runtime')]

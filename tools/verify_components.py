@@ -21,12 +21,12 @@ def verify(component):
     if component == 'engine':
         core = ROOT / 'fulcrum'
     else:
-        sys.path.insert(0, str(ROOT / 'app'))
+        sys.path.insert(0, str(ROOT / 'WorldWard'))
         from engine_paths import ENGINE_ROOT
         core = ENGINE_ROOT
     checks = {'engine': json.loads(run([sys.executable, '-B', str(core / 'runtime/irgs.py'), 'verify']))}
     if component == 'app':
-        checks['app'] = json.loads(run([sys.executable, '-B', str(ROOT / 'app/app_integrity.py')]))
+        checks['app'] = json.loads(run([sys.executable, '-B', str(ROOT / 'WorldWard/app_integrity.py')]))
         from catalog_paths import CATALOG_ROOT, verify_catalog
         checks['catalog'] = verify_catalog()
         if (ROOT / '.gitmodules').exists():

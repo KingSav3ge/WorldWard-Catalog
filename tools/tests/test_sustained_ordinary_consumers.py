@@ -36,9 +36,9 @@ import sys
 from unittest.mock import patch
 from _layout import component_dir  # noqa: E402
 app, engine, catalog, folder, ready = map(Path, sys.argv[1:])
-os.environ['IRGS_ENGINE_ROOT'] = str(component_dir(engine, 'fulcrum'))
+os.environ['IRGS_ENGINE_ROOT'] = str(component_dir(engine, 'FulcrumEngine'))
 os.environ['IRGS_CATALOG_ROOT'] = str(component_dir(catalog, 'catalog'))
-sys.path[:0] = [str(component_dir(app, 'app')), str(component_dir(engine, 'fulcrum') / 'runtime')]
+sys.path[:0] = [str(component_dir(app, 'WorldWard')), str(component_dir(engine, 'FulcrumEngine') / 'runtime')]
 imported = {}
 for name, source in [('server', app), ('intent_bridge', app), ('rise_campaigns', app),
                      ('core_world', engine), ('solo_provider', engine), ('openai_proposals', engine),
@@ -150,9 +150,9 @@ class SustainedOrdinaryConsumers(unittest.TestCase):
         cls.oracle = json.loads((FIXTURE / 'evaluator_only/expectations.json').read_text(encoding='utf-8'))
         if cls.oracle['classification'] != 'evaluator-only' or cls.oracle['marker'] in json.dumps(cls.inputs):
             raise RuntimeError('Actor/evaluator separation failed')
-        os.environ['IRGS_ENGINE_ROOT'] = str(component_dir(cls.sources['engine'], 'fulcrum'))
+        os.environ['IRGS_ENGINE_ROOT'] = str(component_dir(cls.sources['engine'], 'FulcrumEngine'))
         os.environ['IRGS_CATALOG_ROOT'] = str(ROOT / 'catalog')
-        engine = component_dir(cls.sources['engine'], 'fulcrum') / 'runtime'
+        engine = component_dir(cls.sources['engine'], 'FulcrumEngine') / 'runtime'
         sys.path.insert(0, str(engine))
         cls.evaluator_imports = {}
         for name in ('core_world', 'offline_responses'):

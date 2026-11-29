@@ -36,7 +36,7 @@ class SharedResponseConsumerTests(unittest.TestCase):
         for component, expected in [('Engine', consumers['engine_commit']), ('Catalog', consumers['app_catalog_pin'])]:
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip() != expected:
                 raise RuntimeError('Unexpected committed App dependency pin')
-        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
+        engine, app = component_dir(Path(ENGINE).resolve(), 'FulcrumEngine'), component_dir(Path(APP).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(CATALOG)
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         import server

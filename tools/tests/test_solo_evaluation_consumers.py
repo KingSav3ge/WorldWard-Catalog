@@ -34,8 +34,8 @@ class SoloConsumerTests(unittest.TestCase):
                 raise RuntimeError('Consumer source does not match fixture dependency: ' + kind)
             if subprocess.check_output(['git', '-C', root, 'status', '--porcelain', '--untracked-files=no'], text=True).strip():
                 raise RuntimeError('Consumer qualification requires unedited dependency sources')
-        engine = component_dir(Path(ENGINE_SOURCE).resolve(), 'fulcrum')
-        app = component_dir(Path(APP_SOURCE).resolve(), 'app')
+        engine = component_dir(Path(ENGINE_SOURCE).resolve(), 'FulcrumEngine')
+        app = component_dir(Path(APP_SOURCE).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'] = str(engine)
         os.environ['IRGS_CATALOG_ROOT'] = str(CATALOG)
         sys.path[:0] = [str(app), str(engine / 'runtime')]

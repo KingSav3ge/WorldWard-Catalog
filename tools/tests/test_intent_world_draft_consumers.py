@@ -42,7 +42,7 @@ class CandidateIntentWorldConsumers(current.CurrentOrdinaryConsumers):
         for component, sha in APP_PINS.items():
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip() != sha:
                 raise RuntimeError('Unexpected App committed pin')
-        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
+        engine, app = component_dir(Path(ENGINE).resolve(), 'FulcrumEngine'), component_dir(Path(APP).resolve(), 'WorldWard')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(current.ROOT / 'catalog')
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name, root in [('server', app), ('solo_provider', engine), ('openai_proposals', engine),
