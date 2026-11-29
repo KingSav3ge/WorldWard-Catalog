@@ -19,7 +19,7 @@ for name in ('response_depot_compatibility', 'integrated_response_compatibility'
              'grounding_quality', 'world_authoring_examples', 'intent_world_draft_evaluation',
              'adopted_consequences_evaluation'):
     sys.modules[name] = types.ModuleType(name)  # Must never supply Catalog code.
-path = Path(sys.argv[1]) / 'IRGS_Catalog/verify_catalog.py'
+path = Path(sys.argv[1]) / 'catalog/verify_catalog.py'
 spec = importlib.util.spec_from_file_location('isolated_catalog', path)
 module = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(module)

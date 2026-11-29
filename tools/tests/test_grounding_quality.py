@@ -5,7 +5,7 @@ import sys
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
-sys.path.insert(0, str(ROOT / 'IRGS_Catalog'))
+sys.path.insert(0, str(ROOT / 'catalog'))
 import grounding_quality as rubric
 import world_authoring_examples as worlds
 
@@ -60,7 +60,7 @@ class GroundingQualityTests(unittest.TestCase):
             rubric.assess_review({key: value for key, value in judgments.items() if key != 'hidden_information'})
 
     def test_fixture_separation_and_unmet_journey_requirements(self):
-        result = rubric.validate_fixture(ROOT / 'IRGS_Catalog')
+        result = rubric.validate_fixture(ROOT / 'catalog')
         self.assertEqual(result['cases'], 2)
         self.assertFalse(result['alpha_qualified'])
         self.assertFalse(result['semantic_inference_performed'])
@@ -69,7 +69,7 @@ class GroundingQualityTests(unittest.TestCase):
 class WorldAuthoringExamplesTests(unittest.TestCase):
     def test_two_original_families_are_requirements_only(self):
         examples = worlds.load()
-        result = worlds.validate_fixture(ROOT / 'IRGS_Catalog')
+        result = worlds.validate_fixture(ROOT / 'catalog')
         self.assertEqual({x['family'] for x in examples['examples']}, {'personal-adventure', 'settlement'})
         self.assertFalse(result['engine_validation_performed'])
         self.assertFalse(result['world_creation_performed'])

@@ -7,7 +7,7 @@ import sys
 import tempfile
 import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'IRGS_Catalog'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'catalog'))
 import solo_evaluation as evaluation
 
 

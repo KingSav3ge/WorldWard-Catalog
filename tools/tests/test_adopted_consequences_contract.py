@@ -7,7 +7,7 @@ import sys
 import tempfile
 import unittest
 
-ROOT = Path(__file__).resolve().parents[2] / 'IRGS_Catalog'
+ROOT = Path(__file__).resolve().parents[2] / 'catalog'
 sys.path.insert(0, str(ROOT))
 import adopted_consequences_evaluation as evaluation
 

@@ -37,7 +37,7 @@ Preserve one authoritative Core, nine K owners and the existing six Directors, a
 
 The current CHAT_CONTINUATION.md and COORDINATOR_WORK_ORDER.md supersede older task ordering below. Dated evidence retains its original scope.
 
-[Independent 3.4.6 consequence and draft evaluation](IRGS_Catalog/evaluation/adopted_consequences_v1/README.md)
+[Independent 3.4.6 consequence and draft evaluation](catalog/evaluation/adopted_consequences_v1/README.md)
 records exact selected sources and remaining gameplay/authoring requirements.
 
 ## Current 3.4.6 direction — 29 October 2026
@@ -52,11 +52,11 @@ Preserve one authoritative Core, the existing nine K owners and six Directors, a
 
 The current CHAT_CONTINUATION.md and COORDINATOR_WORK_ORDER.md supersede older task ordering below. Dated evidence retains its original scope.
 
-The [working brand architecture](BRAND_ARCHITECTURE.md) records the user's
+The [working brand architecture](docs/BRAND_ARCHITECTURE.md) records the user's
 leading studio, platform and engine names subject to clearance. IRGS remains the
 internal initiative; Catalog/Atlas naming remains open.
 
-The [candidate intent and R00 world-draft evaluation](IRGS_Catalog/evaluation/intent_world_draft_v1/README.md)
+The [candidate intent and R00 world-draft evaluation](catalog/evaluation/intent_world_draft_v1/README.md)
 independently checks the newly published bounded Engine contract and App intent
 journeys against exact selected sources; the App still pins earlier components.
 
@@ -88,59 +88,59 @@ Every later unified main push increments the edition; next is 3.4.5 Pre-Alpha.
 Continue toward the shared Alpha 4.0 functional gates and World Builder plan.
 
 Current stage: **3.4.3 Pre-Alpha**. Development target: **functional 4.0.0 Alpha**.
-Start with [the Alpha plan](ALPHA_4_0_PLAN.md),
-[owner work order](COORDINATOR_WORK_ORDER.md) and
-[continuation](CHAT_CONTINUATION.md). All 3.x editions are Pre-Alpha.
+Start with [the Alpha plan](docs/ALPHA_4_0_PLAN.md),
+[owner work order](docs/history/COORDINATOR_WORK_ORDER.md) and
+[continuation](docs/history/CHAT_CONTINUATION.md). All 3.x editions are Pre-Alpha.
 The reviewed start/communication set is already integrated in unified 3.4.3;
 older pending-adoption claims below are dated history, not the current task.
 The new plan does not claim Alpha is implemented or qualified.
 
 Current coordinated edition: **3.4.3**; previous release: **3.3.3**.
-See [version policy](VERSION_POLICY.md). Earlier baseline tables and execution
+See [version policy](docs/VERSION_POLICY.md). Earlier baseline tables and execution
 records below retain their original tested development identities.
 
-Current development: [guide](DEVELOPMENT.md) · [chat continuation](CHAT_CONTINUATION.md).
+Current development: [guide](DEVELOPMENT.md) · [chat continuation](docs/history/CHAT_CONTINUATION.md).
 
-[Current ordinary communication consumers](IRGS_Catalog/evaluation/current_ordinary_communication_v1/README.md)
+[Current ordinary communication consumers](catalog/evaluation/current_ordinary_communication_v1/README.md)
 independently check reviewed R00 introductions and the fictional quay contact
 against exact published App and Engine sources. The Engine and Catalog selections
-are explicit overrides of App's earlier pins; [execution and gaps](CURRENT_ORDINARY_VALIDATION.json)
+are explicit overrides of App's earlier pins; [execution and gaps](docs/validation/CURRENT_ORDINARY_VALIDATION.json)
 do not claim an adopted dependency set or Alpha qualification.
 
-[Alpha candidate contexts and communication evaluation](IRGS_Catalog/evaluation/alpha_contexts_v1/README.md)
+[Alpha candidate contexts and communication evaluation](catalog/evaluation/alpha_contexts_v1/README.md)
 records two provisional campaign contexts, source/rule gaps and independent 3.4.3
 bridge checks. Their original Engine selection exposes no ordinary channels;
-neither candidate is qualified for Alpha. [Executed evidence](ALPHA_CONTEXT_VALIDATION.json)
+neither candidate is qualified for Alpha. [Executed evidence](docs/validation/ALPHA_CONTEXT_VALIDATION.json)
 separates actual results from remaining owner dependencies.
 
-[Partial multi-session journey evaluation](IRGS_Catalog/evaluation/alpha_journeys_v1/README.md)
+[Partial multi-session journey evaluation](catalog/evaluation/alpha_journeys_v1/README.md)
 adds actual reviewed fictional quay-contact and R00 journeys at a newer Engine
 candidate and the current selected App. App still pins the earlier Engine;
-candidate testing does not change that pin. [Executed evidence](ALPHA_JOURNEY_VALIDATION.json)
+candidate testing does not change that pin. [Executed evidence](docs/validation/ALPHA_JOURNEY_VALIDATION.json)
 records restart, retry, identical-byte restore and outstanding Alpha gaps.
 
-[Player-start requirements and baseline diagnostics](IRGS_Catalog/evaluation/player_starts_v1/README.md)
+[Player-start requirements and baseline diagnostics](catalog/evaluation/player_starts_v1/README.md)
 separate verified historical references, eligible characters, explicit limited
 modes and actual executable slices. The John/1415 requirements retain source and
 actor-access gaps; the working fictional new-character and R00 loops are tested
-separately. [Evidence](PLAYER_START_VALIDATION.json) identifies pending Engine/App
+separately. [Evidence](docs/validation/PLAYER_START_VALIDATION.json) identifies pending Engine/App
 readiness and civil-date work. A verified snapshot alone does not establish a
 playable existing-person start.
 
-[Published Engine start-context qualification](IRGS_Catalog/evaluation/start_context_v1/README.md)
+[Published Engine start-context qualification](catalog/evaluation/start_context_v1/README.md)
 adds the optional sourced Henry observation separately from default Henry, held
 John, new-character modes and R00. It preserves source uncertainty, received
-civil-day precision and actual local elapsed results. [Evidence](START_CONTEXT_VALIDATION.json)
+civil-day precision and actual local elapsed results. [Evidence](docs/validation/START_CONTEXT_VALIDATION.json)
 separates executed Engine consumers from pending adopted-App acceptance.
 
 Independent campaign catalogue data and design source for [IRGS](https://github.com/KingSav3ge/WorldWard). The App viewer remains in [IRGS-APP-WEB](https://github.com/KingSav3ge/WORLDWARD-APP-WEB); technical content libraries, profiles, campaign canon and initializers remain in [IRGS-Engine](https://github.com/KingSav3ge/Fulcrum-Engine).
 
-`IRGS_Catalog/data/` contains campaign discovery listings and 44 concept previews: 31 launch targets, 12 future campaigns and one independent simulation system. These are not 44 released games. `IRGS_Catalog/design/campaign_catalogue/` preserves the original v0.4 specification and implementation scope.
+`catalog/data/` contains campaign discovery listings and 44 concept previews: 31 launch targets, 12 future campaigns and one independent simulation system. These are not 44 released games. `catalog/design/campaign_catalogue/` preserves the original v0.4 specification and implementation scope.
 
 ```bash
 git clone https://github.com/KingSav3ge/WorldWard-Catalog.git
 cd IRGS-Catalog
-python -B IRGS_Catalog/verify_catalog.py
+python -B catalog/verify_catalog.py
 ```
 
 Python 3.12+ is sufficient; no packages, App, Engine, API keys or user saves are required. After intentional content edits, run `python -B tools/refresh_component_releases.py --component catalog`, verify, review and commit. Refreshing hashes establishes source identity, not campaign approval or passing App tests. Preserve supplied source documents byte for byte and add new versions separately.
@@ -151,20 +151,20 @@ references. Duplicate IDs and release, entitlement or runtime availability claim
 in preview inputs fail even after source hashes are refreshed. Internal drafts
 remain valid source records; App owns their exclusion from public projection.
 
-The App pins this repository in its `Catalog/` submodule. Qualify a specific Catalog commit with the App and its pinned Engine before committing a dependency update. The joined `IRGS/main` keeps complete sources in `IRGS_Catalog/` and records the exact Catalog commit in `COMPONENTS.json`. See [integration instructions](https://github.com/KingSav3ge/WorldWard/blob/main/COMPONENT_REPOSITORIES.md).
+The App pins this repository in its `Catalog/` submodule. Qualify a specific Catalog commit with the App and its pinned Engine before committing a dependency update. The joined `IRGS/main` keeps complete sources in `catalog/` and records the exact Catalog commit in `COMPONENTS.json`. See [integration instructions](https://github.com/KingSav3ge/WorldWard/blob/main/COMPONENT_REPOSITORIES.md).
 
 Preview data cannot grant playable starts, entitlements, live effects or full release approval. Existing campaigns retain their actual committed world and history. Kira v0.5 working canon belongs to the Engine; catalogue descriptions cannot supersede it.
 
 ## Expanded v0.5 source
 
-Active preview data now uses the user-selected v0.5 update for the same 44 concepts, including expanded synopses, perspectives, experiences, systems and design checks. Exact supplied records and readable briefs live in `IRGS_Catalog/design/catalogue_v0_5/`; the original ZIP is preserved under `IRGS_Catalog/design/source_packages/`. `IRGS_Catalog/design/CATALOGUE_V0_5_IMPORT.json` records source verification and reconciliation with existing adoption decisions. Edit the active `data/` view for curated App updates; preserve supplied source files and add new versions separately.
+Active preview data now uses the user-selected v0.5 update for the same 44 concepts, including expanded synopses, perspectives, experiences, systems and design checks. Exact supplied records and readable briefs live in `catalog/design/catalogue_v0_5/`; the original ZIP is preserved under `catalog/design/source_packages/`. `catalog/design/CATALOGUE_V0_5_IMPORT.json` records source verification and reconciliation with existing adoption decisions. Edit the active `data/` view for curated App updates; preserve supplied source files and add new versions separately.
 
 The supplied package's older defaults and Kira notes do not revoke current approved previews, adopted Kira v0.5 canon or the reviewed Century/Rise slices. Existing runtime availability remains authoritative.
 
 ## Historical Details and development status
 
 [DEVELOPMENT.md](DEVELOPMENT.md) tracks completed, active, blocked and remaining
-Catalog work. [Historical Details](IRGS_Catalog/historical_details/README.md)
+Catalog work. [Historical Details](catalog/historical_details/README.md)
 defines whole-archive preservation and verified 16 MiB parts. The complete
 Historical Grand Archive 1.1 ZIP is preserved in 32 ordered parts, with exact
 reassembly, all 5,146 files, all 5,145 delivery bindings and ten reader collection
@@ -172,19 +172,19 @@ counts verified. The manifest reports `complete`. Engine/App compatibility
 evidence and remaining coordinator integration work are recorded separately;
 archive preservation grants no campaign release or new rights.
 
-The [synthetic Solo R00 evaluation fixture](IRGS_Catalog/evaluation/solo_r00_v1/README.md)
+The [synthetic Solo R00 evaluation fixture](catalog/evaluation/solo_r00_v1/README.md)
 supplies separate actor inputs and evaluator-only expectations for the actual
 Rise operations, finite shelter work, rejection and durable request recovery.
 It is test content outside public campaign discovery. Catalog verification checks
 its schema and source separation; exact Engine/App consumer tests qualify behavior.
 
 The original fixture is integrated in the 3.4.0 development build. Separate
-[proposal compatibility checks](IRGS_Catalog/evaluation/solo_r00_proposals_v1/README.md)
+[proposal compatibility checks](catalog/evaluation/solo_r00_proposals_v1/README.md)
 run its ten cases through the current Engine/App proposal HTTP flow while
 preserving the original fixture and dependency evidence. General narration and
 dialogue evaluation awaits a supported Engine/App contract.
 
-The [campaign-neutral response depot](IRGS_Catalog/responses/depot_v1/README.md)
+The [campaign-neutral response depot](catalog/responses/depot_v1/README.md)
 contains exactly 1,000 stored variants: 750 system responses and 250 editable
 player drafts, across 127 families with 32 mixing recipes. Typed placeholders
 use the active campaign's established facts; semantic intent tags leave operation
@@ -192,37 +192,37 @@ mapping to Engine/App. The original 325-variant Rise compatibility pack remains
 byte-identical under its separate identity. Reference rendering makes no provider
 request and retains exact committed receipts. Catalog supplies content and a
 reference validator/formatter; Engine owns its runtime implementation and App
-owns the integration layer. See [validation](RESPONSE_DEPOT_VALIDATION.json) for
+owns the integration layer. See [validation](docs/validation/RESPONSE_DEPOT_VALIDATION.json) for
 executed checks. The qualified Engine/App set now consumes the depot through
 its owned layers; measured production token savings remain separate.
 
-[Shared response consumer fixtures](IRGS_Catalog/evaluation/shared_responses_v1/README.md)
+[Shared response consumer fixtures](catalog/evaluation/shared_responses_v1/README.md)
 qualify the same receipt recipe against real Rise and non-Rise App/Core handlers.
 The non-Rise case selects the existing optional fictional quay opening in the
 1415 campaign; it adds no campaign rules or playable starts. Nine reference
 cases cover actual outcomes and elapsed spans, unsuccessful attempts, conserved
 delivery and recovery. Exact dependencies and fresh test scope are recorded in
-[shared validation](SHARED_RESPONSE_VALIDATION.json). The depot content remains
+[shared validation](docs/validation/SHARED_RESPONSE_VALIDATION.json). The depot content remains
 unchanged; consumer adoption and measured savings are reported separately.
 
-The [integrated-pair follow-up](IRGS_Catalog/evaluation/integrated_responses_v1/README.md)
+The [integrated-pair follow-up](catalog/evaluation/integrated_responses_v1/README.md)
 adds native App HTTP `local_responses` and saved `presentation` qualification for
 the already integrated Engine/App pair. It preserves the original fixture and
-consumer declarations. [Fresh evidence](INTEGRATED_RESPONSE_VALIDATION.json)
+consumer declarations. [Fresh evidence](docs/validation/INTEGRATED_RESPONSE_VALIDATION.json)
 records outcome, draft, restart/retry/restore, failed-save and source-fallback
 checks. Historical consumer selections retain their original scope.
 
-[Development interoperability](IRGS_Catalog/evaluation/development_interop_v1/README.md)
+[Development interoperability](catalog/evaluation/development_interop_v1/README.md)
 checks the pulled Engine/App heads and App's pinned Engine separately from
 Catalog. It includes native responses and received observation/work phases with
-zero routine inference. [Current evidence](DEVELOPMENT_INTEROP_VALIDATION.json)
+zero routine inference. [Current evidence](docs/validation/DEVELOPMENT_INTEROP_VALIDATION.json)
 records the exact sources and unchanged App pointers; compatibility tests alone
 do not adopt a dependency update or approve joined publication.
 
-[Public process response qualification](IRGS_Catalog/evaluation/phase_responses_v1/README.md)
+[Public process response qualification](catalog/evaluation/phase_responses_v1/README.md)
 now covers App's adopted Engine-selected starts and continuations for actual
 non-Rise observation and Rise work. It preserves complete phase receipts, zero
 routine API calls and explicit acceptance through save failure, restart, retry
-and restore. [Fresh evidence](PHASE_RESPONSE_VALIDATION.json) records the exact
+and restore. [Fresh evidence](docs/validation/PHASE_RESPONSE_VALIDATION.json) records the exact
 pinned Engine/App pair and Catalog candidate. Communication/source controls and
 coordinator joined qualification remain separate dependencies.

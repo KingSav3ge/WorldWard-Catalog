@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import unittest
 
-ROOT = Path(__file__).resolve().parents[2] / 'IRGS_Catalog'
+ROOT = Path(__file__).resolve().parents[2] / 'catalog'
 FIXTURE = ROOT / 'evaluation/proposed_rise_expansion_v2'
 PROFILE = ROOT / 'design/rise/proposed_reed_expansion_v2.json'
 

@@ -10,10 +10,11 @@ import sys
 
 from tools.tests import test_adopted_consequences_consumers as previous
 from tools.tests import test_current_ordinary_consumers as current
+from _layout import component_dir  # noqa: E402
 
 ENGINE = os.environ.get('IRGS_INVITATION_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_INVITATION_APP_SOURCE')
-ROOT = current.ROOT / 'IRGS_Catalog'
+ROOT = current.ROOT / 'catalog'
 FIXTURE = ROOT / 'evaluation/invitation_decision_v1'
 
 
@@ -51,7 +52,7 @@ class InvitationDecisionConsumers(previous.AdoptedConsequencesConsumers):
         for component in ('Engine', 'Catalog'):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip() != expected_selection['app_' + component.lower() + '_pin']:
                 raise RuntimeError('Wrong App committed pin')
-        engine, app = Path(ENGINE).resolve() / 'IRGS_3_3', Path(APP).resolve() / 'IRGS_Web'
+        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(ROOT)
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name, source in [('server', app), ('solo_provider', engine), ('openai_proposals', engine),

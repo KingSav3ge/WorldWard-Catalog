@@ -11,11 +11,12 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-CATALOG = Path(__file__).resolve().parents[2] / 'IRGS_Catalog'
+CATALOG = Path(__file__).resolve().parents[2] / 'catalog'
 sys.path.insert(0, str(CATALOG))
 import response_depot_compatibility as compatibility
 import scripted_responses as responses
 import solo_evaluation as evaluation
+from _layout import component_dir  # noqa: E402
 
 ENGINE = os.environ.get('IRGS_SHARED_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_SHARED_APP_SOURCE')
@@ -35,7 +36,7 @@ class SharedResponseConsumerTests(unittest.TestCase):
         for component, expected in [('Engine', consumers['engine_commit']), ('Catalog', consumers['app_catalog_pin'])]:
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip() != expected:
                 raise RuntimeError('Unexpected committed App dependency pin')
-        engine, app = Path(ENGINE).resolve() / 'IRGS_3_3', Path(APP).resolve() / 'IRGS_Web'
+        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(CATALOG)
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         import server

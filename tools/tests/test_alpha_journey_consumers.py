@@ -9,6 +9,7 @@ from urllib.parse import urlencode
 
 from tools.tests import test_alpha_communication_consumers as alpha
 import alpha_journey_evaluation as evaluation
+from _layout import component_dir  # noqa: E402
 
 ENGINE = os.environ.get('IRGS_JOURNEY_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_JOURNEY_APP_SOURCE')
@@ -31,7 +32,7 @@ class AlphaJourneyConsumers(alpha.AlphaCommunicationConsumers):
         for name, sha in (('Engine', contract['app_engine_pin']), ('Catalog', contract['app_catalog_pin'])):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != sha:
                 raise RuntimeError('Unexpected committed App pin')
-        engine, app = Path(ENGINE).resolve() / 'IRGS_3_3', Path(APP).resolve() / 'IRGS_Web'
+        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(alpha.base.CATALOG)
         sys.path[:0] = [str(app / 'tests'), str(app), str(engine / 'runtime')]
         for name in ('server', 'rise_campaigns', 'gameplay_views', 'local_presentation', 'app_communication_fixtures',

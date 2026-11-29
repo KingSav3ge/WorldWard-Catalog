@@ -8,7 +8,7 @@ import sys
 import tempfile
 import unittest
 
-CATALOG = Path(__file__).resolve().parents[2] / 'IRGS_Catalog'
+CATALOG = Path(__file__).resolve().parents[2] / 'catalog'
 sys.path.insert(0, str(CATALOG))
 import player_start_evaluation as evaluation
 

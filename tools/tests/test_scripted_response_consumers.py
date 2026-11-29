@@ -9,11 +9,12 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-CATALOG = Path(__file__).resolve().parents[2] / 'IRGS_Catalog'
+CATALOG = Path(__file__).resolve().parents[2] / 'catalog'
 sys.path.insert(0, str(CATALOG))
 import scripted_responses as responses
 import solo_evaluation as evaluation
 import solo_proposal_compatibility as compatibility
+from _layout import component_dir  # noqa: E402
 
 ENGINE, APP = os.environ.get('IRGS_SCRIPT_ENGINE_SOURCE'), os.environ.get('IRGS_SCRIPT_APP_SOURCE')
 
@@ -30,7 +31,7 @@ class ScriptedConsumerTests(unittest.TestCase):
                 raise RuntimeError('Unselected response consumer source')
             if subprocess.check_output(['git', '-C', source, 'status', '--porcelain', '--untracked-files=no'], text=True).strip():
                 raise RuntimeError('Response consumer source must be unedited')
-        engine, app = Path(ENGINE).resolve() / 'IRGS_3_3', Path(APP).resolve() / 'IRGS_Web'
+        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(CATALOG)
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         import server

@@ -13,9 +13,10 @@ from unittest.mock import patch
 from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from _layout import component_dir  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
-FIXTURE = ROOT / 'IRGS_Catalog/evaluation/current_ordinary_communication_v1'
+FIXTURE = ROOT / 'catalog/evaluation/current_ordinary_communication_v1'
 ENGINE = os.environ.get('IRGS_CURRENT_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_CURRENT_APP_SOURCE')
 ENGINE_SHA = 'f029149cb52721c823e9d416bdf96918d53b92ce'
@@ -36,9 +37,9 @@ class CurrentOrdinaryConsumers(unittest.TestCase):
         for name, sha in PINS.items():
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != sha:
                 raise RuntimeError('App committed pin changed')
-        engine, app = Path(ENGINE).resolve() / 'IRGS_3_3', Path(APP).resolve() / 'IRGS_Web'
+        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
         os.environ['IRGS_ENGINE_ROOT'] = str(engine)
-        os.environ['IRGS_CATALOG_ROOT'] = str(ROOT / 'IRGS_Catalog')
+        os.environ['IRGS_CATALOG_ROOT'] = str(ROOT / 'catalog')
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name, source in [('server', app), ('solo_provider', engine), ('openai_proposals', engine)]:
             module = importlib.import_module(name)

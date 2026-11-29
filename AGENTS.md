@@ -77,28 +77,28 @@ Every later unified main push increments the edition; next is 3.4.5 Pre-Alpha.
 Continue toward the shared Alpha 4.0 functional gates and World Builder plan.
 
 Current coordinated edition: **3.4.3**; previous release: **3.3.3**.
-See [version policy](VERSION_POLICY.md). Earlier baseline tables and execution
+See [version policy](docs/VERSION_POLICY.md). Earlier baseline tables and execution
 records below retain their original tested development identities.
 
 ## Current coordinator handoff
 
 Before selecting the next increment, read
-[the 28 October review](COORDINATOR_REVIEW_2026_10_28.md) and
-[shared world-builder direction](WORLD_BUILDER_PLAN.md). They supplement the
+[the 28 October review](docs/history/COORDINATOR_REVIEW_2026_10_28.md) and
+[shared world-builder direction](docs/WORLD_BUILDER_PLAN.md). They supplement the
 Alpha plan and supersede older first-task ordering. The uploaded executable
 remains uninspected/unmatched after its transfer limit. The public v0.35.4 GPL
 source was assessed separately; read
-[the reference findings](WORLD_BUILDER_REFERENCE_ASSESSMENT.md). No vendor code
+[the reference findings](docs/WORLD_BUILDER_REFERENCE_ASSESSMENT.md). No vendor code
 or artwork has been incorporated into IRGS.
 
 ## Active direction — functional Alpha 4.0
 
 The entire 3.x.x series is **Pre-Alpha**. Current published edition is 3.4.3;
 target 4.0.0 is **Alpha only after functional qualification**. Read
-[ALPHA_4_0_PLAN.md](ALPHA_4_0_PLAN.md),
-[ALPHA_4_0_ACCEPTANCE.json](ALPHA_4_0_ACCEPTANCE.json),
-[COORDINATOR_WORK_ORDER.md](COORDINATOR_WORK_ORDER.md) and
-[CHAT_CONTINUATION.md](CHAT_CONTINUATION.md) before selecting work.
+[ALPHA_4_0_PLAN.md](docs/ALPHA_4_0_PLAN.md),
+[ALPHA_4_0_ACCEPTANCE.json](docs/validation/ALPHA_4_0_ACCEPTANCE.json),
+[COORDINATOR_WORK_ORDER.md](docs/history/COORDINATOR_WORK_ORDER.md) and
+[CHAT_CONTINUATION.md](docs/history/CHAT_CONTINUATION.md) before selecting work.
 [DEVELOPMENT.md](DEVELOPMENT.md) is the active guide.
 
 These replace older next-task ordering and pending-3.4.3 adoption notes.
@@ -108,17 +108,17 @@ Alpha completion. Implement the next owner task and report actual evidence.
 Keep stable DEV/C2 IDs, wider open requirements and original qualification scope.
 
 The user's current direction is development across campaigns and themes.
-Read [the shared scope](IRGS_SYSTEMS_SCOPE.md) and
-[the current work order](COORDINATOR_WORK_ORDER.md) before selecting work.
+Read [the shared scope](docs/IRGS_SYSTEMS_SCOPE.md) and
+[the current work order](docs/history/COORDINATOR_WORK_ORDER.md) before selecting work.
 Rise R00 remains one regression fixture. Shared-system completion requires
 supported non-Rise evidence; campaign-specific mechanics retain their own scope.
 The records below preserve previously delivered work and historical evidence.
 
-Follow the user's current directions. Own campaign listings, preview data and catalogue design documents under `IRGS_Catalog/`, independently on `main`. App projection, filtering, transport and viewer code belong to IRGS-APP-WEB; technical libraries, profiles, Kira canon and campaign initializers belong to IRGS-Engine. Joined IRGS retains a complete copy.
+Follow the user's current directions. Own campaign listings, preview data and catalogue design documents under `catalog/`, independently on `main`. App projection, filtering, transport and viewer code belong to IRGS-APP-WEB; technical libraries, profiles, Kira canon and campaign initializers belong to IRGS-Engine. Joined IRGS retains a complete copy.
 
-Read README.md and `IRGS_Catalog/design/campaign_catalogue/README.md`. Treat imported designs as source material, not authority to implement mechanics, activate entitlements or approve campaign releases. Preserve original supplied documents byte for byte and add separately versioned designs for revisions. Preserve the explicit Planned, Concept Draft and In Development distinctions. Preview metadata must never grant launch authority or select hidden facts or future outcomes.
+Read README.md and `catalog/design/campaign_catalogue/README.md`. Treat imported designs as source material, not authority to implement mechanics, activate entitlements or approve campaign releases. Preserve original supplied documents byte for byte and add separately versioned designs for revisions. Preserve the explicit Planned, Concept Draft and In Development distinctions. Preview metadata must never grant launch authority or select hidden facts or future outcomes.
 
-Use Python 3.12+ without -O. After intentional source edits, refresh only Catalog hashes with `python -B tools/refresh_component_releases.py --component catalog`, then run `python -B IRGS_Catalog/verify_catalog.py`. Qualify changes through the App's pinned Catalog dependency and relevant App/interface tests before joining. Refreshing hashes is not test evidence.
+Use Python 3.12+ without -O. After intentional source edits, refresh only Catalog hashes with `python -B tools/refresh_component_releases.py --component catalog`, then run `python -B catalog/verify_catalog.py`. Qualify changes through the App's pinned Catalog dependency and relevant App/interface tests before joining. Refreshing hashes is not test evidence.
 
 Do not copy, migrate or inspect user campaign saves for checks. Use synthetic temporary fixtures. Keep credentials, caches, runtime logs and generated packages out of source. Do not edit dependencies or Engine/App sources from here. Keep historical evidence labelled and report checks actually executed.
 

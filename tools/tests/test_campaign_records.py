@@ -9,15 +9,15 @@ import tempfile
 import unittest
 
 ROOT = Path(__file__).resolve().parents[2]
-spec = importlib.util.spec_from_file_location('catalog_record_integrity', ROOT / 'IRGS_Catalog/verify_catalog.py')
+spec = importlib.util.spec_from_file_location('catalog_record_integrity', ROOT / 'catalog/verify_catalog.py')
 integrity = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(integrity)
 
 
 class CampaignRecordTests(unittest.TestCase):
     def setUp(self):
-        self.portfolio = json.loads((ROOT / 'IRGS_Catalog/data/campaign_portfolio.json').read_text())
-        self.listings = json.loads((ROOT / 'IRGS_Catalog/data/campaign_listings.json').read_text())
+        self.portfolio = json.loads((ROOT / 'catalog/data/campaign_portfolio.json').read_text())
+        self.listings = json.loads((ROOT / 'catalog/data/campaign_listings.json').read_text())
 
     def check(self):
         return integrity.verify_campaign_records(self.portfolio, self.listings)
@@ -141,7 +141,7 @@ class CampaignRecordTests(unittest.TestCase):
         with tempfile.TemporaryDirectory(prefix='irgs-catalog-content-fixture-') as temp:
             root = Path(temp) / 'Catalog'
             # Small source-only fixture; no real parts, caches or user saves.
-            shutil.copytree(ROOT / 'IRGS_Catalog', root,
+            shutil.copytree(ROOT / 'catalog', root,
                             ignore=shutil.ignore_patterns('parts', '__pycache__'))
             manifest = json.loads((root / 'historical_details/manifest.json').read_text())
             manifest.update(status='blocked_missing_source', parts=[],
