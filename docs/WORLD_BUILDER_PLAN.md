@@ -11,7 +11,7 @@ The uploaded Windows executable is **uninspected and unmatched** because it
 exceeds the attachment tool's 32 MiB transfer limit. Separately, the public
 **v0.35.4 GPLv3 source tag** was located and statically assessed.
 Read [the reference assessment](WORLD_BUILDER_REFERENCE_ASSESSMENT.md) and
-[verified provenance](validation/WORLD_BUILDER_REFERENCE_ASSESSMENT.json) for exact commits,
+verified provenance for exact commits,
 observed source workflows and limits. Source availability makes binary
 decompilation unnecessary for the current design assessment.
 

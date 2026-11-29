@@ -10,7 +10,7 @@ records are development history and retain their actual tested identities.
 All 3.x.x editions are Pre-Alpha, including earlier development identities.
 The target 4.0.0 is a functional Alpha, not a version-only promotion.
 [The shared Alpha plan](ALPHA_4_0_PLAN.md) and
-[acceptance register](validation/ALPHA_4_0_ACCEPTANCE.json) define the mandatory gates.
+acceptance register define the mandatory gates.
 Publish 4.0.0 only after the coordinator qualifies the exact all-three set.
 This instruction-only component update leaves VERSION.json at the coordinated edition.
 
