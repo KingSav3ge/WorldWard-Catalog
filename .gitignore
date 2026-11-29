@@ -1,6 +1,8 @@
 **/__pycache__/
 *.py[cod]
+WorldWard/saves/
 app/saves/
+WorldWard/tmp*/
 app/tmp*/
 fulcrum/live/
 fulcrum/backups/
