@@ -14,6 +14,7 @@ from urllib.parse import urlencode
 
 from tools.tests import test_integrated_response_consumers as base
 import alpha_context_evaluation as evaluation
+from _layout import component_dir  # noqa: E402
 
 ENGINE = os.environ.get('IRGS_ALPHA_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_ALPHA_APP_SOURCE')
@@ -32,7 +33,7 @@ class AlphaCommunicationConsumers(unittest.TestCase):
         for component, commit in (('Engine', consumers['engine_commit']), ('Catalog', consumers['app_catalog_pin'])):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip() != commit:
                 raise RuntimeError('App dependency mismatch')
-        engine, app = Path(ENGINE).resolve() / 'fulcrum', Path(APP).resolve() / 'app'
+        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(base.CATALOG)
         sys.path[:0] = [str(app / 'tests'), str(app), str(engine / 'runtime')]
         for name in ('server', 'rise_campaigns', 'gameplay_views', 'local_presentation', 'app_communication_fixtures',

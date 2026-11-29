@@ -106,7 +106,8 @@ def verify_catalog(root=ROOT):
     listings = json.loads((root / 'data/campaign_listings.json').read_text(encoding='utf-8'))
     campaign_records = verify_campaign_records(portfolio, listings)
     source = portfolio['source']
-    prefix = 'catalog/'
+    # Recorded design-source identity; the folder itself is now catalog/.
+    prefix = 'IRGS_Catalog/'
     if not source['path'].startswith(prefix):
         raise RuntimeError('Catalogue provenance must identify its owned design source')
     original = safe_path(root, source['path'][len(prefix):])

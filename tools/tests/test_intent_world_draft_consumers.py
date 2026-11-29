@@ -11,6 +11,7 @@ from tools.tests import test_current_ordinary_consumers as current
 sys.path.insert(0, str(current.ROOT / 'catalog'))
 import intent_world_draft_evaluation as selection
 import grounding_quality as rubric
+from _layout import component_dir  # noqa: E402
 
 ENGINE = os.environ.get('IRGS_CANDIDATE_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_CANDIDATE_APP_SOURCE')
@@ -41,7 +42,7 @@ class CandidateIntentWorldConsumers(current.CurrentOrdinaryConsumers):
         for component, sha in APP_PINS.items():
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip() != sha:
                 raise RuntimeError('Unexpected App committed pin')
-        engine, app = Path(ENGINE).resolve() / 'fulcrum', Path(APP).resolve() / 'app'
+        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(current.ROOT / 'catalog')
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name, root in [('server', app), ('solo_provider', engine), ('openai_proposals', engine),

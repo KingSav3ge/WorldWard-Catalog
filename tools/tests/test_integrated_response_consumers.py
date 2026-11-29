@@ -20,6 +20,7 @@ from tools.tests import test_shared_response_consumers as legacy
 
 CATALOG = legacy.CATALOG
 import integrated_response_compatibility as compatibility
+from _layout import component_dir  # noqa: E402
 
 ENGINE = os.environ.get('IRGS_INTEGRATED_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_INTEGRATED_APP_SOURCE')
@@ -43,7 +44,7 @@ class IntegratedResponseConsumerTests(unittest.TestCase):
             actual = subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip()
             if actual != expected:
                 raise RuntimeError('Unexpected committed App dependency pin: ' + component)
-        engine, app = Path(ENGINE).resolve() / 'fulcrum', Path(APP).resolve() / 'app'
+        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(CATALOG)
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name in ('server', 'rise_campaigns', 'gameplay_views', 'local_presentation',

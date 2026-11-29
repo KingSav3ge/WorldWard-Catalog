@@ -39,8 +39,8 @@ def load_fixture(root=ROOT):
     source.require(engine['commit'] == ENGINE_COMMIT and engine['schema'] == ENGINE_SCHEMA
         and engine['api_path'] == 'engine/START_READINESS_API.md', 'Select the published Engine start contract')
     source.require(set(engine['files_sha256']) == {'engine/START_READINESS_API.md',
-        'fulcrum/runtime/start_readiness.py', 'fulcrum/data/henry_1415_observation.json',
-        'fulcrum/data/hyw_1415_opening.json'} and all(isinstance(v, str) and len(v) == 64
+        'IRGS_3_3/runtime/start_readiness.py', 'IRGS_3_3/data/henry_1415_observation.json',  # recorded identities
+        'IRGS_3_3/data/hyw_1415_opening.json'} and all(isinstance(v, str) and len(v) == 64
         and all(c in '0123456789abcdef' for c in v) for v in engine['files_sha256'].values()),
         'Exact published Engine source bindings required')
     source.require(doc['baseline_fixture'] == {'path': BASELINE, 'sha256': BASELINE_SHA256},

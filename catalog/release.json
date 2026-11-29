@@ -243,7 +243,7 @@
     "integrated_response_compatibility.py": "df5e6be048d50115af4e6593a772e3de477325ae7f5c3772ed30b93f4317a92f",
     "intent_world_draft_evaluation.py": "ad68a5d55c819fd83e1b7770a557b4e6538bde905de3762fc77d320bf6a2aeaf",
     "phase_response_compatibility.py": "5be6780f421b29804ccdd067b73e4e75012152d41b0249c49f174eca2b95265c",
-    "player_start_evaluation.py": "51b1d236a4eb8fd0f723083e079a4e9b7701631cb62f761b68d463514f2c8644",
+    "player_start_evaluation.py": "612bc2d659d556d5000383cced7fe34413d232c1771ec4efbd4574fe31c919b4",
     "response_depot_compatibility.py": "b9d1a9019095938fda5abb59903a7c2c245f66c5487e97cf1a070e7f087e0564",
     "responses/depot_v1/README.md": "168889fc96cc306f4c4ff9f18c0364df87d1e3554392eda4d4b7dde76590cebd",
     "responses/depot_v1/library.json": "8b397ae8cd72cf5ed59c330c0572e34922579726740edbeed9fca957044a6ae4",
@@ -252,8 +252,8 @@
     "scripted_responses.py": "7584bf10e29b8077ed84c7c4581d006327de3fd850a5e33b099577437b44f313",
     "solo_evaluation.py": "444fb338b7ade0e78fbd2f014c15bd90546cee4e203966ed6284ba73cfdecc97",
     "solo_proposal_compatibility.py": "d83a591a5e070bd3f602898fa1f16e477ac580b62e2d9f39ce48ed8c3d158dce",
-    "start_context_evaluation.py": "a548c47c50df3c22dffc47e239eb704774ed5433403747e5525a2f06b7e4d038",
-    "verify_catalog.py": "a9c6c51404acd05f8c711c2cd594685f13b39e498e4512e718c64e74bf6311a8",
+    "start_context_evaluation.py": "12fb66d27abcd60d52fa3d7d35d62f5ef706ef5a3d9669cafef597474992a832",
+    "verify_catalog.py": "e118a3a4669fd97bcb7eb677329ef8c0b24810a5b3ed710c9ba56b03ac11881f",
     "world_authoring_examples.py": "2b75300c59d78374f032e834fd866b16410c8eb5d52d88b309245a793921a5eb"
   }
 }

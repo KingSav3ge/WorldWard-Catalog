@@ -5,6 +5,7 @@ import threading
 
 from tools.tests import test_grounding_quality_consumers as selected
 import grounding_quality as rubric
+from _layout import component_dir  # noqa: E402
 
 
 class FakeTransportConsumers(selected.GroundingOrdinaryConsumers):
@@ -18,7 +19,7 @@ class FakeTransportConsumers(selected.GroundingOrdinaryConsumers):
     def setUpClass(cls):
         super().setUpClass()
         import sys
-        sys.path.insert(0, str(Path(selected.APP).resolve() / 'app/tests'))
+        sys.path.insert(0, str(component_dir(Path(selected.APP).resolve(), 'app') / 'tests'))
         import test_solo_bridge as bridge
         import assistance
         if not Path(bridge.__file__).resolve().is_relative_to(Path(selected.APP).resolve()):

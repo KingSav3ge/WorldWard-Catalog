@@ -128,7 +128,7 @@ def load_fixture(root=ROOT):
         'Requirements do not establish an implemented historical start')
     source.require(dossier['source'] == {
         'repository': 'KingSav3ge/IRGS-Engine', 'commit': manifest['consumers']['engine_commit'],
-        'path': 'fulcrum/data/hyw_1415_opening.json',
+        'path': 'IRGS_3_3/data/hyw_1415_opening.json',  # recorded source identity; the folder is now fulcrum/
         'sha256': 'eb182aef5f15ad199e8a54a8d9a7c6890b78ae26631c0125d04f6bb58dc43f34'},
         'Keep the adopted source and exact provenance')
     source.require(dossier['opening'] == {'date': '1415-08-11', 'calendar': 'julian', 'precision': 'day',

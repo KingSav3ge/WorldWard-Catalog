@@ -13,6 +13,7 @@ from urllib.parse import urlencode
 
 from tools.tests import test_integrated_response_consumers as helpers
 import start_context_evaluation as evaluation
+from _layout import component_dir  # noqa: E402
 
 ENGINE = os.environ.get('IRGS_CONTEXT_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_CONTEXT_PENDING_APP_SOURCE')
@@ -33,8 +34,8 @@ class PendingAppStartDiagnostics(unittest.TestCase):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != commit:
                 raise RuntimeError('Unexpected old App pointer')
         engine, app = Path(ENGINE).resolve(), Path(APP).resolve()
-        os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine / 'fulcrum'), str(helpers.CATALOG)
-        sys.path[:0] = [str(app / 'app'), str(engine / 'fulcrum/runtime')]
+        os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(component_dir(engine, 'fulcrum')), str(helpers.CATALOG)
+        sys.path[:0] = [str(component_dir(app, 'app')), str(component_dir(engine, 'fulcrum') / 'runtime')]
         for name in ('server', 'start_preview', 'start_readiness', 'solo_provider', 'openai_proposals'):
             module = importlib.import_module(name)
             root = app if name in ('server', 'start_preview') else engine

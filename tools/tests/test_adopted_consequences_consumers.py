@@ -11,6 +11,7 @@ from tools.tests import test_intent_world_draft_consumers as prior
 from tools.tests import test_current_ordinary_consumers as current
 sys.path.insert(0, str(current.ROOT / 'catalog'))
 import adopted_consequences_evaluation as selection
+from _layout import component_dir  # noqa: E402
 
 ENGINE = os.environ.get('IRGS_ADOPTED_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_ADOPTED_APP_SOURCE')
@@ -35,7 +36,7 @@ class AdoptedConsequencesConsumers(prior.CandidateIntentWorldConsumers):
         for name, sha in (('Engine', selected['app_engine_pin']), ('Catalog', selected['app_catalog_pin'])):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != sha:
                 raise RuntimeError('Wrong App committed pin')
-        engine, app = Path(ENGINE).resolve() / 'fulcrum', Path(APP).resolve() / 'app'
+        engine, app = component_dir(Path(ENGINE).resolve(), 'fulcrum'), component_dir(Path(APP).resolve(), 'app')
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(current.ROOT / 'catalog')
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name, source in [('server', app), ('solo_provider', engine), ('openai_proposals', engine),
