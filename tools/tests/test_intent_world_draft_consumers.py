@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 from tools.tests import test_current_ordinary_consumers as current
-sys.path.insert(0, str(current.ROOT / 'IRGS_Catalog'))
+sys.path.insert(0, str(current.ROOT / 'catalog'))
 import intent_world_draft_evaluation as selection
 import grounding_quality as rubric
 
@@ -18,7 +18,7 @@ ENGINE_SHA = '44ea8b0f66801c12a039c0046128177d2ea6d7d8'
 APP_SHA = '4f7cbd703d1207ae32db2bbc90d429415ae1e13f'
 APP_PINS = {'Engine': '296e46a1beed10d0ebf2841f133bb52fade83697',
             'Catalog': 'e97d87f0d17a16dbe0ce186badafe663188321a1'}
-FIXTURE = current.ROOT / 'IRGS_Catalog/evaluation/intent_world_draft_v1'
+FIXTURE = current.ROOT / 'catalog/evaluation/intent_world_draft_v1'
 
 
 class CandidateIntentWorldConsumers(current.CurrentOrdinaryConsumers):
@@ -41,8 +41,8 @@ class CandidateIntentWorldConsumers(current.CurrentOrdinaryConsumers):
         for component, sha in APP_PINS.items():
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip() != sha:
                 raise RuntimeError('Unexpected App committed pin')
-        engine, app = Path(ENGINE).resolve() / 'IRGS_3_3', Path(APP).resolve() / 'IRGS_Web'
-        os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(current.ROOT / 'IRGS_Catalog')
+        engine, app = Path(ENGINE).resolve() / 'fulcrum', Path(APP).resolve() / 'app'
+        os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(current.ROOT / 'catalog')
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name, root in [('server', app), ('solo_provider', engine), ('openai_proposals', engine),
                            ('world_draft', engine), ('offline_responses', engine), ('core_world', engine)]:

@@ -30,8 +30,8 @@ class AdoptedJourneyConsumers(prior.AlphaJourneyConsumers):
         for name, sha in (('Engine', selected.ENGINE_SHA), ('Catalog', selected.CATALOG_PIN)):
             if subprocess.check_output(['git', '-C', selected.APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != sha:
                 raise RuntimeError('Unexpected App gitlink')
-        engine = Path(selected.ENGINE).resolve() / 'IRGS_3_3'
-        app = Path(selected.APP).resolve() / 'IRGS_Web'
+        engine = Path(selected.ENGINE).resolve() / 'fulcrum'
+        app = Path(selected.APP).resolve() / 'app'
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(prior.alpha.base.CATALOG)
         sys.path[:0] = [str(app / 'tests'), str(app), str(engine / 'runtime')]
         for name in ('server', 'rise_campaigns', 'gameplay_views', 'local_presentation', 'app_communication_fixtures',

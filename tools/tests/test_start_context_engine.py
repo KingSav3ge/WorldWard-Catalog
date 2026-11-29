@@ -14,7 +14,7 @@ import threading
 import unittest
 from unittest.mock import patch
 
-CATALOG = Path(__file__).resolve().parents[2] / 'IRGS_Catalog'
+CATALOG = Path(__file__).resolve().parents[2] / 'catalog'
 sys.path.insert(0, str(CATALOG))
 import start_context_evaluation as evaluation
 
@@ -71,7 +71,7 @@ class StartContextEngineTests(unittest.TestCase):
         for name, sha in cls.manifest['engine_contract']['files_sha256'].items():
             if hashlib.sha256((root / name).read_bytes()).hexdigest() != sha:
                 raise RuntimeError('Published Engine contract hash mismatch')
-        sys.path.insert(0, str(root / 'IRGS_3_3/runtime'))
+        sys.path.insert(0, str(root / 'fulcrum/runtime'))
         for name in ('core_world', 'campaign_library', 'historical_campaigns', 'starting_selection',
                      'start_readiness', 'shared_runtime', 'runtime_contracts', 'settlement_setup',
                      'solo_provider', 'openai_proposals'):

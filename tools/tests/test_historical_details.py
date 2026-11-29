@@ -15,7 +15,7 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parents[2]
 spec = importlib.util.spec_from_file_location('historical_package',
-    ROOT / 'IRGS_Catalog/historical_details_package.py')
+    ROOT / 'catalog/historical_details_package.py')
 package = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(package)
 
@@ -301,7 +301,7 @@ class UnavailableManifestTests(unittest.TestCase):
             package.package_status(self.manifest)
 
     def test_cli_missing_payload_reports_bounded_error(self):
-        result = subprocess.run([sys.executable, '-B', str(ROOT / 'IRGS_Catalog/historical_details_package.py'),
+        result = subprocess.run([sys.executable, '-B', str(ROOT / 'catalog/historical_details_package.py'),
                                  'verify', str(self.manifest)], capture_output=True, text=True)
         self.assertEqual(result.returncode, 2)
         error = json.loads(result.stderr)

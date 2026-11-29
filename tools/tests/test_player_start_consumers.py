@@ -37,8 +37,8 @@ class PlayerStartConsumerTests(unittest.TestCase):
             actual = subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip()
             if actual != expected:
                 raise RuntimeError('Unexpected committed App dependency: ' + name)
-        cls.engine = Path(ENGINE).resolve() / 'IRGS_3_3'
-        app = Path(APP).resolve() / 'IRGS_Web'
+        cls.engine = Path(ENGINE).resolve() / 'fulcrum'
+        app = Path(APP).resolve() / 'app'
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(cls.engine), str(CATALOG)
         sys.path[:0] = [str(app), str(cls.engine / 'runtime')]
         for name in ('server', 'gameplay_views', 'local_presentation', 'solo_provider', 'openai_proposals'):

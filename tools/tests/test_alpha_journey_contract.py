@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 import unittest
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'IRGS_Catalog'))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / 'catalog'))
 import alpha_journey_evaluation as evaluation
 
 

@@ -14,7 +14,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-CATALOG = Path(__file__).resolve().parents[2] / 'IRGS_Catalog'
+CATALOG = Path(__file__).resolve().parents[2] / 'catalog'
 sys.path.insert(0, str(CATALOG))
 import solo_evaluation as evaluation
 
@@ -33,8 +33,8 @@ class SoloConsumerTests(unittest.TestCase):
                 raise RuntimeError('Consumer source does not match fixture dependency: ' + kind)
             if subprocess.check_output(['git', '-C', root, 'status', '--porcelain', '--untracked-files=no'], text=True).strip():
                 raise RuntimeError('Consumer qualification requires unedited dependency sources')
-        engine = Path(ENGINE_SOURCE).resolve() / 'IRGS_3_3'
-        app = Path(APP_SOURCE).resolve() / 'IRGS_Web'
+        engine = Path(ENGINE_SOURCE).resolve() / 'fulcrum'
+        app = Path(APP_SOURCE).resolve() / 'app'
         os.environ['IRGS_ENGINE_ROOT'] = str(engine)
         os.environ['IRGS_CATALOG_ROOT'] = str(CATALOG)
         sys.path[:0] = [str(app), str(engine / 'runtime')]

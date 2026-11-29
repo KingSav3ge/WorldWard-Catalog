@@ -33,8 +33,8 @@ class PendingAppStartDiagnostics(unittest.TestCase):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != commit:
                 raise RuntimeError('Unexpected old App pointer')
         engine, app = Path(ENGINE).resolve(), Path(APP).resolve()
-        os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine / 'IRGS_3_3'), str(helpers.CATALOG)
-        sys.path[:0] = [str(app / 'IRGS_Web'), str(engine / 'IRGS_3_3/runtime')]
+        os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine / 'fulcrum'), str(helpers.CATALOG)
+        sys.path[:0] = [str(app / 'app'), str(engine / 'fulcrum/runtime')]
         for name in ('server', 'start_preview', 'start_readiness', 'solo_provider', 'openai_proposals'):
             module = importlib.import_module(name)
             root = app if name in ('server', 'start_preview') else engine

@@ -18,7 +18,7 @@ class FakeTransportConsumers(selected.GroundingOrdinaryConsumers):
     def setUpClass(cls):
         super().setUpClass()
         import sys
-        sys.path.insert(0, str(Path(selected.APP).resolve() / 'IRGS_Web/tests'))
+        sys.path.insert(0, str(Path(selected.APP).resolve() / 'app/tests'))
         import test_solo_bridge as bridge
         import assistance
         if not Path(bridge.__file__).resolve().is_relative_to(Path(selected.APP).resolve()):

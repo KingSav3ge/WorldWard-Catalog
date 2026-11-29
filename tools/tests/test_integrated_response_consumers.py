@@ -43,7 +43,7 @@ class IntegratedResponseConsumerTests(unittest.TestCase):
             actual = subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + component], text=True).strip()
             if actual != expected:
                 raise RuntimeError('Unexpected committed App dependency pin: ' + component)
-        engine, app = Path(ENGINE).resolve() / 'IRGS_3_3', Path(APP).resolve() / 'IRGS_Web'
+        engine, app = Path(ENGINE).resolve() / 'fulcrum', Path(APP).resolve() / 'app'
         os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(CATALOG)
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name in ('server', 'rise_campaigns', 'gameplay_views', 'local_presentation',

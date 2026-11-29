@@ -9,12 +9,12 @@ import sys
 
 from tools.tests import test_intent_world_draft_consumers as prior
 from tools.tests import test_current_ordinary_consumers as current
-sys.path.insert(0, str(current.ROOT / 'IRGS_Catalog'))
+sys.path.insert(0, str(current.ROOT / 'catalog'))
 import adopted_consequences_evaluation as selection
 
 ENGINE = os.environ.get('IRGS_ADOPTED_ENGINE_SOURCE')
 APP = os.environ.get('IRGS_ADOPTED_APP_SOURCE')
-FIXTURE = current.ROOT / 'IRGS_Catalog/evaluation/adopted_consequences_v1'
+FIXTURE = current.ROOT / 'catalog/evaluation/adopted_consequences_v1'
 
 
 class AdoptedConsequencesConsumers(prior.CandidateIntentWorldConsumers):
@@ -35,8 +35,8 @@ class AdoptedConsequencesConsumers(prior.CandidateIntentWorldConsumers):
         for name, sha in (('Engine', selected['app_engine_pin']), ('Catalog', selected['app_catalog_pin'])):
             if subprocess.check_output(['git', '-C', APP, 'rev-parse', 'HEAD:' + name], text=True).strip() != sha:
                 raise RuntimeError('Wrong App committed pin')
-        engine, app = Path(ENGINE).resolve() / 'IRGS_3_3', Path(APP).resolve() / 'IRGS_Web'
-        os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(current.ROOT / 'IRGS_Catalog')
+        engine, app = Path(ENGINE).resolve() / 'fulcrum', Path(APP).resolve() / 'app'
+        os.environ['IRGS_ENGINE_ROOT'], os.environ['IRGS_CATALOG_ROOT'] = str(engine), str(current.ROOT / 'catalog')
         sys.path[:0] = [str(app), str(engine / 'runtime')]
         for name, source in [('server', app), ('solo_provider', engine), ('openai_proposals', engine),
                              ('world_draft', engine), ('offline_responses', engine), ('core_world', engine)]:

@@ -17,7 +17,7 @@ def source_files(root):
 
 def refresh(component):
     if component == 'engine':
-        base = ROOT / 'IRGS_3_3'
+        base = ROOT / 'fulcrum'
         release = json.loads((base / 'release.json').read_text())
         paths = {base / name for name in release['files_sha256'] if (base / name).is_file()}
         for directory in ('runtime', 'catalog', 'Core', 'data'):
@@ -25,14 +25,14 @@ def refresh(component):
         release.pop('host_sha256', None)
         release['component'] = 'IRGS-Engine'
     elif component == 'catalog':
-        base = ROOT / 'IRGS_Catalog'
+        base = ROOT / 'catalog'
         release = {'schema_version': 1, 'component': 'IRGS-Catalog',
             'scope': 'Campaign discovery and design source; no runtime or release authorization.'}
         paths = set(source_files(base)) - {base / 'release.json'}
     else:
-        base = ROOT / 'IRGS_Web'
+        base = ROOT / 'app'
         release = {'schema_version': 1, 'component': 'IRGS-APP-WEB', 'selected_core': '3.3',
-            'engine_dependency': 'Pinned Engine submodule in the standalone app; sibling IRGS_3_3 in joined IRGS.'}
+            'engine_dependency': 'Pinned Engine submodule in the standalone app; sibling fulcrum in joined IRGS.'}
         paths = set(source_files(base)) - {base / 'release.json'}
     release['files_sha256'] = {p.relative_to(base).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
         for p in sorted(paths)}
