@@ -1,0 +1,58 @@
+{
+  "catalogue_id": "H03",
+  "tier_code": "RISE",
+  "title": "Silesian village foundation",
+  "tagline": "Read the terms before raising the roof.",
+  "approval": {
+    "identity": "existing held Rise family ID; opening text proposed",
+    "premise": "draft_unapproved",
+    "public_preview": "requires_approval",
+    "implementation": "not_implemented_by_this_packet",
+    "playability_designation": "held",
+    "launch_control_enabled": false
+  },
+  "catalogue_status": "proposed_unselected",
+  "public": {
+    "setting_label": "Silesian village foundation",
+    "period_label": "Date and locality unselected",
+    "synopsis": "A group considers joining a village foundation. A purported charter offers terms, while neighbours have questions about boundaries, labour and the uses they already hold.",
+    "playable_perspectives": [
+      "Household member",
+      "Independent newcomer"
+    ],
+    "featured_experiences": [
+      "Receiving and checking terms",
+      "Securing a livelihood",
+      "Negotiating with independent households"
+    ]
+  },
+  "design": {
+    "setting_kind": "historical_research_required",
+    "opening_received_information": [
+      "A received charter claim, not automatic authority",
+      "A household roster chosen by the player",
+      "Known access route and disclosed supplies"
+    ],
+    "possible_attempts": [
+      "Ask for the charter to be explained",
+      "Walk the proposed bounds with available witnesses",
+      "Negotiate an actual work contribution"
+    ],
+    "historical_cultural_validation": true,
+    "additional_dependencies": [
+      "Date, charter language and jurisdiction",
+      "Local and migrant households without a fixed ethnic hierarchy",
+      "Existing rights, dues and translation uncertainty"
+    ],
+    "player_agency_requirement": "No forced acceptance, speech, allegiance, marriage or voluntary movement.",
+    "core_integration_policy": "Use the existing Core; content establishes no new state owner or resolver.",
+    "acceptance_checks": [
+      "Verify source and authority of each permission",
+      "Allocate every opening good to one real account",
+      "Keep each character's received information separate",
+      "Show a safe refusal or alternative livelihood where physically supported",
+      "Qualify save/reload and no duplicate effects before enabling play"
+    ],
+    "source_archive": "Engine settlement_setup.FAMILIES at pinned review source; this packet supplies original proposed prose"
+  }
+}

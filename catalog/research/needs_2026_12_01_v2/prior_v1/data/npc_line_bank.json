@@ -1,0 +1,370 @@
+{
+  "schema_version": 1,
+  "status": "Proposed authoring sidecar; no runtime parser claimed",
+  "runtime_adoption": false,
+  "lines": [
+    {
+      "id": "welcome",
+      "setting": "greywater-fictional",
+      "situation": "greeting",
+      "trait_tag": "neutral",
+      "text": "You are welcome to speak. Tell me what you need.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "cautious_terms",
+      "setting": "greywater-fictional",
+      "situation": "offer_received",
+      "trait_tag": "caution_high",
+      "text": "Let us be clear about what is offered and what is owed.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "generous_limit",
+      "setting": "greywater-fictional",
+      "situation": "help_request_received",
+      "trait_tag": "generosity_high",
+      "text": "I would help if I can spare it. I must reckon my own household first.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "refuse_short",
+      "setting": "greywater-fictional",
+      "situation": "engine_decided_refusal",
+      "trait_tag": "neutral",
+      "text": "I cannot spare that today.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "accept_terms",
+      "setting": "greywater-fictional",
+      "situation": "engine_decided_acceptance",
+      "trait_tag": "neutral",
+      "text": "Those are the terms I am willing to accept.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "work_start",
+      "setting": "greywater-fictional",
+      "situation": "work_decision_recorded",
+      "trait_tag": "diligence_high",
+      "text": "I have work to finish before I can take on more.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "careful_work",
+      "setting": "greywater-fictional",
+      "situation": "work_discussion_received",
+      "trait_tag": "caution_high",
+      "text": "A little care now may save the same job twice.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "proud_work",
+      "setting": "greywater-fictional",
+      "situation": "work_discussion_received",
+      "trait_tag": "pride_high",
+      "text": "Judge the work when you have seen it.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "plain_price",
+      "setting": "greywater-fictional",
+      "situation": "received_price_available",
+      "trait_tag": "neutral",
+      "text": "The price is {price}. That is what I am asking.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "barter_terms",
+      "setting": "greywater-fictional",
+      "situation": "received_barter_terms_available",
+      "trait_tag": "neutral",
+      "text": "These are the goods in the exchange: {terms}.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "debt_reminder",
+      "setting": "greywater-fictional",
+      "situation": "own_open_obligation",
+      "trait_tag": "neutral",
+      "text": "We still have the work we agreed on to settle.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "debt_kept",
+      "setting": "greywater-fictional",
+      "situation": "own_obligation_settled",
+      "trait_tag": "neutral",
+      "text": "The work is done. I have recorded it as settled.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "debt_late",
+      "setting": "greywater-fictional",
+      "situation": "own_obligation_lapsed",
+      "trait_tag": "pride_high",
+      "text": "I will not pretend the missed day did not matter.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "repair_request",
+      "setting": "greywater-fictional",
+      "situation": "own_repair_need_known",
+      "trait_tag": "neutral",
+      "text": "I need someone to look at the work before naming a price.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "unknown_event",
+      "setting": "greywater-fictional",
+      "situation": "asked_about_unreceived_event",
+      "trait_tag": "neutral",
+      "text": "I was not there. I cannot tell you what happened.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "hearsay",
+      "setting": "greywater-fictional",
+      "situation": "received_testimony_only",
+      "trait_tag": "neutral",
+      "text": "That is what I was told; I did not see it myself.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "witness",
+      "setting": "greywater-fictional",
+      "situation": "own_observation_available",
+      "trait_tag": "neutral",
+      "text": "What I saw was this: {observation}.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "clarify",
+      "setting": "greywater-fictional",
+      "situation": "engine_requests_clarification",
+      "trait_tag": "neutral",
+      "text": "Which person or thing do you mean?",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "sociable",
+      "setting": "greywater-fictional",
+      "situation": "safe_local_conversation",
+      "trait_tag": "sociability_high",
+      "text": "There is time for a word while we wait.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "quiet",
+      "setting": "greywater-fictional",
+      "situation": "safe_local_conversation",
+      "trait_tag": "sociability_low",
+      "text": "Ask plainly, and I will answer what I know.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "help_thanks",
+      "setting": "greywater-fictional",
+      "situation": "received_help_completed",
+      "trait_tag": "generosity_high",
+      "text": "You helped when it mattered. I have not forgotten it.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "refusal_calm",
+      "setting": "greywater-fictional",
+      "situation": "own_request_refused",
+      "trait_tag": "caution_high",
+      "text": "Then I must look for another way.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "no_proxy_consent",
+      "setting": "greywater-fictional",
+      "situation": "asked_to_commit_other_person",
+      "trait_tag": "neutral",
+      "text": "You must ask them. I cannot promise their answer.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "deescalate",
+      "setting": "greywater-fictional",
+      "situation": "engine_decided_deescalation",
+      "trait_tag": "neutral",
+      "text": "Take a step back. We can speak before this goes further.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "injury_care",
+      "setting": "greywater-fictional",
+      "situation": "observed_injury_and_engine_care_offer",
+      "trait_tag": "neutral",
+      "text": "Sit where I can see the wound. I can offer the care I have.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "child_report",
+      "setting": "greywater-fictional",
+      "situation": "own_safe_observation",
+      "trait_tag": "age_appropriate",
+      "text": "I saw {observation}. I do not know what came after.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "seed_concern",
+      "setting": "greywater-fictional",
+      "situation": "own_seed_reserve_known",
+      "trait_tag": "caution_high",
+      "text": "If we eat the seed, what will we sow next?",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "winter_fodder",
+      "setting": "greywater-fictional",
+      "situation": "own_fodder_assessment_known",
+      "trait_tag": "diligence_high",
+      "text": "We must count the fodder before taking on more animals.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "boundary",
+      "setting": "greywater-fictional",
+      "situation": "received_disputed_boundary_claim",
+      "trait_tag": "neutral",
+      "text": "That is a claim about the boundary. Who heard the agreement?",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "meeting",
+      "setting": "greywater-fictional",
+      "situation": "received_meeting_notice",
+      "trait_tag": "neutral",
+      "text": "Bring the question when the meeting is called.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "ledger_correction",
+      "setting": "greywater-fictional",
+      "situation": "own_record_correction_authorised",
+      "trait_tag": "neutral",
+      "text": "Then the record must show the correction and why it was made.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    },
+    {
+      "id": "leave_open",
+      "setting": "greywater-fictional",
+      "situation": "local_conversation_closing",
+      "trait_tag": "neutral",
+      "text": "You have heard my answer. The next choice is yours.",
+      "selection_owner": "Engine",
+      "requires": "A committed or explicitly selected speech decision and legitimate speaker knowledge; narration cannot select this as an NPC action.",
+      "effects": "None; text is presentation only."
+    }
+  ],
+  "unsupported_future_traits": [
+    {
+      "trait": "courage",
+      "note": "Approaching an acknowledged danger; never automatic fearlessness.",
+      "status": "Awaiting C2.3 engine support; no values assigned"
+    },
+    {
+      "trait": "honesty",
+      "note": "How a speaker handles what they know; false belief is distinct from intentional deceit.",
+      "status": "Awaiting C2.3 engine support; no values assigned"
+    },
+    {
+      "trait": "temper",
+      "note": "Response to frustration; never an inevitable assault.",
+      "status": "Awaiting C2.3 engine support; no values assigned"
+    },
+    {
+      "trait": "ambition",
+      "note": "Longer-term aspirations; no entitlement to office.",
+      "status": "Awaiting C2.3 engine support; no values assigned"
+    },
+    {
+      "trait": "piety",
+      "note": "Personal religious commitments within a selected setting; no generic moral score.",
+      "status": "Awaiting C2.3 engine support; no values assigned"
+    },
+    {
+      "trait": "loyalty",
+      "note": "Commitment to a specific person or institution, not universal obedience.",
+      "status": "Awaiting C2.3 engine support; no values assigned"
+    },
+    {
+      "trait": "curiosity",
+      "note": "Interest in accessible new information; no omniscience.",
+      "status": "Awaiting C2.3 engine support; no values assigned"
+    },
+    {
+      "trait": "patience",
+      "note": "Tolerance of delay; no guarantee a promise will be kept.",
+      "status": "Awaiting C2.3 engine support; no values assigned"
+    }
+  ],
+  "placeholder_policy": "Only engine-supplied received values may fill placeholders. If missing, do not use that line; never fabricate a price, observation or agreement."
+}

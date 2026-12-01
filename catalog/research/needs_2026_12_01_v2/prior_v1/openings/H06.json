@@ -1,0 +1,58 @@
+{
+  "catalogue_id": "H06",
+  "tier_code": "RISE",
+  "title": "Prairie homestead",
+  "tagline": "A line on a map is only the beginning.",
+  "approval": {
+    "identity": "existing held Rise family ID; opening text proposed",
+    "premise": "draft_unapproved",
+    "public_preview": "requires_approval",
+    "implementation": "not_implemented_by_this_packet",
+    "playability_designation": "held",
+    "launch_control_enabled": false
+  },
+  "catalogue_status": "proposed_unselected",
+  "public": {
+    "setting_label": "Prairie homestead",
+    "period_label": "Date and locality unselected",
+    "synopsis": "A household reaches a proposed homestead and must establish legal access, water, shelter and a livelihood. A surveyed line does not erase anyone's existing rights.",
+    "playable_perspectives": [
+      "Household member",
+      "Independent newcomer"
+    ],
+    "featured_experiences": [
+      "Receiving and checking terms",
+      "Securing a livelihood",
+      "Negotiating with independent households"
+    ]
+  },
+  "design": {
+    "setting_kind": "historical_research_required",
+    "opening_received_information": [
+      "A claim or application whose legal effect needs verification",
+      "Known water access or explicit uncertainty",
+      "Actual transport, tools and provisions"
+    ],
+    "possible_attempts": [
+      "Check the claim and jurisdiction",
+      "Inspect water and shelter options",
+      "Seek paid work or negotiate help"
+    ],
+    "historical_cultural_validation": true,
+    "additional_dependencies": [
+      "Country, exact date and applicable land system",
+      "Indigenous presence, rights and impacts, researched locally",
+      "Crop suitability, transport and winter risk"
+    ],
+    "player_agency_requirement": "No forced acceptance, speech, allegiance, marriage or voluntary movement.",
+    "core_integration_policy": "Use the existing Core; content establishes no new state owner or resolver.",
+    "acceptance_checks": [
+      "Verify source and authority of each permission",
+      "Allocate every opening good to one real account",
+      "Keep each character's received information separate",
+      "Show a safe refusal or alternative livelihood where physically supported",
+      "Qualify save/reload and no duplicate effects before enabling play"
+    ],
+    "source_archive": "Engine settlement_setup.FAMILIES at pinned review source; this packet supplies original proposed prose"
+  }
+}

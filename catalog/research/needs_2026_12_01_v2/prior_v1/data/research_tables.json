@@ -1,0 +1,624 @@
+{
+  "schema_version": 1,
+  "status": "Proposed",
+  "topics": [
+    {
+      "id": "G1.1",
+      "title": "Diet",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Adult energy planning envelope",
+          "unit": "kcal/person/day",
+          "low": 2000,
+          "typical": 2500,
+          "high": 3200,
+          "basis": "modern physiological analogue",
+          "source": "S07",
+          "confidence": "medium for design; low as medieval intake",
+          "notes": "Retains current adult design values as a sensitivity envelope, not a population measurement."
+        },
+        {
+          "quantity": "Young child reference examples",
+          "unit": "kcal/person/day",
+          "low": 950,
+          "typical": 1150,
+          "high": 1350,
+          "basis": "modern age-specific examples",
+          "source": "S08",
+          "confidence": "high for the cited examples; low as a universal under-five value",
+          "notes": "Examples span ages one to five and differing reference bodies, not statistical quantiles. Infants need a separate feeding model."
+        }
+      ],
+      "practice": "Meals should consume actual grain, pulses, vegetables and animal foods available to the household. Harvest allowances are unusually generous occupational evidence (S03); do not use them as a village-wide ration. Fasting and scarcity affect composition. Calories alone do not establish nutritional adequacy."
+    },
+    {
+      "id": "G1.2",
+      "title": "Food storage and spoilage",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Annual dry-grain loss sensitivity",
+          "unit": "percent/year",
+          "low": 5,
+          "typical": 10,
+          "high": 20,
+          "basis": "authored sensitivity informed by storage research",
+          "source": "S04",
+          "confidence": "low",
+          "notes": "Only the middle value resembles a modern comparison discussed by the source. This is not a measured medieval low/mean/high."
+        },
+        {
+          "quantity": "Current 3 bp daily compounded loss",
+          "unit": "percent/year",
+          "low": null,
+          "typical": 10.37,
+          "high": null,
+          "basis": "calculation from source data",
+          "source": "ENGINE",
+          "confidence": "high arithmetic",
+          "notes": "1-(1-0.0003)^365. The daily floor for tiny stocks and handling losses need separate review."
+        }
+      ],
+      "practice": "Store grain dry, ventilate it and protect it from vermin. Barn sheaves, loose granary grain and household stores are different. Salted, smoked, dried and fresh foods need separate moisture, season and storage models; precise medieval shelf-life distributions remain unqualified."
+    },
+    {
+      "id": "G1.3",
+      "title": "Crops and farming",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Barley harvest-to-seed ratio",
+          "unit": "ratio",
+          "low": 2,
+          "typical": 3.75,
+          "high": 6,
+          "basis": "historical anchor plus authored sensitivity bounds",
+          "source": "S02",
+          "confidence": "medium",
+          "notes": "3.75 is Campbell's Alciston 1378 worked example. 2 and 6 are proposed scenario bounds, not database percentiles. Establish whether an account yield is already net of tithe before applying dues."
+        },
+        {
+          "quantity": "Current barley seed application",
+          "unit": "kg/100 m2",
+          "low": null,
+          "typical": 1.5,
+          "high": null,
+          "basis": "authored branch baseline",
+          "source": "ENGINE",
+          "confidence": "unverified historical rate",
+          "notes": "Keep pending local-account extraction and historical measure conversion. Gross harvest must reserve the next sowing."
+        }
+      ],
+      "practice": "Autumn and spring sowings, soil, fallow, livestock manure and harvest labour must be represented separately. A thirty-day repeatable crop is play time, not medieval agronomy. Northern French regional calendars still need local sources; do not transplant English yields unchanged."
+    },
+    {
+      "id": "G1.4",
+      "title": "Labour and working time",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Roman wheat cultivation example",
+          "unit": "person-days/iugerum",
+          "low": null,
+          "typical": 10.5,
+          "high": null,
+          "basis": "prescriptive ancient source",
+          "source": "S19",
+          "confidence": "medium for the prescription",
+          "notes": "Book II.12; includes distinct ploughing, harrowing, hoeing, weeding and reaping tasks, not simply hand digging."
+        },
+        {
+          "quantity": "Roman barley cultivation example",
+          "unit": "person-days/iugerum",
+          "low": null,
+          "typical": 6.5,
+          "high": null,
+          "basis": "prescriptive ancient source",
+          "source": "S19",
+          "confidence": "medium for the prescription",
+          "notes": "Not an English medieval productivity measurement."
+        },
+        {
+          "quantity": "Medieval task rates for felling, digging, reaping and building",
+          "unit": "person-hours/task",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "research gap",
+          "source": "S24",
+          "confidence": "unqualified",
+          "notes": "The branch's task rates remain game estimates; no newly verified universal replacement is supplied."
+        }
+      ],
+      "practice": "Separate active labour, elapsed drying/fermenting/burning time, animal traction, crew size and transport. Building or tanning output cannot be calibrated from a one-worker-hour recipe alone. Working days and seasonal work length require occupation and date-specific evidence."
+    },
+    {
+      "id": "G1.5",
+      "title": "Livestock",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Peterborough cow milk equivalent",
+          "unit": "historical gallons/lactation",
+          "low": 100,
+          "typical": 115,
+          "high": 130,
+          "basis": "estate study; midpoint calculated",
+          "source": "S05",
+          "confidence": "medium",
+          "notes": "Do not silently convert medieval gallons to modern imperial gallons; milk for calves is not saleable surplus."
+        },
+        {
+          "quantity": "Sheep fleece proposal",
+          "unit": "g/head/year",
+          "low": 500,
+          "typical": 800,
+          "high": 1200,
+          "basis": "historical anchor plus proposed envelope",
+          "source": "S05",
+          "confidence": "medium for the vicinity of the anchor; low for bounds",
+          "notes": "The estate discussion gives about 0.79 kg; 800 g is the proposed rounded baseline, not an all-England mean."
+        }
+      ],
+      "practice": "Milk requires a recent birth, feed and care. Keep gross output, calf consumption and household use distinct. Wool is seasonal; meat is a slaughter event. Breed, body mass, common rights, winter fodder, eggs, pasture and mortality rates still need disaggregated local evidence."
+    },
+    {
+      "id": "G1.6",
+      "title": "Buildings",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Historical bill of materials and labour distribution",
+          "unit": "kg and person-hours/building",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "research gap",
+          "source": "S21",
+          "confidence": "unqualified",
+          "notes": "Do not relabel the existing 45 building recipes as measured reconstructions."
+        },
+        {
+          "quantity": "Universal one-year total decay",
+          "unit": "years to zero condition",
+          "low": null,
+          "typical": 1,
+          "high": null,
+          "basis": "current authored baseline; historical claim rejected",
+          "source": "ENGINE",
+          "confidence": "high source inspection; low realism",
+          "notes": "Review as an abstract repair-demand meter. Structural life, roof wear and damage events should be separate."
+        }
+      ],
+      "practice": "Timber frames, wall infill, roofs and foundations have distinct maintenance cycles. Historic surviving thatch layers support repair and replacement over time, not an automatic complete annual collapse. Local timber sizes, water management and hauling distances are needed before increasing numerical precision."
+    },
+    {
+      "id": "G1.7",
+      "title": "Tools and clothing",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Universal axe expiry",
+          "unit": "working hours",
+          "low": 300,
+          "typical": 600,
+          "high": 1200,
+          "basis": "authored test envelope",
+          "source": "ENGINE",
+          "confidence": "low",
+          "notes": "600 is the existing value; bounds are scenario tests, not observed historical tool lives."
+        },
+        {
+          "quantity": "Clothing replacement and iron per tool",
+          "unit": "years/item and kg/item",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "research gap",
+          "source": "S23, S24",
+          "confidence": "unqualified",
+          "notes": "Retain repair, rehafting, sharpening, patching and reuse as distinct activities."
+        }
+      ],
+      "practice": "Rural clothing uses layered garments rather than a single expendable cloth token. Museum reconstructions and finds support materials and construction; they do not establish one wardrobe count or replacement interval. Do not confuse grinding an edge with destroying the whole iron head."
+    },
+    {
+      "id": "G1.8",
+      "title": "Prices and wages",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "English farm day wage, 1300s–1340s estimates",
+          "unit": "d/day",
+          "low": 1.32,
+          "typical": 1.46,
+          "high": 1.51,
+          "basis": "historical estimated decade series",
+          "source": "S01",
+          "confidence": "medium",
+          "notes": "Range and representative decade values from Table 1, not individual-worker percentiles."
+        },
+        {
+          "quantity": "English farm day wage, 1370s–1440s estimates",
+          "unit": "d/day",
+          "low": 2.97,
+          "typical": 3.46,
+          "high": 3.65,
+          "basis": "historical estimated decade series",
+          "source": "S01",
+          "confidence": "medium",
+          "notes": "Use a dated profile. Meals, season, place and occupation prevent a universal rate."
+        }
+      ],
+      "practice": "The branch's 1.5d labourer day resembles an early-fourteenth-century anchor more than a 1415 default. Prices need local units and dates. The data candidate below repairs model margins at the existing authored wage scale; it is not a historical price list."
+    },
+    {
+      "id": "G1.9",
+      "title": "Money, cash, credit and barter",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "English accounting equivalence",
+          "unit": "pence/pound",
+          "low": 240,
+          "typical": 240,
+          "high": 240,
+          "basis": "accounting identity",
+          "source": "ENGINE",
+          "confidence": "high arithmetic",
+          "notes": "Twelve pence/shilling and twenty shillings/pound; denominations are not proof every household holds cash."
+        },
+        {
+          "quantity": "Household cash stocks or general credit rate",
+          "unit": "coins/household or percent/year",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "research gap",
+          "source": "S10, S14",
+          "confidence": "unqualified",
+          "notes": "Northern French account systems and local debts must be researched separately."
+        }
+      ],
+      "practice": "Keep monetary accounting, actual coin availability, barter and delayed payment distinct. A common price unit can value a debt without a coin moving. The model's 80% trader buying rate and eight-visit bad-debt rule are published game rules, not historical defaults."
+    },
+    {
+      "id": "G1.10",
+      "title": "Population",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Fertility stress-test envelope",
+          "unit": "births/eligible woman/year",
+          "low": 0.2,
+          "typical": 0.28,
+          "high": 0.35,
+          "basis": "authored sensitivity",
+          "source": "ENGINE",
+          "confidence": "low",
+          "notes": "These are model targets, not demographic estimates extracted from the cited mortality research."
+        },
+        {
+          "quantity": "Infant mortality, marriage ages and life expectancy",
+          "unit": "probability and years",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "research gap",
+          "source": "S25",
+          "confidence": "unqualified",
+          "notes": "Do not infer a general survival table from one cemetery or conflate life expectancy at birth with remaining adult life."
+        }
+      ],
+      "practice": "Use age-specific hazards, births separated by pregnancy and postpartum time, and explicit migration. The branch uses eligibility and monthly pairing abstractions; those should not be described as historical courtship. The threshold review records the differences between its prose and age-boundary code."
+    },
+    {
+      "id": "G1.11",
+      "title": "Health and care",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Universal starvation death or recovery timer",
+          "unit": "days",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "historical/medical calibration gap",
+          "source": "S25",
+          "confidence": "unqualified",
+          "notes": "Keep adopted warning rules labelled game rules. No researched replacement death timer is proposed."
+        },
+        {
+          "quantity": "Injury healing or childbirth risk",
+          "unit": "days or probability",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "research gap",
+          "source": "S25",
+          "confidence": "unqualified",
+          "notes": "No universal rate is supported by the opened material."
+        }
+      ],
+      "practice": "Record illness, nutrition, wounds and treatment as distinct causes with uncertain courses. Medieval evidence of survival and morbidity is selective. A healer may provide observable care without granting guaranteed recovery or a fixed causal effect unsupported by the selected model."
+    },
+    {
+      "id": "G1.12",
+      "title": "Village government",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Universal village council size or election interval",
+          "unit": "seats or days",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "no universal historical value",
+          "source": "S10",
+          "confidence": "high that local evidence is required",
+          "notes": "The game's three seats, annual election and population bands remain authored."
+        }
+      ],
+      "practice": "Choose actual jurisdictions and source local custom: manor, parish, borough and crown officers can overlap. A reeve is not automatically a modern elected chief, and a hamlet does not automatically gain a mayor at a head-count threshold. Authority needs its own record."
+    },
+    {
+      "id": "G1.13",
+      "title": "Law and crime",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "London/York homicide estimate",
+          "unit": "deaths/100000 person-years",
+          "low": 20,
+          "typical": 25,
+          "high": 30,
+          "basis": "historical reconstruction; midpoint derived",
+          "source": "S06",
+          "confidence": "medium",
+          "notes": "Population denominators and missing records limit precision."
+        },
+        {
+          "quantity": "Oxford homicide estimate",
+          "unit": "deaths/100000 person-years",
+          "low": 90,
+          "typical": 100,
+          "high": 110,
+          "basis": "historical reconstruction; midpoint derived",
+          "source": "S06",
+          "confidence": "medium",
+          "notes": "Exceptional urban case; not a village setting or per-contest lethality estimate."
+        }
+      ],
+      "practice": "Coroners investigate fatal incidents, not a representative sample of every shove or argument. Accusation, testimony, proof, judgement and collection of a fine need distinct records. Rates of nonfatal quarrels and everyday settlements remain unqualified."
+    },
+    {
+      "id": "G1.14",
+      "title": "Taxes and dues",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Carlisle 1377 poll-tax levy",
+          "unit": "d/liable person",
+          "low": 4,
+          "typical": 4,
+          "high": 4,
+          "basis": "edited historical account",
+          "source": "S13",
+          "confidence": "high for that levy",
+          "notes": "One event, age and exemptions matter; do not repeat annually."
+        },
+        {
+          "quantity": "Total burden of rent, tithe, labour and tolls",
+          "unit": "share of output",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "local-custom research gap",
+          "source": "S10, S12",
+          "confidence": "unqualified",
+          "notes": "The game's communal harvest tenth is not automatically a parish tithe or a national tax."
+        }
+      ],
+      "practice": "Separate recipient, liability, assessment base, period, exemptions, arrears and actual collection. A church tithe does not pay the village treasury by default. Export customs cannot be substituted for a local market toll."
+    },
+    {
+      "id": "G1.15",
+      "title": "Markets and trade",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Selected weekly market interval",
+          "unit": "days",
+          "low": 7,
+          "typical": 7,
+          "high": 7,
+          "basis": "conditional institution design",
+          "source": "S11",
+          "confidence": "high only after verifying a particular market",
+          "notes": "Not every settlement has a market, and a grant is not proof of operation."
+        },
+        {
+          "quantity": "Market distance, fair duration and merchant demand",
+          "unit": "km, days and quantity",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "place-specific research gap",
+          "source": "S11",
+          "confidence": "unqualified",
+          "notes": "Attach researched place/date evidence before assigning routes or finite demand."
+        }
+      ],
+      "practice": "A market gathers sellers and buyers under particular rights; it is not an infinite household resupply action. Keep annual fairs distinct from weekly markets. Supplies, unsold stock, money and return travel all remain real."
+    },
+    {
+      "id": "G1.16",
+      "title": "Transport",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Walking speed and carried load calibration",
+          "unit": "km/h and kg/person",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "research gap",
+          "source": "ENGINE",
+          "confidence": "unqualified",
+          "notes": "The current 25 kg carrying cap is a game assumption; no source-backed universal road speed is supplied."
+        }
+      ],
+      "practice": "Price travel by distance, load, terrain, weather and rests, with routes and river crossings explicit. Vehicle capacity differs from one worker's carrying limit. Pack animals, carts and water transport require separate capacity and cost evidence."
+    },
+    {
+      "id": "G1.17",
+      "title": "Seasons, weather and disasters",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Great Famine core episode",
+          "unit": "calendar years",
+          "low": 1315,
+          "typical": 1316,
+          "high": 1317,
+          "basis": "historical climate study",
+          "source": "S09",
+          "confidence": "high for the dated episode",
+          "notes": "Year numbers identify the episode; they are not low/typical/high annual probabilities."
+        },
+        {
+          "quantity": "Bad-year recurrence and local weather distribution",
+          "unit": "probability/year",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "regional research gap",
+          "source": "S09",
+          "confidence": "unqualified",
+          "notes": "Do not turn one correlated multiyear crisis into an independent yearly die roll."
+        }
+      ],
+      "practice": "Use seasonal crop windows and correlated wet/cold/dry sequences. England and northern France share some broad shocks but differ locally. The compressed play year needs an explicit binding to a civil calendar before holy days, sowing and livestock seasons can be combined."
+    },
+    {
+      "id": "G1.18",
+      "title": "Fuel",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Charcoal conversion sensitivity",
+          "unit": "percent wood mass retained",
+          "low": 10,
+          "typical": 20,
+          "high": 25,
+          "basis": "modern traditional-kiln analogue",
+          "source": "S17",
+          "confidence": "medium as an analogue; low as medieval calibration",
+          "notes": "Specify dry/green basis. The existing five-to-one conversion is the 20% scenario, not proof of hourly throughput."
+        },
+        {
+          "quantity": "Domestic annual fuel demand",
+          "unit": "kg/household/year",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "research gap",
+          "source": "S21",
+          "confidence": "unqualified",
+          "notes": "Industry, baking and brewing must be separate from heating and cooking demand."
+        }
+      ],
+      "practice": "Gathering rights matter as well as wood availability. Coppice, fallen wood, peat and charcoal are different stocks and processes. Charcoal burning consumes elapsed time and needs monitoring even if active work is compressed."
+    },
+    {
+      "id": "G1.19",
+      "title": "Skills, training and literacy",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Formal London apprenticeship planning range",
+          "unit": "years",
+          "low": 7,
+          "typical": 8,
+          "high": 10,
+          "basis": "historical training context; representative midpoint",
+          "source": "S22",
+          "confidence": "medium",
+          "notes": "Contract terms are not a universal skill curve; rural and other-regional learning differs."
+        },
+        {
+          "quantity": "Skill gain, decay and literacy prevalence",
+          "unit": "points/hour and percent",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "research gap",
+          "source": "S22",
+          "confidence": "unqualified",
+          "notes": "No historical evidence supports a universal points-per-hour equation."
+        }
+      ],
+      "practice": "Separate legal completion, practical competence, teaching time and skill-specific practice. Reading, writing and accounts need not be one ability. The draft skill list gives learning inputs without adopting numerical gain or disuse rates."
+    },
+    {
+      "id": "G1.20",
+      "title": "Fights and contests",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Fatality conditional on a brawl or blow",
+          "unit": "probability/contest",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "not inferable from homicide counts",
+          "source": "S06",
+          "confidence": "unqualified",
+          "notes": "Do not convert annual deaths into a combat probability. U2 remains for the user's decision with Claude's options."
+        }
+      ],
+      "practice": "Distinguish intent to hurt, weapon use, actual contact, injury and later complications. Witnesses can receive a local event without learning hidden motives. The content package supplies reactions, not outcomes or a new resolver."
+    },
+    {
+      "id": "G1.21",
+      "title": "Social life, culture and faith",
+      "setting": "England and northern France c.1300–1450 unless the row explicitly identifies a comparator",
+      "status": "research draft; not complete historical calibration",
+      "measurements": [
+        {
+          "quantity": "Universal days forbidden to work",
+          "unit": "days/year",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "basis": "local-practice research gap",
+          "source": "S16",
+          "confidence": "unqualified",
+          "notes": "Feasts, fasts, occupations, household observance and exemptions vary."
+        }
+      ],
+      "practice": "Use dated local calendars. Baptism, marriage, funerals and communal obligations have participants and costs; do not grant a numerical piety or social penalty from attendance alone. The draft culture file separates customary expectations from physical or legal effects."
+    }
+  ]
+}

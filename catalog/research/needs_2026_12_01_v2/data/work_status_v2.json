@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "G1.1",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.2",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.3",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.4",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.5",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.6",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.7",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.8",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.9",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.10",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.11",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.12",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.13",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.14",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.15",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.16",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.17",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.18",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.19",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.20",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G1.21",
+      "status": "draft evidence; calibration incomplete",
+      "artifact": "RESEARCH_TABLES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G2.1",
+      "status": "dated forms delivered; distributions incomplete",
+      "artifact": "NAMES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G2.2",
+      "status": "cast and cards proposed; integration pending",
+      "artifact": "GREYWATER_CHARACTERS_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G2.3",
+      "status": "authored lines delivered; selector not implemented",
+      "artifact": "LINE_BANK_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G2.4",
+      "status": "descriptions delivered; current ID coverage checked",
+      "artifact": "prior_v1/DESCRIPTIONS.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G2.5",
+      "status": "bounded dossiers; local specialist work incomplete",
+      "artifact": "CULTURE_AND_FAITH_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G2.6",
+      "status": "held writing and format proposals; no starts enabled",
+      "artifact": "OPENING_SCENES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G3.1",
+      "status": "current review delivered; U4 remains open",
+      "artifact": "THRESHOLD_REVIEW_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G3.2",
+      "status": "partial proposed values; no unqualified replacements invented",
+      "artifact": "DATA_CANDIDATES_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G3.3",
+      "status": "three stat options delivered; U1 remains open",
+      "artifact": "DECISION_OPTIONS_V2.md",
+      "runtime_adoption": false
+    },
+    {
+      "id": "G3.4",
+      "status": "three balance options delivered; U3 remains open",
+      "artifact": "DECISION_OPTIONS_V2.md",
+      "runtime_adoption": false
+    }
+  ]
+}

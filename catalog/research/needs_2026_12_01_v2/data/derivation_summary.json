@@ -1,0 +1,10 @@
+{
+  "topics": 21,
+  "measurements": 60,
+  "new_measurements": 23,
+  "sources": 48,
+  "numeric_source_lines": 328,
+  "process_margin_cases": 104,
+  "forge_margin_cases": 40,
+  "proposed_changes": 13
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "id": "fulcrum-currencies-1",
+  "status": "authored price levels for play; not historical calibration",
+  "note": "Money is held as a whole number of the setting's smallest coin. A setting's price level says how many of those coins buy goods worth 1 kg of barley; every other price follows the published value table.",
+  "currencies": {
+    "medieval_english": {
+      "label": "pounds, shillings and pence",
+      "base": "farthing",
+      "denominations": [
+        [
+          "pound",
+          "£",
+          960
+        ],
+        [
+          "shilling",
+          "s",
+          48
+        ],
+        [
+          "penny",
+          "d",
+          4
+        ],
+        [
+          "farthing",
+          "f",
+          1
+        ]
+      ],
+      "base_per_kg_barley": 1,
+      "settings": [
+        "medieval",
+        "rise-greywater",
+        "hundred-years-war"
+      ],
+      "note": "A quarter of barley (about 200 kg) at about 4 shillings."
+    },
+    "roman_republic": {
+      "label": "denarii, sestertii and asses",
+      "base": "quadrans",
+      "denominations": [
+        [
+          "aureus",
+          "aur.",
+          1600
+        ],
+        [
+          "denarius",
+          "den.",
+          64
+        ],
+        [
+          "sestertius",
+          "HS",
+          16
+        ],
+        [
+          "as",
+          "as",
+          4
+        ],
+        [
+          "quadrans",
+          "q.",
+          1
+        ]
+      ],
+      "base_per_kg_barley": 5,
+      "settings": [
+        "roman"
+      ],
+      "note": "A modius of wheat (about 6.7 kg) at about 3 sestertii."
+    },
+    "fantasy_crowns": {
+      "label": "gold crowns, silver marks and copper bits",
+      "base": "copper bit",
+      "denominations": [
+        [
+          "gold crown",
+          "gc",
+          400
+        ],
+        [
+          "silver mark",
+          "sm",
+          20
+        ],
+        [
+          "copper bit",
+          "cb",
+          1
+        ]
+      ],
+      "base_per_kg_barley": 2,
+      "settings": [
+        "fantasy"
+      ]
+    }
+  }
+}

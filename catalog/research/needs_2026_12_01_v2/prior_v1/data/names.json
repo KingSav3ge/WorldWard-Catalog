@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "status": "Proposed",
+  "pools": [
+    {
+      "id": "english-c1300-1450",
+      "setting": "England",
+      "period": "c.1300–1450; normalised display forms",
+      "male": [
+        {
+          "display": "John",
+          "source_url": "https://dmnes.org/name/John",
+          "sex": "m"
+        },
+        {
+          "display": "Jack",
+          "source_url": "https://dmnes.org/name/John",
+          "sex": "m"
+        },
+        {
+          "display": "Jonkyn",
+          "source_url": "https://dmnes.org/name/John",
+          "sex": "m"
+        },
+        {
+          "display": "William",
+          "source_url": "https://dmnes.org/name/William",
+          "sex": "m"
+        },
+        {
+          "display": "Wilkin",
+          "source_url": "https://dmnes.org/name/William",
+          "sex": "m"
+        },
+        {
+          "display": "Robert",
+          "source_url": "https://dmnes.org/name/Robert",
+          "sex": "m"
+        },
+        {
+          "display": "Robin",
+          "source_url": "https://dmnes.org/name/Robert",
+          "sex": "m"
+        },
+        {
+          "display": "Hob",
+          "source_url": "https://dmnes.org/name/Robert",
+          "sex": "m"
+        }
+      ],
+      "female": [
+        {
+          "display": "Agnes",
+          "source_url": "https://dmnes.org/name/Agnes",
+          "sex": "f"
+        },
+        {
+          "display": "Annot",
+          "source_url": "https://dmnes.org/name/Agnes",
+          "sex": "f"
+        },
+        {
+          "display": "Alice",
+          "source_url": "https://dmnes.org/name/Alice",
+          "sex": "f"
+        },
+        {
+          "display": "Alis",
+          "source_url": "https://dmnes.org/name/Alice",
+          "sex": "f"
+        },
+        {
+          "display": "Joan",
+          "source_url": "https://dmnes.org/name/Joan",
+          "sex": "f"
+        }
+      ],
+      "status": "Source-linked starter pool; selection weights and local spelling distributions not calibrated"
+    },
+    {
+      "id": "northern-french-medieval-draft",
+      "setting": "Northern France",
+      "period": "date and locality to be selected",
+      "male": [
+        {
+          "display": "Jean",
+          "source_url": "https://dmnes.org/name/John",
+          "sex": "m"
+        },
+        {
+          "display": "Jehan",
+          "source_url": "https://dmnes.org/name/John",
+          "sex": "m"
+        },
+        {
+          "display": "Guillaume",
+          "source_url": "https://dmnes.org/name/William",
+          "sex": "m"
+        },
+        {
+          "display": "Robert",
+          "source_url": "https://dmnes.org/name/Robert",
+          "sex": "m"
+        }
+      ],
+      "female": [
+        {
+          "display": "Agnès",
+          "source_url": "https://dmnes.org/name/Agnes",
+          "sex": "f"
+        },
+        {
+          "display": "Alis",
+          "source_url": "https://dmnes.org/name/Alice",
+          "sex": "f"
+        },
+        {
+          "display": "Jehanne",
+          "source_url": "https://dmnes.org/name/Joan",
+          "sex": "f"
+        }
+      ],
+      "status": "Proposed normalised forms; verify exact regional/date attestations before historical deployment"
+    }
+  ],
+  "byname_policy": "Do not force hereditary surnames. Source occupational, locative or relational bynames per place/date, and distinguish a byname from a literal current occupation. No unverified surname pool is supplied.",
+  "roman_status": "Not yet qualified: needs dated epigraphic forms, legal status and a naming convention. Do not append medieval surnames to Latin given names.",
+  "fantasy": {
+    "setting": "generic original fiction; not Kira canon",
+    "male": [
+      "Aren",
+      "Corren",
+      "Dalen",
+      "Edrin",
+      "Fenn",
+      "Garren",
+      "Leth",
+      "Tovin"
+    ],
+    "female": [
+      "Anwen",
+      "Bera",
+      "Dessa",
+      "Eris",
+      "Linna",
+      "Neris",
+      "Sova",
+      "Tessa"
+    ],
+    "byname": [
+      "of the Reedbank",
+      "Moss",
+      "Reed",
+      "Underwood",
+      "Wren"
+    ],
+    "note": "Authored names, not historical attestations or setting canon."
+  }
+}

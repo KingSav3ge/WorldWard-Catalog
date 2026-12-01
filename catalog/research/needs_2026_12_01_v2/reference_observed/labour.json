@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "fulcrum-labour-1",
+  "status": "adopted by the user on 1 December 2026: hiring with servants, money wages of 6 kg a day and 8 kg at harvest (servants 1.5 kg plus meals), care by kin, steward and almshouse; the other numbers are Claude's, for review",
+  "note": "Opt-in rule profile labour-1 (a cast or campaign selects it with rules.labour = 'labour-1'). Without it the settlement behaves exactly as before. Wages are set in grams of barley's worth and paid only in the setting's money (user rule, 1 December 2026); servants also get their food from their master. Working for food stays a separate agreement (desperate-1). The hiring call is held at the start of the working day (06:00), after households short of food have looked for help.",
+  "profiles": {
+    "labour-1": {
+      "work_hours": [
+        8,
+        16
+      ],
+      "seekers": {
+        "first_below_food_days": 20,
+        "idle_hours_yesterday": 3,
+        "never": [
+          "steward",
+          "healer",
+          "teacher",
+          "constable",
+          "child",
+          "elder"
+        ]
+      },
+      "employers": {
+        "hire_when_outstanding_days": 3,
+        "max_day_labourers": 4
+      },
+      "wages_g_per_day": {
+        "day": 6000,
+        "harvest": 8000
+      },
+      "servants": {
+        "enabled": true,
+        "per_wealth_class": {
+          "comfortable": 1,
+          "wealthy": 2
+        },
+        "from_wealth_class": [
+          "poor"
+        ],
+        "wage_g_per_day": 1500,
+        "paid_every_days": 91,
+        "review_every_days": 30,
+        "unmarried_only": true,
+        "note": "A servant is an unmarried adult from a poor household that keeps at least one other able adult at home (Claude's rule, for review)."
+      },
+      "care": {
+        "every_days": 7,
+        "below_food_days": 12,
+        "kin_keep_days": 20,
+        "top_up_to_days": 12,
+        "almshouse_below_food_days": 5,
+        "almshouse_supply_days": 12,
+        "note": "User rule, 1 December 2026: kin provide, the steward's stores supplement, and if that is not enough they may go to an almshouse if one has room. Day counts are Claude's numbers for review; the almshouse is supplied by the treasury buying food at published prices (Claude's assumption, for review)."
+      }
+    }
+  }
+}

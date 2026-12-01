@@ -1,0 +1,423 @@
+{
+  "schema_version": 2,
+  "status": "Proposed",
+  "runtime_adoption": false,
+  "rows": [
+    {
+      "id": "R2-001",
+      "topic": "G1.1",
+      "quantity": "Field-hand wheat allowance",
+      "unit": "modii/person/month",
+      "low": 4,
+      "typical": null,
+      "high": 4.5,
+      "region": "Roman Italy",
+      "period": "c.160 BCE",
+      "sources": [
+        "S18"
+      ],
+      "locator": "56",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Winter/summer; enslaved estate labour."
+    },
+    {
+      "id": "R2-002",
+      "topic": "G1.1",
+      "quantity": "Overseer/housekeeper/shepherd allowance",
+      "unit": "modii/person/month",
+      "low": 3,
+      "typical": 3,
+      "high": 3,
+      "region": "Roman Italy",
+      "period": "c.160 BCE",
+      "sources": [
+        "S18"
+      ],
+      "locator": "56",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Specific roles, not a free-household mean."
+    },
+    {
+      "id": "R2-003",
+      "topic": "G1.1",
+      "quantity": "Chain-gang bread allowance",
+      "unit": "Roman librae/person/day",
+      "low": 4,
+      "typical": null,
+      "high": 5,
+      "region": "Roman Italy",
+      "period": "c.160 BCE",
+      "sources": [
+        "S18"
+      ],
+      "locator": "56",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Seasonal; libra is not modern lb."
+    },
+    {
+      "id": "R2-004",
+      "topic": "G1.5",
+      "quantity": "Ox hay supplement",
+      "unit": "Roman librae/head/day",
+      "low": 15,
+      "typical": null,
+      "high": 25,
+      "region": "Roman Italy",
+      "period": "c.160 BCE",
+      "sources": [
+        "S18"
+      ],
+      "locator": "54",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Other feed also supplied; not total intake."
+    },
+    {
+      "id": "R2-005",
+      "topic": "G1.3",
+      "quantity": "Wheat seed",
+      "unit": "modii/iugerum",
+      "low": 4,
+      "typical": null,
+      "high": 5,
+      "region": "Roman Italy",
+      "period": "c.60 CE",
+      "sources": [
+        "S19"
+      ],
+      "locator": "II.9; II.12.1",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Soil-dependent; retain volume unit."
+    },
+    {
+      "id": "R2-006",
+      "topic": "G1.3",
+      "quantity": "Barley seed",
+      "unit": "modii/iugerum",
+      "low": 5,
+      "typical": 5,
+      "high": 5,
+      "region": "Roman Italy",
+      "period": "c.60 CE",
+      "sources": [
+        "S19"
+      ],
+      "locator": "II.9.15; II.12.2",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "No automatic mass conversion."
+    },
+    {
+      "id": "R2-007",
+      "topic": "G1.4",
+      "quantity": "Wheat cultivation through reaping",
+      "unit": "labour-days/iugerum",
+      "low": 10.5,
+      "typical": 10.5,
+      "high": 10.5,
+      "region": "Roman Italy",
+      "period": "c.60 CE",
+      "sources": [
+        "S19"
+      ],
+      "locator": "II.12.1",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Draught and hand tasks remain distinct."
+    },
+    {
+      "id": "R2-008",
+      "topic": "G1.4",
+      "quantity": "Barley cultivation through reaping",
+      "unit": "labour-days/iugerum",
+      "low": 6.5,
+      "typical": 6.5,
+      "high": 6.5,
+      "region": "Roman Italy",
+      "period": "c.60 CE",
+      "sources": [
+        "S19"
+      ],
+      "locator": "II.12.2",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Not measured English productivity."
+    },
+    {
+      "id": "R2-009",
+      "topic": "G1.4",
+      "quantity": "Bean cultivation",
+      "unit": "labour-days/iugerum",
+      "low": 7,
+      "typical": null,
+      "high": 8,
+      "region": "Roman Italy",
+      "period": "c.60 CE",
+      "sources": [
+        "S19"
+      ],
+      "locator": "II.12.2",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Different ground histories; no mean."
+    },
+    {
+      "id": "R2-010",
+      "topic": "G1.4",
+      "quantity": "Reaping and binding",
+      "unit": "worker-days/acre",
+      "low": 2.5,
+      "typical": 2.5,
+      "high": 2.5,
+      "region": "England",
+      "period": "c.1275 comparator",
+      "sources": [
+        "S26"
+      ],
+      "locator": "Reaping",
+      "basis": "prescription-derived",
+      "confidence": "medium",
+      "notes": "25 workers / 10 acres; later handling excluded."
+    },
+    {
+      "id": "R2-011",
+      "topic": "G1.4",
+      "quantity": "Reaping/binding normalization",
+      "unit": "person-hours/international-acre",
+      "low": 20,
+      "typical": 25,
+      "high": 30,
+      "region": "Modern normalization",
+      "period": "assumed 8/10/12-hour days",
+      "sources": [
+        "S26",
+        "S37"
+      ],
+      "locator": "25/10 times assumed day length",
+      "basis": "calculated sensitivity",
+      "confidence": "high",
+      "notes": "Day-length scenarios, not historical percentiles."
+    },
+    {
+      "id": "R2-012",
+      "topic": "G1.4",
+      "quantity": "Reaping/binding normalization",
+      "unit": "seconds/100 m2",
+      "low": 1779.158746564,
+      "typical": 2223.948433204,
+      "high": 2668.738119845,
+      "region": "Modern normalization",
+      "period": "assumed 8/10/12-hour days",
+      "sources": [
+        "S26",
+        "S37"
+      ],
+      "locator": "2.5 × hours × 3600 × 100 / 4046.8564224",
+      "basis": "calculated sensitivity",
+      "confidence": "high",
+      "notes": "Comparison stage, not whole grain-to-store harvest."
+    },
+    {
+      "id": "R2-013",
+      "topic": "G1.3",
+      "quantity": "Cropped rotation share",
+      "unit": "fraction arable",
+      "low": 0.5,
+      "typical": null,
+      "high": 0.6666666666666666,
+      "region": "England",
+      "period": "c.1275 comparator",
+      "sources": [
+        "S26"
+      ],
+      "locator": "Surveying",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Two systems, not average holdings."
+    },
+    {
+      "id": "R2-014",
+      "topic": "G1.12",
+      "quantity": "Steward's inspection rounds",
+      "unit": "visits/manor/year",
+      "low": 2,
+      "typical": null,
+      "high": 3,
+      "region": "England",
+      "period": "c.1275 comparator",
+      "sources": [
+        "S26"
+      ],
+      "locator": "Office of the Steward",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Estate office, not council elections."
+    },
+    {
+      "id": "R2-015",
+      "topic": "G1.21",
+      "quantity": "Working weeks in ploughing argument",
+      "unit": "weeks/year",
+      "low": 44,
+      "typical": 44,
+      "high": 44,
+      "region": "England",
+      "period": "c.1275 comparator",
+      "sources": [
+        "S26"
+      ],
+      "locator": "Plowing",
+      "basis": "prescription",
+      "confidence": "medium",
+      "notes": "Eight weeks include holy days and other impediments."
+    },
+    {
+      "id": "R2-016",
+      "topic": "G1.6",
+      "quantity": "Pure-calcite feed ideal",
+      "unit": "kg CaCO3/kg CaO",
+      "low": 1.785,
+      "typical": 1.785,
+      "high": 1.785,
+      "region": "Chemical comparator",
+      "period": "modern reference",
+      "sources": [
+        "S27"
+      ],
+      "locator": "EF 23028; 1 + 0.785",
+      "basis": "chemical calculation",
+      "confidence": "high",
+      "notes": "Pure limestone; generic fieldstone insufficient."
+    },
+    {
+      "id": "R2-017",
+      "topic": "G1.6",
+      "quantity": "Process CO2 ideal",
+      "unit": "kg CO2/kg CaO",
+      "low": 0.785,
+      "typical": 0.785,
+      "high": 0.785,
+      "region": "Chemical comparator",
+      "period": "modern reference",
+      "sources": [
+        "S27"
+      ],
+      "locator": "EF 23028",
+      "basis": "stoichiometric reference",
+      "confidence": "high",
+      "notes": "Fuel combustion is additional."
+    },
+    {
+      "id": "R2-018",
+      "topic": "G1.18",
+      "quantity": "London aggregate fuel reconstruction",
+      "unit": "paper tons dry-wood-equivalent/person/year",
+      "low": null,
+      "typical": 1.76,
+      "high": null,
+      "region": "London/hinterland",
+      "period": "c.1300/1400 reconstruction",
+      "sources": [
+        "S28"
+      ],
+      "locator": "fuel-demand estimate",
+      "basis": "historical model",
+      "confidence": "low",
+      "notes": "Industry included; later comparator; no kg candidate."
+    },
+    {
+      "id": "R2-019",
+      "topic": "G1.16",
+      "quantity": "Ox cart",
+      "unit": "km/travel-day",
+      "low": 12,
+      "typical": 12,
+      "high": 12,
+      "region": "Roman imperial network",
+      "period": "research model published 2012",
+      "sources": [
+        "S29"
+      ],
+      "locator": "p.20",
+      "basis": "research model parameter",
+      "confidence": "medium",
+      "notes": "Sustained daytime travel."
+    },
+    {
+      "id": "R2-020",
+      "topic": "G1.16",
+      "quantity": "Porter/heavily loaded mule",
+      "unit": "km/travel-day",
+      "low": 20,
+      "typical": 20,
+      "high": 20,
+      "region": "Roman imperial network",
+      "period": "research model published 2012",
+      "sources": [
+        "S29"
+      ],
+      "locator": "p.20",
+      "basis": "research model parameter",
+      "confidence": "medium",
+      "notes": "Load mass unspecified."
+    },
+    {
+      "id": "R2-021",
+      "topic": "G1.16",
+      "quantity": "Foot/moderate pack",
+      "unit": "km/travel-day",
+      "low": 30,
+      "typical": 30,
+      "high": 30,
+      "region": "Roman imperial network",
+      "period": "research model published 2012",
+      "sources": [
+        "S29"
+      ],
+      "locator": "p.20",
+      "basis": "research model parameter",
+      "confidence": "medium",
+      "notes": "No medieval road-tier coefficient established."
+    },
+    {
+      "id": "R2-022",
+      "topic": "G1.19",
+      "quantity": "London customary apprenticeship minimum",
+      "unit": "contract years",
+      "low": 7,
+      "typical": null,
+      "high": null,
+      "region": "London, England",
+      "period": "late thirteenth century onward",
+      "sources": [
+        "S22"
+      ],
+      "locator": "printed p.135; CLB[D] p.ix",
+      "basis": "legal/customary minimum",
+      "confidence": "medium",
+      "notes": "Not an empirical skill-gain curve."
+    },
+    {
+      "id": "R2-023",
+      "topic": "G1.8",
+      "quantity": "Disputed carpenter wage floor",
+      "unit": "d/day plus drink",
+      "low": 6,
+      "typical": null,
+      "high": null,
+      "region": "London, England",
+      "period": "1339 dispute",
+      "sources": [
+        "S22"
+      ],
+      "locator": "printed p.70; CPMR 1323–64 p.108",
+      "basis": "particular dispute",
+      "confidence": "medium",
+      "notes": "Not a general wage average; no asserted completed assault."
+    }
+  ]
+}

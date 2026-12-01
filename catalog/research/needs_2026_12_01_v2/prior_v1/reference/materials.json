@@ -1,0 +1,1030 @@
+{
+  "schema_version": 1,
+  "id": "fulcrum-materials-1",
+  "status": "adopted authored approximations (user, 2026-12-01); not historical calibration",
+  "source_ref": "docs/engine/LIVING_WORLD_DESIGN.md",
+  "base_units": {
+    "mass": "g",
+    "count": "piece",
+    "volume": "ml"
+  },
+  "materials": {
+    "barley": {
+      "kind": "mass",
+      "food": {
+        "kcal_per_kg": 3500,
+        "group": "grain",
+        "shelf_life_days": 365,
+        "spoil_bp_per_day": 3
+      },
+      "label": "barley grain"
+    },
+    "wheat": {
+      "kind": "mass",
+      "food": {
+        "kcal_per_kg": 3300,
+        "group": "grain",
+        "shelf_life_days": 365,
+        "spoil_bp_per_day": 3
+      },
+      "label": "wheat grain"
+    },
+    "oats": {
+      "kind": "mass",
+      "food": {
+        "kcal_per_kg": 3800,
+        "group": "grain",
+        "shelf_life_days": 365,
+        "spoil_bp_per_day": 3
+      },
+      "label": "oats"
+    },
+    "pulses": {
+      "kind": "mass",
+      "food": {
+        "kcal_per_kg": 3400,
+        "group": "pulse",
+        "shelf_life_days": 540,
+        "spoil_bp_per_day": 2
+      },
+      "label": "dried peas or beans"
+    },
+    "flour": {
+      "kind": "mass",
+      "food": {
+        "kcal_per_kg": 3400,
+        "group": "grain",
+        "shelf_life_days": 120,
+        "spoil_bp_per_day": 20
+      },
+      "label": "flour"
+    },
+    "forage": {
+      "kind": "mass",
+      "food": {
+        "kcal_per_kg": 1500,
+        "group": "forage",
+        "shelf_life_days": 4,
+        "spoil_bp_per_day": 2500
+      },
+      "label": "foraged food (nuts, roots, greens)"
+    },
+    "timber": {
+      "kind": "mass",
+      "label": "dressed timber"
+    },
+    "wattle": {
+      "kind": "mass",
+      "label": "wattle rods"
+    },
+    "earth": {
+      "kind": "mass",
+      "label": "daub earth or clay"
+    },
+    "thatch": {
+      "kind": "mass",
+      "label": "thatch or reed"
+    },
+    "brush": {
+      "kind": "mass",
+      "label": "brushwood"
+    },
+    "stone": {
+      "kind": "mass",
+      "label": "fieldstone"
+    },
+    "iron": {
+      "kind": "mass",
+      "label": "wrought iron"
+    },
+    "wood": {
+      "kind": "mass",
+      "label": "worked wood (hafts, shafts)"
+    },
+    "yew": {
+      "kind": "mass",
+      "label": "yew stave"
+    },
+    "water": {
+      "kind": "volume",
+      "label": "water"
+    },
+    "axe": {
+      "kind": "count",
+      "item": true,
+      "label": "axe"
+    },
+    "billhook": {
+      "kind": "count",
+      "item": true,
+      "label": "billhook"
+    },
+    "spade": {
+      "kind": "count",
+      "item": true,
+      "label": "iron-shod spade"
+    },
+    "sickle": {
+      "kind": "count",
+      "item": true,
+      "label": "sickle"
+    },
+    "knife": {
+      "kind": "count",
+      "item": true,
+      "label": "knife"
+    },
+    "quern": {
+      "kind": "count",
+      "item": true,
+      "label": "hand quern"
+    },
+    "spear": {
+      "kind": "count",
+      "item": true,
+      "label": "spear"
+    },
+    "bow": {
+      "kind": "count",
+      "item": true,
+      "label": "bow"
+    },
+    "arrow": {
+      "kind": "count",
+      "item": true,
+      "label": "arrow"
+    },
+    "plank": {
+      "kind": "mass",
+      "label": "sawn planks"
+    },
+    "lime": {
+      "kind": "mass",
+      "label": "lime (for mortar and plaster)"
+    },
+    "sand": {
+      "kind": "mass",
+      "label": "sand"
+    },
+    "gravel": {
+      "kind": "mass",
+      "label": "gravel"
+    },
+    "dressed_stone": {
+      "kind": "mass",
+      "label": "dressed (cut) stone"
+    },
+    "glass": {
+      "kind": "mass",
+      "label": "window glass"
+    },
+    "lead": {
+      "kind": "mass",
+      "label": "lead (roofing, glazing)"
+    },
+    "anvil": {
+      "kind": "count",
+      "item": true,
+      "label": "anvil"
+    },
+    "bellows": {
+      "kind": "count",
+      "item": true,
+      "label": "bellows"
+    },
+    "millstones": {
+      "kind": "count",
+      "item": true,
+      "label": "pair of millstones"
+    },
+    "bell": {
+      "kind": "count",
+      "item": true,
+      "label": "church bell"
+    },
+    "bronze": {
+      "kind": "mass",
+      "label": "bronze"
+    },
+    "rye": {
+      "kind": "mass",
+      "label": "rye grain",
+      "food": {
+        "kcal_per_kg": 3400,
+        "group": "grain",
+        "shelf_life_days": 365,
+        "spoil_bp_per_day": 3
+      }
+    },
+    "cabbage": {
+      "kind": "mass",
+      "label": "cabbages and greens",
+      "food": {
+        "kcal_per_kg": 250,
+        "group": "vegetable",
+        "shelf_life_days": 14,
+        "spoil_bp_per_day": 500
+      }
+    },
+    "onions": {
+      "kind": "mass",
+      "label": "onions and leeks",
+      "food": {
+        "kcal_per_kg": 400,
+        "group": "vegetable",
+        "shelf_life_days": 120,
+        "spoil_bp_per_day": 40
+      }
+    },
+    "turnips": {
+      "kind": "mass",
+      "label": "turnips and roots",
+      "food": {
+        "kcal_per_kg": 280,
+        "group": "vegetable",
+        "shelf_life_days": 90,
+        "spoil_bp_per_day": 60
+      }
+    },
+    "apples": {
+      "kind": "mass",
+      "label": "apples",
+      "food": {
+        "kcal_per_kg": 520,
+        "group": "fruit",
+        "shelf_life_days": 120,
+        "spoil_bp_per_day": 60
+      }
+    },
+    "cheese": {
+      "kind": "mass",
+      "label": "hard cheese",
+      "food": {
+        "kcal_per_kg": 3700,
+        "group": "dairy",
+        "shelf_life_days": 180,
+        "spoil_bp_per_day": 10
+      }
+    },
+    "butter": {
+      "kind": "mass",
+      "label": "salted butter",
+      "food": {
+        "kcal_per_kg": 7000,
+        "group": "dairy",
+        "shelf_life_days": 120,
+        "spoil_bp_per_day": 30
+      }
+    },
+    "eggs": {
+      "kind": "mass",
+      "label": "eggs",
+      "food": {
+        "kcal_per_kg": 1450,
+        "group": "dairy",
+        "shelf_life_days": 21,
+        "spoil_bp_per_day": 300
+      }
+    },
+    "salt_pork": {
+      "kind": "mass",
+      "label": "salted pork",
+      "food": {
+        "kcal_per_kg": 2600,
+        "group": "meat",
+        "shelf_life_days": 270,
+        "spoil_bp_per_day": 5
+      }
+    },
+    "fresh_meat": {
+      "kind": "mass",
+      "label": "fresh meat",
+      "food": {
+        "kcal_per_kg": 2200,
+        "group": "meat",
+        "shelf_life_days": 3,
+        "spoil_bp_per_day": 3000
+      }
+    },
+    "dried_fish": {
+      "kind": "mass",
+      "label": "dried or salted fish",
+      "food": {
+        "kcal_per_kg": 2900,
+        "group": "fish",
+        "shelf_life_days": 300,
+        "spoil_bp_per_day": 5
+      }
+    },
+    "honey": {
+      "kind": "mass",
+      "label": "honey",
+      "food": {
+        "kcal_per_kg": 3000,
+        "group": "sweet",
+        "shelf_life_days": 1000,
+        "spoil_bp_per_day": 0
+      }
+    },
+    "bread": {
+      "kind": "mass",
+      "label": "bread",
+      "food": {
+        "kcal_per_kg": 2500,
+        "group": "grain",
+        "shelf_life_days": 5,
+        "spoil_bp_per_day": 2000
+      }
+    },
+    "milk": {
+      "kind": "volume",
+      "label": "milk",
+      "food": {
+        "kcal_per_kg": 640,
+        "group": "dairy",
+        "shelf_life_days": 2,
+        "spoil_bp_per_day": 5000
+      }
+    },
+    "money": {
+      "kind": "count",
+      "label": "money, counted in the setting's smallest coin"
+    },
+    "malt": {
+      "kind": "mass",
+      "label": "malted barley"
+    },
+    "ale": {
+      "kind": "volume",
+      "label": "ale",
+      "food": {
+        "kcal_per_kg": 450,
+        "group": "drink",
+        "shelf_life_days": 10,
+        "spoil_bp_per_day": 300
+      }
+    },
+    "charcoal": {
+      "kind": "mass",
+      "label": "charcoal"
+    },
+    "cabbage_seed": {
+      "kind": "mass",
+      "label": "cabbage seed"
+    },
+    "onion_sets": {
+      "kind": "mass",
+      "label": "onion sets"
+    },
+    "turnip_seed": {
+      "kind": "mass",
+      "label": "turnip seed"
+    },
+    "hay": {
+      "kind": "mass",
+      "label": "hay"
+    },
+    "wool": {
+      "kind": "mass",
+      "label": "raw wool"
+    },
+    "yarn": {
+      "kind": "mass",
+      "label": "woollen yarn"
+    },
+    "cloth": {
+      "kind": "mass",
+      "label": "woollen cloth"
+    },
+    "hide": {
+      "kind": "mass",
+      "label": "raw hide"
+    },
+    "leather": {
+      "kind": "mass",
+      "label": "tanned leather"
+    },
+    "tallow": {
+      "kind": "mass",
+      "label": "tallow"
+    },
+    "salt": {
+      "kind": "mass",
+      "label": "salt"
+    },
+    "bark": {
+      "kind": "mass",
+      "label": "oak bark (tanning)"
+    },
+    "cow": {
+      "kind": "count",
+      "label": "cow"
+    },
+    "ox": {
+      "kind": "count",
+      "label": "ox"
+    },
+    "sheep": {
+      "kind": "count",
+      "label": "sheep"
+    },
+    "goat": {
+      "kind": "count",
+      "label": "goat"
+    },
+    "pig": {
+      "kind": "count",
+      "label": "pig"
+    },
+    "hen": {
+      "kind": "count",
+      "label": "hen"
+    },
+    "horse": {
+      "kind": "count",
+      "label": "horse"
+    }
+  },
+  "daily_need_kcal": {
+    "adult_heavy": 3200,
+    "adult": 2500,
+    "adult_idle": 2000,
+    "child": 1600,
+    "small_child": 1100,
+    "elder": 2000
+  },
+  "meals_per_day": 2,
+  "hunger": {
+    "fed_at_least": 90,
+    "hungry_below": 70,
+    "weak_below": 50,
+    "weak_after_days": 2,
+    "hungry_work_pace_percent": 75
+  },
+  "starvation": {
+    "ill_after_days_below_weak": 5,
+    "recover_days_at_full": 3,
+    "death_after_days_ill_below_weak": 10,
+    "warn_days_before_death": 2
+  },
+  "structures": {
+    "lean_to": {
+      "label": "lean-to shelter",
+      "capacity_people": 2,
+      "materials_g": {
+        "timber": 80000,
+        "brush": 60000
+      },
+      "labour_seconds": 28800,
+      "tools": [
+        "axe"
+      ]
+    },
+    "hut": {
+      "label": "wattle-and-daub hut (4 x 5 m)",
+      "capacity_people": 5,
+      "materials_g": {
+        "timber": 450000,
+        "wattle": 250000,
+        "earth": 2500000,
+        "thatch": 700000
+      },
+      "labour_seconds": 576000,
+      "tools": [
+        "axe",
+        "billhook",
+        "spade"
+      ]
+    },
+    "hut_footing": {
+      "label": "stone footing for a hut",
+      "materials_g": {
+        "stone": 2000000
+      },
+      "labour_seconds": 108000,
+      "tools": [
+        "spade"
+      ]
+    },
+    "fence_10m": {
+      "label": "wattle fence (10 m)",
+      "materials_g": {
+        "timber": 25000,
+        "wattle": 60000
+      },
+      "labour_seconds": 21600,
+      "tools": [
+        "billhook"
+      ]
+    },
+    "granary": {
+      "label": "raised granary (2 x 2 m)",
+      "materials_g": {
+        "timber": 200000,
+        "thatch": 150000
+      },
+      "labour_seconds": 144000,
+      "tools": [
+        "axe"
+      ]
+    },
+    "plot": {
+      "label": "dug garden plot (100 m2)",
+      "area_m2": 100,
+      "materials_g": {},
+      "labour_seconds": 43200,
+      "tools": [
+        "spade"
+      ]
+    },
+    "hearth": {
+      "label": "stone hearth",
+      "materials_g": {
+        "stone": 300000,
+        "earth": 100000
+      },
+      "labour_seconds": 21600,
+      "tools": []
+    }
+  },
+  "gathering": {
+    "fell_timber": {
+      "output": "timber",
+      "real_g_per_hour": 25000,
+      "play_g_per_hour": 40000,
+      "tools": [
+        "axe"
+      ]
+    },
+    "cut_wattle": {
+      "output": "wattle",
+      "real_g_per_hour": 15000,
+      "play_g_per_hour": 15000,
+      "tools": [
+        "billhook"
+      ]
+    },
+    "cut_thatch": {
+      "output": "thatch",
+      "real_g_per_hour": 20000,
+      "play_g_per_hour": 20000,
+      "tools": [
+        "sickle"
+      ]
+    },
+    "dig_earth": {
+      "output": "earth",
+      "real_g_per_hour": 400000,
+      "play_g_per_hour": 400000,
+      "tools": [
+        "spade"
+      ]
+    },
+    "gather_stone": {
+      "output": "stone",
+      "real_g_per_hour": 150000,
+      "play_g_per_hour": 150000,
+      "tools": []
+    },
+    "forage": {
+      "output": "forage",
+      "real_g_per_hour": 300,
+      "play_g_per_hour": 600,
+      "tools": [],
+      "finite_per_area": true
+    },
+    "grind_flour": {
+      "output": "flour",
+      "input": "barley",
+      "real_g_per_hour": 1500,
+      "play_g_per_hour": 1500,
+      "tools": [
+        "quern"
+      ]
+    },
+    "gather_fuel": {
+      "output": "brush",
+      "real_g_per_hour": 20000,
+      "play_g_per_hour": 20000,
+      "tools": []
+    },
+    "make_hay": {
+      "output": "hay",
+      "real_g_per_hour": 40000,
+      "play_g_per_hour": 60000,
+      "tools": [
+        "sickle"
+      ]
+    },
+    "strip_bark": {
+      "output": "bark",
+      "real_g_per_hour": 15000,
+      "play_g_per_hour": 15000,
+      "tools": [
+        "axe"
+      ]
+    }
+  },
+  "carry_limit_g_per_person": 25000,
+  "items": {
+    "axe": {
+      "materials_g": {
+        "iron": 1300,
+        "wood": 900
+      },
+      "makers": [
+        "smith"
+      ],
+      "wear_hours": 600
+    },
+    "billhook": {
+      "materials_g": {
+        "iron": 800,
+        "wood": 300
+      },
+      "makers": [
+        "smith"
+      ],
+      "wear_hours": 600
+    },
+    "spade": {
+      "materials_g": {
+        "iron": 500,
+        "wood": 1500
+      },
+      "makers": [
+        "smith",
+        "carpenter"
+      ],
+      "wear_hours": 800
+    },
+    "sickle": {
+      "materials_g": {
+        "iron": 300,
+        "wood": 100
+      },
+      "makers": [
+        "smith"
+      ],
+      "wear_hours": 400
+    },
+    "knife": {
+      "materials_g": {
+        "iron": 200,
+        "wood": 50
+      },
+      "makers": [
+        "smith"
+      ],
+      "wear_hours": 1000
+    },
+    "quern": {
+      "materials_g": {
+        "stone": 25000
+      },
+      "makers": [
+        "mason"
+      ],
+      "wear_hours": null
+    },
+    "spear": {
+      "materials_g": {
+        "iron": 400,
+        "wood": 1600
+      },
+      "makers": [
+        "smith",
+        "carpenter"
+      ],
+      "wear_hours": null
+    },
+    "bow": {
+      "materials_g": {
+        "yew": 800
+      },
+      "makers": [
+        "bowyer"
+      ],
+      "wear_hours": null
+    },
+    "arrow": {
+      "materials_g": {
+        "wood": 33,
+        "iron": 8
+      },
+      "makers": [
+        "fletcher",
+        "smith"
+      ],
+      "wear_hours": null
+    },
+    "anvil": {
+      "materials_g": {
+        "iron": 70000
+      },
+      "makers": [
+        "smith"
+      ],
+      "wear_hours": null
+    },
+    "bellows": {
+      "materials_g": {
+        "wood": 8000,
+        "iron": 500
+      },
+      "makers": [
+        "carpenter"
+      ],
+      "wear_hours": 4000
+    },
+    "millstones": {
+      "materials_g": {
+        "dressed_stone": 900000
+      },
+      "makers": [
+        "mason"
+      ],
+      "wear_hours": 20000
+    },
+    "bell": {
+      "materials_g": {
+        "bronze": 150000
+      },
+      "makers": [
+        "bellfounder"
+      ],
+      "wear_hours": null
+    }
+  },
+  "crops": {
+    "barley": {
+      "seed": "barley",
+      "seed_g_per_100m2": 1500,
+      "real_days": 100,
+      "play_days": 30,
+      "real_yield_x": 4,
+      "play_yield_x": 8,
+      "labour_seconds_per_100m2": {
+        "sow": 3600,
+        "tend": 21600,
+        "harvest": 36000
+      }
+    },
+    "pulses": {
+      "seed": "pulses",
+      "seed_g_per_100m2": 2000,
+      "real_days": 80,
+      "play_days": 24,
+      "real_yield_x": 3,
+      "play_yield_x": 6,
+      "labour_seconds_per_100m2": {
+        "sow": 3600,
+        "tend": 21600,
+        "harvest": 36000
+      }
+    },
+    "wheat": {
+      "seed": "wheat",
+      "seed_g_per_100m2": 1800,
+      "real_days": 110,
+      "play_days": 33,
+      "real_yield_x": 4,
+      "play_yield_x": 8,
+      "labour_seconds_per_100m2": {
+        "sow": 3600,
+        "tend": 21600,
+        "harvest": 36000
+      }
+    },
+    "rye": {
+      "seed": "rye",
+      "seed_g_per_100m2": 1600,
+      "real_days": 100,
+      "play_days": 30,
+      "real_yield_x": 4,
+      "play_yield_x": 8,
+      "labour_seconds_per_100m2": {
+        "sow": 3600,
+        "tend": 18000,
+        "harvest": 36000
+      }
+    },
+    "oats": {
+      "seed": "oats",
+      "seed_g_per_100m2": 1600,
+      "real_days": 95,
+      "play_days": 28,
+      "real_yield_x": 4,
+      "play_yield_x": 8,
+      "labour_seconds_per_100m2": {
+        "sow": 3600,
+        "tend": 18000,
+        "harvest": 32400
+      }
+    },
+    "cabbage": {
+      "seed": "cabbage_seed",
+      "seed_g_per_100m2": 20,
+      "real_days": 90,
+      "play_days": 27,
+      "labour_seconds_per_100m2": {
+        "sow": 7200,
+        "tend": 36000,
+        "harvest": 14400
+      },
+      "note": "Seed is a separate material; part of the crop is left to seed, giving seed_yield_g_per_100m2 alongside the food harvest.",
+      "food": "cabbage",
+      "seed_yield_g_per_100m2": 150,
+      "real_yield_g_per_100m2": 250000,
+      "play_yield_g_per_100m2": 300000
+    },
+    "onions": {
+      "seed": "onion_sets",
+      "seed_g_per_100m2": 300,
+      "real_days": 120,
+      "play_days": 36,
+      "labour_seconds_per_100m2": {
+        "sow": 7200,
+        "tend": 28800,
+        "harvest": 14400
+      },
+      "note": "Seed is a separate material; part of the crop is left to seed, giving seed_yield_g_per_100m2 alongside the food harvest.",
+      "food": "onions",
+      "seed_yield_g_per_100m2": 4000,
+      "real_yield_g_per_100m2": 150000,
+      "play_yield_g_per_100m2": 180000
+    },
+    "turnips": {
+      "seed": "turnip_seed",
+      "seed_g_per_100m2": 30,
+      "real_days": 70,
+      "play_days": 21,
+      "labour_seconds_per_100m2": {
+        "sow": 3600,
+        "tend": 21600,
+        "harvest": 14400
+      },
+      "note": "Seed is a separate material; part of the crop is left to seed, giving seed_yield_g_per_100m2 alongside the food harvest.",
+      "food": "turnips",
+      "seed_yield_g_per_100m2": 200,
+      "real_yield_g_per_100m2": 240000,
+      "play_yield_g_per_100m2": 300000
+    }
+  },
+  "play_scale": {
+    "enabled_by_default": true,
+    "note": "Masses, energy, recipes and needs are real; growing times and some yields are scaled for play."
+  },
+  "value_in_barley": {
+    "note": "Barter value: grams of barley for 1 kg of a material, or for 1 piece of an item. Authored approximation from typical pre-industrial price ratios (a bushel of barley ~ a cartload of firewood).",
+    "per_kg": {
+      "barley": 1000,
+      "wheat": 1100,
+      "oats": 900,
+      "pulses": 1000,
+      "flour": 1300,
+      "forage": 400,
+      "timber": 60,
+      "wattle": 80,
+      "thatch": 100,
+      "brush": 20,
+      "stone": 5,
+      "earth": 0,
+      "iron": 8000,
+      "wood": 80,
+      "yew": 500,
+      "plank": 120,
+      "lime": 40,
+      "sand": 2,
+      "gravel": 2,
+      "dressed_stone": 30,
+      "glass": 6000,
+      "lead": 3000,
+      "bronze": 4000,
+      "rye": 950,
+      "cabbage": 250,
+      "onions": 400,
+      "turnips": 220,
+      "apples": 450,
+      "cheese": 6000,
+      "butter": 9000,
+      "eggs": 3000,
+      "salt_pork": 5000,
+      "fresh_meat": 4000,
+      "dried_fish": 4500,
+      "honey": 8000,
+      "bread": 1600,
+      "milk": 500,
+      "malt": 1400,
+      "ale": 300,
+      "charcoal": 150,
+      "cabbage_seed": 40000,
+      "onion_sets": 3000,
+      "turnip_seed": 30000,
+      "hay": 30,
+      "wool": 2500,
+      "yarn": 4000,
+      "cloth": 12000,
+      "hide": 1500,
+      "leather": 5000,
+      "tallow": 2000,
+      "salt": 800,
+      "bark": 40
+    },
+    "per_piece": {
+      "axe": 15000,
+      "billhook": 9000,
+      "spade": 8000,
+      "sickle": 4000,
+      "knife": 2500,
+      "quern": 12000,
+      "spear": 7000,
+      "bow": 10000,
+      "arrow": 300,
+      "anvil": 600000,
+      "bellows": 20000,
+      "millstones": 400000,
+      "bell": 1500000,
+      "cow": 240000,
+      "ox": 300000,
+      "sheep": 30000,
+      "goat": 25000,
+      "pig": 60000,
+      "hen": 1500,
+      "horse": 500000
+    }
+  },
+  "trader": {
+    "label": "a travelling trader from the market town",
+    "every_days": 7,
+    "arrives_hour": 10,
+    "buys_at_percent": 80,
+    "keep_g": {
+      "timber": 100000,
+      "wattle": 60000,
+      "thatch": 60000
+    },
+    "buys_up_to_g": {
+      "timber": 400000,
+      "wattle": 150000,
+      "thatch": 150000
+    },
+    "brings_g": {
+      "barley": 120000,
+      "rye": 80000,
+      "salt_pork": 15000,
+      "dried_fish": 15000,
+      "cheese": 10000,
+      "iron": 20000,
+      "salt": 20000
+    },
+    "purse_coins": 480,
+    "note": "Brings food to sell and a purse to buy goods with, both for money at published prices; leaves with what is unsold.",
+    "brings_items": {
+      "axe": 2,
+      "sickle": 2,
+      "spade": 1,
+      "billhook": 1,
+      "knife": 2
+    },
+    "brings_seed_g": {
+      "cabbage_seed": 300,
+      "onion_sets": 3000,
+      "turnip_seed": 300,
+      "wheat": 20000,
+      "rye": 15000,
+      "oats": 15000,
+      "pulses": 15000
+    }
+  },
+  "diet": {
+    "note": "Meals mix what the household has: an equal share of the meal from each food group present (freshest food first within a group), topped up from whatever remains. A day eating from only one group is recorded as monotonous; no health effect is inferred yet. Spoilage is a daily loss in hundredths of a percent (spoil_bp_per_day): grain about 10% a year in store, greens 5% a day.",
+    "prefer_groups_per_day": 2,
+    "eat_first": "shortest shelf life first, so fresh food is eaten before it spoils"
+  },
+  "barter": {
+    "note": "Barter swaps goods for an equal value of another good at the published values, never an equal quantity.",
+    "tradeable": [
+      "timber",
+      "wattle",
+      "thatch",
+      "plank",
+      "iron",
+      "wood",
+      "stone",
+      "charcoal",
+      "malt",
+      "cabbage_seed",
+      "onion_sets",
+      "turnip_seed",
+      "hay",
+      "wool",
+      "yarn",
+      "cloth",
+      "hide",
+      "leather",
+      "tallow",
+      "salt"
+    ]
+  }
+}

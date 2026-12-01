@@ -74,3 +74,25 @@ unavailable through the coordinator bridge. Resume the existing owner, not a
 replacement project/chat. The earlier Vercel source-copy denial remains binding:
 do not retry or route around that transfer. No external deployment is part of
 this work. DLVA is separate and receives no WorldWard files.
+
+## Needs List research/content handoff — 1 December 2026
+
+WorldWard Arise's G1/G2/G3 delivery is under
+catalog/research/needs_2026_12_01_v2/. It adds sourced topic tables, character
+cards, names, dialogue, held opening passages, parameter review and unselected
+stat/balance options. Forty-four prior research files are retained unchanged.
+The full task attachment and recruitment snapshot are omitted.
+
+Research is pinned to Engine 2ef630f133fdecc65afa98f4d337bc3b94a005fd, with an
+explicit later wage/cooking supplement at 32a20f9d5aafe2d79388df5ffcd04d42a3e0a622.
+Use candidate_observed/ for that later source; it preserves all 84 material
+records and their precision. Candidate data are proposed and inactive. Detailed
+historical/clinical calibration, Ian's U1/U3/U4 decisions and Claude's runtime
+integration remain open. Emergent's browser and AI-call work remains separate.
+
+VALIDATION_V2.md distinguishes executed structural/arithmetic checks, actual
+pinned material validators and the 16-test campaign-record regression from
+source-reported simulations. The final strict check, Catalog verifier and exact
+commit are recorded in the draft PR. This delivery makes no joined release or
+campaign launch claim; the coordinator owns integration. The earlier narrative
+delivery is already in current main and is preserved by this branch.

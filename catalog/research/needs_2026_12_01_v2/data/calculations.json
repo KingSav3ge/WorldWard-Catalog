@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "basis": "Explicit analytic comparisons, not runtime outcomes",
+  "international_acre_m2": 4046.8564224,
+  "reaping": [
+    {
+      "hours_per_day": 8,
+      "seconds_per_100m2": 1779.1587465635905,
+      "current_36000_ratio": 20.234282112
+    },
+    {
+      "hours_per_day": 10,
+      "seconds_per_100m2": 2223.948433204488,
+      "current_36000_ratio": 16.1874256896
+    },
+    {
+      "hours_per_day": 12,
+      "seconds_per_100m2": 2668.738119845386,
+      "current_36000_ratio": 13.489521408
+    }
+  ],
+  "learning": [
+    {
+      "skill": 20,
+      "cumulative_practice_hours_from_zero": 1505.8282931598997,
+      "years_at_1500_hours": 1.0038855287732664
+    },
+    {
+      "skill": 35,
+      "cumulative_practice_hours_from_zero": 3911.837664026167,
+      "years_at_1500_hours": 2.607891776017445
+    },
+    {
+      "skill": 50,
+      "cumulative_practice_hours_from_zero": 8568.145357376447,
+      "years_at_1500_hours": 5.712096904917631
+    },
+    {
+      "skill": 65,
+      "cumulative_practice_hours_from_zero": 17579.4158859475,
+      "years_at_1500_hours": 11.719610590631666
+    },
+    {
+      "skill": 75,
+      "cumulative_practice_hours_from_zero": 27890.1293726504,
+      "years_at_1500_hours": 18.593419581766934
+    },
+    {
+      "skill": 80,
+      "cumulative_practice_hours_from_zero": 35018.7695298358,
+      "years_at_1500_hours": 23.345846353223866
+    },
+    {
+      "skill": 100,
+      "cumulative_practice_hours_from_zero": 85961.0859008137,
+      "years_at_1500_hours": 57.30739060054247
+    }
+  ],
+  "learning_time_basis": "Effective credited practice, not elapsed or working years; ignores individual modifiers, teaching and work availability.",
+  "grain_area_basis": "One real-yield harvest, fully edible grain at the stated energy; processing losses, actual storage timing, fallow and pasture omitted.",
+  "annual_grain_kg_2500kcal_3500kcal_perkg": 260.7142857142857,
+  "real_barley_net_food_kg_per100m2_after_seed": 4.5,
+  "required_sown_m2_before_dues_storage_fallow": 5793.650793650793,
+  "gross_harvest_tenth_before_seed_required_sown_m2": 6684.981684981685,
+  "tenth_after_seed_required_sown_m2": 6437.389770723104,
+  "daily_3bp_compounded_annual_loss_percent": 10.373255989643193,
+  "birth_daily_threshold_per10000": 7,
+  "birth_probability_initial_365_always_eligible_days": 0.22554015494720714,
+  "birth_probability_limits": "Conditional initial risk only; illness, spouse, cooldown and other eligibility change the realized rate.",
+  "four_91_day_periods": 364
+}
