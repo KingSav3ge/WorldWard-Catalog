@@ -1,5 +1,27 @@
 # WorldWard-Catalog development
 
+## WorldWard Arise writing handoff — 1 December 2026
+
+Baseline refetched: Catalog main 4dc972459cbbe4a0ff3ac0ff8f83e271c7065fe9,
+3.5.8 Pre-Alpha. Earlier edition notes below retain their historical scope.
+
+Current content assignment: editorial writing for SS-06 The Initiation first,
+then one CC-06 Midnight in Meridian neighborhood; continue Pressure Falling
+and the three existing SCP campaign drafts. Read
+[catalog/content/arise_2026_12_01/README.md](catalog/content/arise_2026_12_01/README.md)
+for the writing, separate author notes, source reconciliation and actual checks.
+Ian's handoff gives 23 launch targets, 20 future titles and 3 separate SCP drafts.
+The Hunted, Pressure Falling and The Greywater Chronicles are future titles.
+The current active preview's older slate contract needs a separate reviewed
+reconciliation; this writing does not change its guards or original records.
+
+Next owner work: editorial revision, qualified starts and scoped passage
+selection; then App creation, attribution, restoration and actual playtests.
+Winter at Blackwater's first household winter and The Jovian Corridor's one
+station/route are later writing candidates. Historical specialists, clinical
+and local reviewers, and the adopted Kira canon retain their review roles.
+Recruitment terms are unchanged. The coordinator owns joined release selection.
+
 Current edition: **3.4.8 Pre-Alpha**; previous_version: **3.3.3**.
 Next unified main publication: **3.4.9**. Functional Alpha 4.0 remains unqualified.
 
