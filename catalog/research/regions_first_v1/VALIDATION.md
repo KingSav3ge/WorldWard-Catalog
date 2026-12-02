@@ -1,5 +1,8 @@
 # Executed checks — regions-first research draft
 
+This records the original Windows run at `5dbff5502b9844170bf8e7e1835590d5dbf9a22f`.
+For the later Linux checks and fixture repairs, see [Cloud validation](CLOUD_VALIDATION.md).
+
 Python **3.13.7**, -B, without -O, in an isolated Catalog checkout. This is a research/content draft; the full suite is not green and the branch is not qualified for joining.
 
 ## Passed

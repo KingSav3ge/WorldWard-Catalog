@@ -37,6 +37,29 @@ all 24 other historical source selections passed in fresh interpreters:
 commands, test counts and log hashes. Obtain each tested Catalog SHA from
 `git rev-parse HEAD`.
 
+## Observed Cloud results
+
+At `4b3b057c933de7cab2c716eeeb430d42d8124e27`, after both repairs:
+
+- Full Catalog discovery: **291 tests run; 171 passed, 120 optional skips;
+  zero failures and errors**.
+- Packet check: passed all 66 research records and the original scope guards.
+- Catalog verifier: verified all **305 source files**.
+- Direct sustained consumer: **two passed, no skips**. With `--require-g10`,
+  exit **2** and `gate_status: held` correctly preserve the open G10 criteria.
+- The two fake-transport grounding consumers also passed. Together with the
+  24 selections above, historical runs total **148 passing test invocations
+  across 25 source selections, zero skips**. The duplicate supported App and
+  Engine roles are intentional; this is not 148 distinct test methods.
+
+The separately run consumers cover all 120 test identities skipped in default
+discovery. They run against their own authored historical snapshots, not the
+current Engine/App release. Some are diagnostics of old limitations. These
+results do not establish compatibility with the current joined product.
+
+The final branch report must identify any later documentation-only commit
+and its fresh manifest/packet/discovery results separately.
+
 ## Reproduction
 
 Use Python 3.12+ without `-O`, with `-B`. Keep the tested Catalog checkout

@@ -11,6 +11,7 @@ This delivery follows Ian's instruction to continue the ChatGPT assignments, wit
 | G2.4: readable descriptions | [Sixteen conditional habitat passages](HABITAT_PASSAGES.md), with separate author conditions |
 | G3.3: U1 preparation | [Stat decision handoff](STAT_HANDOFF.md), preserving the existing three options |
 | Ownership and remaining work | [Assignment status](ASSIGNMENT_STATUS.md), [validation scope](VALIDATION.md) |
+| Cloud continuation | [Linux checks and historical fixture repairs](CLOUD_VALIDATION.md) |
 | Traceable data | sources.json; data/research_rows.json; data/climate_normals.json; data/resource_constraints.json; data/habitat_passages.json |
 
 The tables contain 66 records: 49 climate normals, nine other reference observations/windows and eight explicit evidence gaps. Fifteen external sources are distinguished from AUTHOR, CALC and GAP records. Values have units, place/period, source locators and confidence. An anchor is not a distribution; null is not zero.
