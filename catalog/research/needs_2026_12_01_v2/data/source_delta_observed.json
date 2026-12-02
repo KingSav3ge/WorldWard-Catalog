@@ -1,0 +1,79 @@
+{
+  "observed_at": "2026-12-01",
+  "commit": "32a20f9d5aafe2d79388df5ffcd04d42a3e0a622",
+  "purpose": "Dated source delta; initial research remains frozen at 2ef630f133fdecc65afa98f4d337bc3b94a005fd",
+  "comparisons": [
+    {
+      "path": "FulcrumEngine/data/abilities.json",
+      "pinned_blob": "381f0388482e5ad250ba370c1fdacd9b02ef02d4",
+      "observed_blob": "381f0388482e5ad250ba370c1fdacd9b02ef02d4",
+      "unchanged": true
+    },
+    {
+      "path": "FulcrumEngine/data/animals.json",
+      "pinned_blob": "d07ac41059f874e8b3936e3e547a3da209235628",
+      "observed_blob": "d07ac41059f874e8b3936e3e547a3da209235628",
+      "unchanged": true
+    },
+    {
+      "path": "FulcrumEngine/data/buildings.json",
+      "pinned_blob": "999399cc838a9fb6a4e56df5030893172bdbfba3",
+      "observed_blob": "999399cc838a9fb6a4e56df5030893172bdbfba3",
+      "unchanged": true
+    },
+    {
+      "path": "FulcrumEngine/data/currencies.json",
+      "pinned_blob": "6d5c122e1934334784e38ab927f27464d4c8e4fe",
+      "observed_blob": "6d5c122e1934334784e38ab927f27464d4c8e4fe",
+      "unchanged": true
+    },
+    {
+      "path": "FulcrumEngine/data/greywater_cast.json",
+      "pinned_blob": "4cbd198b0ee5cd5a7748efac5eba599e938ff34a",
+      "observed_blob": "4cbd198b0ee5cd5a7748efac5eba599e938ff34a",
+      "unchanged": true
+    },
+    {
+      "path": "FulcrumEngine/data/jobs.json",
+      "pinned_blob": "8a8ed5ff774892b423c08e54a82da8d3d0860ef2",
+      "observed_blob": "8a8ed5ff774892b423c08e54a82da8d3d0860ef2",
+      "unchanged": true
+    },
+    {
+      "path": "FulcrumEngine/data/labour.json",
+      "pinned_blob": "4f031a96bfb1de6a52a3298f53ebbc7bac5afee1",
+      "observed_blob": "4977e8010b2e692e68b24725962f25b14d8e5f47",
+      "unchanged": false
+    },
+    {
+      "path": "FulcrumEngine/data/materials.json",
+      "pinned_blob": "4d4d72b3464eaf8bb63a2bf60970c8ad8adcfe3e",
+      "observed_blob": "85ba90a97782d80767b7aef57c725a39aa4e354a",
+      "unchanged": false
+    },
+    {
+      "path": "FulcrumEngine/data/production.json",
+      "pinned_blob": "a3949ab7f2fedce441ca7b60ded7f35ad6bfb87a",
+      "observed_blob": "21c5799139d8344060f4975d503e6fc2056233fd",
+      "unchanged": false
+    },
+    {
+      "path": "FulcrumEngine/runtime/demography.py",
+      "pinned_blob": "98726cf2d22890fbab70da7ea692266cc18534e2",
+      "observed_blob": "98726cf2d22890fbab70da7ea692266cc18534e2",
+      "unchanged": true
+    },
+    {
+      "path": "FulcrumEngine/runtime/materials.py",
+      "pinned_blob": "962523352fc3713417e7d97a094e889973f2c46b",
+      "observed_blob": "182c7b94826c6fa0c020dbaa1b0e6eae2e10e101",
+      "unchanged": false
+    },
+    {
+      "path": "docs/engine/LIVING_WORLD_DESIGN.md",
+      "pinned_blob": "093aa5b93fcb170b02429d0f1f69e547900b532b",
+      "observed_blob": "6247acb54801ef921896855f5444e09f9166e3ce",
+      "unchanged": false
+    }
+  ]
+}

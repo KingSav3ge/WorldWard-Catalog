@@ -19,7 +19,7 @@ Passing these bounded journeys does not qualify G10. Both the original ALPHA_4_0
 Coordinator execution requires a clean isolated Catalog checkout at the exact review commit, exact clean Engine/App roots, Python 3.12+ without -O, and output outside source checkouts:
 
     python -B tools/tests/test_sustained_ordinary_consumers.py --engine-source "$engine_checkout" --app-source "$app_checkout" --catalog-commit "$catalog_review_sha" --output /tmp/worldward-sustained-ordinary.json --require-g10
-    python -B catalog/verify_catalog.py
+    python -B IRGS_Catalog/verify_catalog.py
 
 The first command should report two passing bounded consumers and return 2 for held G10. Its JSON separates runtime results, tested source and required open criteria. In-memory fixture checks are not Python or gameplay execution. No execution is claimed by this README; fresh coordinator evidence must name the exact candidate. Main, version, App pins and the tested expansion review branch are not adopted here.
 

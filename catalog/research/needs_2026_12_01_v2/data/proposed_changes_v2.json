@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "status": "Proposed",
+  "runtime_adoption": false,
+  "base_engine_commit": "2ef630f133fdecc65afa98f4d337bc3b94a005fd",
+  "changes": [
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.charcoal",
+      "current": 150,
+      "proposed": 500,
+      "unit": "g barley-equivalent/kg",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Experienced-worker cost sensitivity, not an observed market price"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.ale",
+      "current": 300,
+      "proposed": 450,
+      "unit": "g barley-equivalent/kg",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Experienced-worker cost sensitivity, not an observed market price"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.yarn",
+      "current": 4000,
+      "proposed": 7000,
+      "unit": "g barley-equivalent/kg",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Experienced-worker cost sensitivity, not an observed market price"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.plank",
+      "current": 120,
+      "proposed": 200,
+      "unit": "g barley-equivalent/kg",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Experienced-worker cost sensitivity, not an observed market price"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.axe",
+      "current": 15000,
+      "proposed": 21000,
+      "unit": "g barley-equivalent/piece",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Experienced-worker cost sensitivity, not an observed market price"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.billhook",
+      "current": 9000,
+      "proposed": 13000,
+      "unit": "g barley-equivalent/piece",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Experienced-worker cost sensitivity, not an observed market price"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.spade",
+      "current": 8000,
+      "proposed": 8500,
+      "unit": "g barley-equivalent/piece",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Experienced-worker cost sensitivity, not an observed market price"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.sickle",
+      "current": 4000,
+      "proposed": 5000,
+      "unit": "g barley-equivalent/piece",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Experienced-worker cost sensitivity, not an observed market price"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.knife",
+      "current": 2500,
+      "proposed": 3300,
+      "unit": "g barley-equivalent/piece",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Experienced-worker cost sensitivity, not an observed market price"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.stone",
+      "current": 5,
+      "proposed": 15,
+      "unit": "g barley-equivalent/kg",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Positive reference-worker margin before capital/transport/spoilage; not a historical quote"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.dressed_stone",
+      "current": 30,
+      "proposed": 70,
+      "unit": "g barley-equivalent/kg",
+      "sources": [
+        "ENGINE",
+        "CALC"
+      ],
+      "confidence": "high arithmetic; low historical calibration",
+      "basis": "Positive reference-worker margin before capital/transport/spoilage; not a historical quote"
+    },
+    {
+      "file": "animals.json",
+      "path": "species.sheep.wool_g_per_year",
+      "current": 1200,
+      "proposed": 800,
+      "unit": "g/head/year",
+      "sources": [
+        "S05"
+      ],
+      "confidence": "medium regional anchor; low universal transfer",
+      "basis": "Rounded vicinity of the earlier Peterborough fleece anchor, not an all-England mean"
+    },
+    {
+      "file": "currencies.json",
+      "path": "currencies.roman_republic.note",
+      "current": "A modius of wheat (about 6.7 kg) at about 3 sestertii.",
+      "proposed": "Late-Republican/early-Imperial accounting needs a dated selection. Aureus availability and the 25-denarius convention are not universal Republican circulation. The price level remains authored.",
+      "unit": "text",
+      "sources": [
+        "S20"
+      ],
+      "confidence": "medium chronological scope; price unqualified",
+      "basis": "Clarification only; no denomination or numeric price-level change"
+    }
+  ],
+  "hold": [
+    "production/building replacement rates lack qualified evidence",
+    "demography has no existing JSON loader format"
+  ]
+}

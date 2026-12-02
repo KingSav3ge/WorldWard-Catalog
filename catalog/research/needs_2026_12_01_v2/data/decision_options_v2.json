@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "status": "Proposed",
+  "adopted": false,
+  "source": "AUTHOR",
+  "confidence": "authored game options, not historical or clinical measurement",
+  "stat_scale": [
+    0,
+    100
+  ],
+  "ordinary_reference_band": [
+    40,
+    60
+  ],
+  "stat_options": [
+    {
+      "id": "A",
+      "stats": [
+        "Strength",
+        "Endurance",
+        "Coordination",
+        "Wits",
+        "Perception",
+        "Presence"
+      ]
+    },
+    {
+      "id": "B",
+      "recommended_for_discussion": true,
+      "stats": [
+        "Strength",
+        "Endurance",
+        "Agility",
+        "Dexterity",
+        "Wits",
+        "Perception",
+        "Presence",
+        "Resilience"
+      ]
+    },
+    {
+      "id": "C",
+      "stats": [
+        "Strength",
+        "Endurance",
+        "Agility",
+        "Dexterity",
+        "Wits",
+        "Perception",
+        "Presence",
+        "Resilience",
+        "Composure",
+        "Insight"
+      ]
+    }
+  ],
+  "balance_options": [
+    {
+      "id": "Gentle",
+      "ordinary_poor_household_days_below_5_food_days_percent_max": 5
+    },
+    {
+      "id": "Standard",
+      "ordinary_poor_household_days_below_5_food_days_percent_max": 15
+    },
+    {
+      "id": "Severe",
+      "ordinary_poor_household_days_below_5_food_days_percent_max": 25
+    }
+  ],
+  "test_harvest_percentages": [
+    100,
+    70,
+    40
+  ],
+  "consecutive_bad_year_case_required": true
+}

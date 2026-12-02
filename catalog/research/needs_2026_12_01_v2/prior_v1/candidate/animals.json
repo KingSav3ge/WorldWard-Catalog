@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "id": "fulcrum-animals-1",
+  "status": "proposed wool-yield research candidate; not adopted",
+  "note": "Daily feed is grazing (pasture m2 per head) in the grazing season or hay otherwise; products and breeding are per adult female (or per head where stated). Fractional births and products accumulate in whole units over days.",
+  "grazing_season_days": [
+    60,
+    300
+  ],
+  "species": {
+    "cow": {
+      "label": "cow",
+      "housing": "byre",
+      "pasture_m2_per_head": 6000,
+      "hay_g_per_day": 9000,
+      "care_seconds_per_head_per_day": 1800,
+      "milk_ml_per_day": 3000,
+      "milk_days_after_birth": 240,
+      "births_per_female_per_year_x100": 80,
+      "gestation_days": 283,
+      "adult_age_days": 900,
+      "life_days": 5500,
+      "slaughter": {
+        "fresh_meat": 120000,
+        "hide": 25000,
+        "tallow": 15000
+      },
+      "male": "ox",
+      "herd_target": 3
+    },
+    "ox": {
+      "label": "ox",
+      "housing": "byre",
+      "pasture_m2_per_head": 7000,
+      "hay_g_per_day": 10000,
+      "care_seconds_per_head_per_day": 1200,
+      "work": "ploughing and hauling",
+      "adult_age_days": 1100,
+      "life_days": 5500,
+      "slaughter": {
+        "fresh_meat": 200000,
+        "hide": 35000,
+        "tallow": 25000
+      }
+    },
+    "sheep": {
+      "label": "sheep",
+      "housing": "sheepfold",
+      "pasture_m2_per_head": 1500,
+      "hay_g_per_day": 1500,
+      "care_seconds_per_head_per_day": 300,
+      "wool_g_per_year": 800,
+      "shearing_day": 150,
+      "milk_ml_per_day": 400,
+      "milk_days_after_birth": 120,
+      "births_per_female_per_year_x100": 110,
+      "gestation_days": 150,
+      "adult_age_days": 365,
+      "life_days": 3000,
+      "slaughter": {
+        "fresh_meat": 18000,
+        "hide": 4000,
+        "tallow": 2500
+      },
+      "herd_target": 20
+    },
+    "goat": {
+      "label": "goat",
+      "housing": "byre",
+      "pasture_m2_per_head": 1200,
+      "hay_g_per_day": 1500,
+      "care_seconds_per_head_per_day": 400,
+      "milk_ml_per_day": 1200,
+      "milk_days_after_birth": 200,
+      "births_per_female_per_year_x100": 150,
+      "gestation_days": 150,
+      "adult_age_days": 365,
+      "life_days": 4000,
+      "slaughter": {
+        "fresh_meat": 15000,
+        "hide": 3000,
+        "tallow": 1500
+      },
+      "herd_target": 6
+    },
+    "pig": {
+      "label": "pig",
+      "housing": "pigsty",
+      "pasture_m2_per_head": 800,
+      "hay_g_per_day": 0,
+      "scraps_g_per_day": 1500,
+      "care_seconds_per_head_per_day": 400,
+      "births_per_female_per_year_x100": 700,
+      "gestation_days": 114,
+      "adult_age_days": 300,
+      "life_days": 2500,
+      "slaughter": {
+        "fresh_meat": 60000,
+        "hide": 4000,
+        "tallow": 10000
+      },
+      "note": "Pigs forage the woods and eat scraps (counted as forage).",
+      "herd_target": 4
+    },
+    "hen": {
+      "label": "hen",
+      "housing": "henhouse",
+      "pasture_m2_per_head": 20,
+      "hay_g_per_day": 0,
+      "grain_g_per_day": 60,
+      "care_seconds_per_head_per_day": 30,
+      "eggs_g_per_day": 25,
+      "births_per_female_per_year_x100": 400,
+      "gestation_days": 21,
+      "adult_age_days": 150,
+      "life_days": 1500,
+      "slaughter": {
+        "fresh_meat": 1000
+      },
+      "herd_target": 12
+    },
+    "horse": {
+      "label": "horse",
+      "housing": "stable",
+      "pasture_m2_per_head": 8000,
+      "hay_g_per_day": 10000,
+      "grain_g_per_day": 2000,
+      "care_seconds_per_head_per_day": 1800,
+      "work": "riding and hauling",
+      "adult_age_days": 1100,
+      "life_days": 9000,
+      "slaughter": {
+        "hide": 30000
+      }
+    }
+  },
+  "slaughter_season_days": [
+    300,
+    330
+  ],
+  "slaughter_rule": "In the slaughter season each household culls animals above its herd target, oldest first; in hunger, any household may slaughter one animal to eat."
+}

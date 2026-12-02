@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "S01",
+      "author": "Gregory Clark",
+      "year": "2007",
+      "title": "The long march of history: Farm wages, population, and economic growth, England 1209–1869",
+      "url": "https://faculty.econ.ucdavis.edu/faculty/gclark/papers/echr2006.pdf",
+      "locator": "Table 1, printed pp. 99–100",
+      "limits": "Historical wage reconstruction; estimated male agricultural day wages, not all occupations or French wages.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S02",
+      "author": "Bruce M. S. Campbell / British Agricultural History Society",
+      "year": "2007; maintained online",
+      "title": "Medieval Crop Yields Database: data discussion",
+      "url": "https://www.bahs.org.uk/crop-yields-database/the-data/",
+      "locator": "Alciston 1378 worked example; sections on measurement and tithe",
+      "limits": "Account-based yields; gross/net, heaped/struck measure and customary acres require explicit treatment.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S03",
+      "author": "Christopher Dyer",
+      "year": "1988",
+      "title": "Changes in Diet in the Late Middle Ages: the Case of Harvest Workers",
+      "url": "https://www.bahs.org.uk/AGHR/ARTICLES/36n1a2.pdf",
+      "locator": "Abstract and article; full tables require further extraction",
+      "limits": "Harvest meals are a selected occupational sample, not the diet of every household.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S04",
+      "author": "Jordan Claridge and John Langdon",
+      "year": "2011",
+      "title": "Storage in medieval England: the evidence from purveyance accounts, 1295–1349",
+      "url": "https://static1.squarespace.com/static/5a4d52ff7131a5845cdd5162/t/651d71c3c8cd503e759dc06f/1696428484454/The%2BEconomic%2BHistory%2BReview%2B-%2B2011%2B-%2BCLARIDGE%2B-%2BStorage%2Bin%2Bmedieval%2BEngland%2B%2Bthe%2Bevidence%2Bfrom%2Bpurveyance%2Baccounts%2B%2B1295.pdf",
+      "locator": "Printed p. 1251; storage discussion",
+      "limits": "Documents varied stores and handling. Its up-to-10% loss comparison is modern evidence, not a measured universal medieval loss rate.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S05",
+      "author": "Kathleen Biddick",
+      "year": "1989",
+      "title": "The Other Economy: Pastoral Husbandry on a Medieval Estate",
+      "url": "https://publishing.cdlib.org/ucpressebooks/public/book/the-other-economy-pastoral-husbandry-on-a-medieval-estate.html",
+      "locator": "Dairying discussion, printed pp. 94–96, Table 26; wool discussion",
+      "limits": "Peterborough estate evidence. Milk sold, dairy products and milk consumed by calves must not be double counted.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S06",
+      "author": "Medieval Murder Map research team",
+      "year": "2025",
+      "title": "Spatial dynamics of homicide in medieval English cities",
+      "url": "https://link.springer.com/article/10.1007/s10609-025-09512-7",
+      "locator": "Population and homicide-rate estimates",
+      "limits": "Coroners' cases with uncertain population denominators; annual urban rates are not chances of death per fight.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S07",
+      "author": "FAO / WHO / UNU",
+      "year": "2004",
+      "title": "Human energy requirements",
+      "url": "https://www.fao.org/4/Y5686e/y5686e07.htm",
+      "locator": "Chapter 5, Table 5.3",
+      "limits": "Modern physiology comparator; PAL is 1.40–1.69, 1.70–1.99, 2.00–2.40 by activity category. Does not measure medieval food intake.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S08",
+      "author": "FAO / WHO / UNU",
+      "year": "2004",
+      "title": "Human energy requirements: children and adolescents",
+      "url": "https://www.fao.org/4/Y5686e/y5686e06.htm",
+      "locator": "Chapter 4, Tables 4.2–4.6",
+      "limits": "Requirements depend on age, body mass and activity; one value for all ages below five is a coarse game abstraction.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S09",
+      "author": "Benjamin I. Cook and co-authors",
+      "year": "2020",
+      "title": "A quantitative hydroclimatic context for the European Great Famine of 1315–1317",
+      "url": "https://www.nature.com/articles/s43247-020-00016-3",
+      "locator": "Article results and hydroclimate reconstruction",
+      "limits": "Extreme wetness was spatially and temporally correlated. This does not supply a fixed annual famine probability.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S10",
+      "author": "The National Archives",
+      "year": "n.d.; accessed 2026-12-01",
+      "title": "Manors",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/manors/",
+      "locator": "Manorial court rolls and manorial documents",
+      "limits": "Jurisdiction and obligations depend on manor and custom, not population-tier labels.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S11",
+      "author": "Samantha Letters",
+      "year": "2003; online updated 2013",
+      "title": "Gazetteer of Markets and Fairs in England and Wales to 1516",
+      "url": "https://archives.history.ac.uk/gazetteer/gazweb1.html",
+      "locator": "Introduction and county/place entries",
+      "limits": "Market grants and fairs need place/date-level checking; a grant alone does not prove an operating weekly market.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S12",
+      "author": "The National Archives",
+      "year": "n.d.; accessed 2026-12-01",
+      "title": "Medieval customs' accounts",
+      "url": "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/medieval-customs-accounts/",
+      "locator": "Section 3.1",
+      "limits": "Specific national export customs are distinct from rent, parish tithe and local market tolls.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S13",
+      "author": "J. L. Kirby and A. D. Kirby",
+      "year": "1958",
+      "title": "The Poll-Tax of 1377 for Carlisle",
+      "url": "https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-2055-1%2Fdissemination%2Fpdf%2FArticle_Level_Pdf%2Ftcwaas%2F002%2F1958%2Fvol58%2Ftcwaas_002_1958_vol58_0013.pdf",
+      "locator": "Opening explanation and edited account",
+      "limits": "1377 levy: 4d per liable person over fourteen; exemptions and locality matter. Not an annual default.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S14",
+      "author": "Gérard Sivéry",
+      "year": "1972",
+      "title": "La gestion du temporel du Saint-Sépulcre de Cambrai (1298–1360)",
+      "url": "https://www.persee.fr/doc/rural_0014-2182_1972_num_48_1_1815",
+      "locator": "Études rurales 48, pp. 120–134",
+      "limits": "Northern French account evidence; regional money and in-kind allowances prevent direct English-penny substitution. Page 120 read; full numerical tables remain to be extracted.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S15",
+      "author": "Dictionary of Medieval Names from European Sources editors",
+      "year": "ongoing; accessed 2026-12-01",
+      "title": "Entries John, William, Robert, Agnes, Alice and Joan",
+      "url": "https://dmnes.org/",
+      "locator": "Individual name entries linked in names.json",
+      "limits": "Attested forms, region and period must travel with names; normalised display forms are not diplomatic transcriptions.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S16",
+      "author": "Michael Carter / English Heritage",
+      "year": "n.d.; accessed 2026-12-01",
+      "title": "How did medieval monks and nuns celebrate Easter?",
+      "url": "https://production.english-heritage.org.uk/easter/how-did-medieval-monks-and-nuns-celebrate-easter/",
+      "locator": "Lent, Holy Week and Easter discussion",
+      "limits": "Monastic practice must not be assigned unchanged to every rural lay household.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S17",
+      "author": "FAO",
+      "year": "1953",
+      "title": "The charcoal problem in Asia",
+      "url": "https://www.fao.org/4/x5366e/x5366e05.htm",
+      "locator": "Yield discussion",
+      "limits": "Modern traditional-kiln comparator: poor yields around 10%, efficient examples 22–25% by weight. Moisture basis and process differ.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S18",
+      "author": "Cato the Elder; English translation hosted by University of Chicago",
+      "year": "c. 160 BCE; translation 1934",
+      "title": "De Agricultura",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cato/De_Agricultura/B%2A.html",
+      "locator": "Sections 56–60",
+      "limits": "Prescriptive estate rations, including enslaved labour. Not observed consumption of all free Italian households.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S19",
+      "author": "Columella; English translation hosted by University of Chicago",
+      "year": "c. 60 CE; translation 1941",
+      "title": "De Re Rustica, Book II",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Columella/de_Re_Rustica/2%2A.html",
+      "locator": "2.9 and 2.12",
+      "limits": "Prescriptive Roman Italian sowing/labour examples. Ox-team work and hand labour are separate inputs.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S20",
+      "author": "Clare Rowan",
+      "year": "2018 online publication",
+      "title": "From Caesar to Augustus (c. 49 BC–AD 14)",
+      "url": "https://assets.cambridge.org/97811070/37489/excerpt/9781107037489_excerpt.pdf",
+      "locator": "Tables 1–2, printed p. 4",
+      "limits": "Denarius system after c. 141/140 BCE and Augustan denominations; no universal Republican gold circulation.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S21",
+      "author": "Historic England",
+      "year": "n.d.; accessed 2026-12-01",
+      "title": "Conservation of Traditional Thatch",
+      "url": "https://historicengland.org.uk/advice/technical-advice/buildings/thatching-advice/",
+      "locator": "Regional materials and surviving historic layers",
+      "limits": "Building survival and regional repair practice contradict a universal one-year physical lifespan.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S22",
+      "author": "D. S. Leach",
+      "year": "2017",
+      "title": "Carpenters in Medieval London",
+      "url": "https://pure.royalholloway.ac.uk/files/27817538/2017leachdsphd.pdf",
+      "locator": "Apprenticeship discussion, around PDF p. 135",
+      "limits": "London formal training differs from informal rural learning; contract duration is not a linear skill-growth measurement.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S23",
+      "author": "Weald and Downland historic clothing project",
+      "year": "2013",
+      "title": "Medieval rural clothing",
+      "url": "https://historicclothing.wordpress.com/medieval-clothing/",
+      "locator": "Construction and source discussion",
+      "limits": "Museum reconstruction using images and archaeological finds; not a quantified wardrobe or replacement-rate census.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S24",
+      "author": "Ben Jervis and co-authors",
+      "year": "2015",
+      "title": "Exploring Text and Material Culture: Inventories and Peasant Material Culture in Medieval England",
+      "url": "https://orca.cardiff.ac.uk/78217/1/Jervis%20et%20al%20-%20Final%20Text.pdf",
+      "locator": "Tool discussion and Table 5",
+      "limits": "Inventories and excavated objects support repairable tool assemblages, not exact hours-to-breakage.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "S25",
+      "author": "Sharon N. DeWitte",
+      "year": "2017",
+      "title": "Urban and rural mortality and survival in Medieval England",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28006969/",
+      "locator": "Research abstract",
+      "limits": "Contextual mortality comparison; skeletal samples cannot by themselves establish the required whole-population birth and infant-mortality schedule.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "ENGINE",
+      "author": "WorldWard/Fulcrum Engine authors",
+      "year": "2026",
+      "title": "Pinned in-progress living-world source",
+      "url": "https://github.com/KingSav3ge/Fulcrum-Engine/tree/4fc0101a105c950d891a5e7b4e0b742cb9e90c88",
+      "locator": "Paths and Git blob identities in provenance.json",
+      "limits": "Authored rules and source evidence; not historical measurement.",
+      "accessed": "2026-12-01"
+    },
+    {
+      "id": "CALC",
+      "author": "This research handoff",
+      "year": "2026",
+      "title": "Derived arithmetic",
+      "url": null,
+      "locator": "data/threshold_review.json and data/recipe_margin_review.json",
+      "limits": "Calculations using declared model assumptions, not observed historical data.",
+      "accessed": "2026-12-01"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source": "CALC",
+  "confidence": "Exact dimensional arithmetic under explicit assumptions; no ecological calibration",
+  "hectare_m2": 10000,
+  "litres_per_m3": 1000,
+  "rain_litres_per_ha_per_mm": 10000,
+  "sum_monthly_rain_mm": 1162.66,
+  "published_annual_rain_mm": 1162.67,
+  "monthly_versus_annual_difference_mm": -0.01,
+  "uniform_peat_depth_increment_m3_per_ha_per_year": [
+    5,
+    10
+  ],
+  "constant_depth_rate_years_for_1m": [
+    1000,
+    2000
+  ],
+  "limits": [
+    "Rainfall is not available/potable water; runoff/infiltration remain unselected.",
+    "Uniform active peat area and constant depth rates are hypothetical dimensional examples.",
+    "Peat volume is not dry fuel mass; compaction, hydrology and disturbance are omitted."
+  ]
+}

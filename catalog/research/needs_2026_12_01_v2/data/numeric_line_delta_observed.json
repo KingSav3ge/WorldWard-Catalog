@@ -1,0 +1,200 @@
+{
+  "base_commit": "32a20f9d5aafe2d79388df5ffcd04d42a3e0a622",
+  "added_or_replaced_numeric_lines": [
+    {
+      "observed_line": 673,
+      "text": "- **Wages: 6 kg of barley's worth a day, 8 kg at harvest,** and servants get their",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 674,
+      "text": "  meals plus 1.5 kg a day (option B of three).",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 707,
+      "text": "**Numbers Claude set, for review:** 3 idle hours, 20 days, 3 days of outstanding work, 4 labourers, the",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 920,
+      "text": "### Cooked meals (`cook-split-1`, user, 1 December 2026)",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 925,
+      "text": "**Adopted rule (user, 1 December 2026):** staples must be cooked, with a split.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 933,
+      "text": "The user first chose \"staples must be cooked\" (kept as profile `cook-required-1`),",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 934,
+      "text": "then asked for the split above (`cook-split-1`). The other profiles,",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 935,
+      "text": "`cook-half-1` (every staple at half value raw) and `cook-variety-1` (energy",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 937,
+      "text": "**`raw-1`**, the old rule, and behave exactly as before.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 938,
+      "text": "A world opts in through its cast's rules (`\"rules\": {\"cooking\": \"cook-split-1\"}`),",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 939,
+      "text": "or `tools/stress_people.py --cooking cook-split-1`.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 947,
+      "text": "| Stew | meat, salt pork or fish | 1 l |",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 948,
+      "text": "| Pottage | grain or pulses with vegetables | 2 l |",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 949,
+      "text": "| Pease pottage | peas or beans | 2 l |",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 950,
+      "text": "| Porridge | oats, barley, wheat or rye | 3 l |",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 951,
+      "text": "| Oatcakes and flatbread | flour | 0.5 l |",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 956,
+      "text": "- Each cooked meal takes **1.5 kg of brushwood** and **one person's hour**:",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 958,
+      "text": "    first, aged 10 or over;",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 960,
+      "text": "- A household with fuel for fewer than **4 meals** sends someone to gather",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 961,
+      "text": "  brushwood for an hour (20 kg) that morning.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 963,
+      "text": "  worth **10 meals**.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 970,
+      "text": "| Meat pie | 1 kg flour, 300 g butter, 1 kg meat, 200 g onions | 2.5 kg | 4 days |",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 971,
+      "text": "| Apple pie | 1 kg flour, 300 g butter, 1.2 kg apples, 100 g honey | 2.6 kg | 4 days |",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 972,
+      "text": "| Honey cake | 1 kg flour, 300 g butter, 400 g eggs, 300 g honey | 2 kg | 10 days |",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 974,
+      "text": "Comfortable and wealthy households buy 250 g of pie or cake per person each week.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 975,
+      "text": "Everyone else will on feast days once the calendar (C1.7) exists.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 978,
+      "text": "per meal, the cook's hour, the minimum age of 10, the 4-meal fuel threshold, the",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 979,
+      "text": "10-meal starting woodpile, the pies' and cakes' energy, keeping time and value,",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 983,
+      "text": "- Village of 124 households (502 people), ordinary year: the same 13 deaths as",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 984,
+      "text": "  without cooking. About 300 t of cooked food: mostly pottage (133 t) and porridge",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 985,
+      "text": "  (105 t), then pease pottage (31 t), stew (21 t) and flatbread (7 t). Only 11 of",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 986,
+      "text": "  about 90,000 household meals were soaked grain, eaten with no fuel or no cook.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 987,
+      "text": "- Town of 318 households (1,258 people): the same 32 deaths as without cooking,",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 988,
+      "text": "  and 353 soaked-grain meals.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 989,
+      "text": "- `raw-1` gives exactly the same results as before this change.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 990,
+      "text": "- Famine (half harvest, no trader, 502 people): 299 deaths without cooking, 300",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 991,
+      "text": "  with staples-must-be-cooked and 303 with the split. Soaked grain takes twice the",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 997,
+      "text": "  baker who can afford ingredients (the labour market, C3.2).",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    },
+    {
+      "observed_line": 998,
+      "text": "- Cooking slows a year's run by about 15%.",
+      "review": "Wages/cooking supplement in SOURCE_DELTA_OBSERVED.md; reported runs are source claims, not rerun here"
+    }
+  ]
+}

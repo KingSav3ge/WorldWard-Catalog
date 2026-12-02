@@ -1,0 +1,685 @@
+{
+  "schema_version": 1,
+  "id": "fulcrum-abilities-1",
+  "status": "PROVISIONAL figures set by Claude on 1 December 2026 for the user to review. The stat list is user decision U1 (options from ChatGPT G3.3); training figures await ChatGPT G1.19. Not historical calibration.",
+  "scale": [
+    0,
+    100
+  ],
+  "stats": {
+    "strength": {
+      "label": "strength",
+      "about": "lifting, carrying, heavy work, blows",
+      "curve": "physical",
+      "spread": 12,
+      "sex_offset": {
+        "m": 6,
+        "f": -6
+      },
+      "heavy_work_bonus": 6,
+      "hunger": true
+    },
+    "endurance": {
+      "label": "endurance",
+      "about": "long days of labour, marching, holding out",
+      "curve": "physical",
+      "spread": 12,
+      "sex_offset": {},
+      "heavy_work_bonus": 6,
+      "hunger": true
+    },
+    "agility": {
+      "label": "agility",
+      "about": "speed, balance, dodging, climbing",
+      "curve": "physical",
+      "spread": 12,
+      "sex_offset": {},
+      "heavy_work_bonus": 0,
+      "hunger": false
+    },
+    "dexterity": {
+      "label": "dexterity",
+      "about": "fine handwork, crafts, tools",
+      "curve": "fine",
+      "spread": 12,
+      "sex_offset": {},
+      "heavy_work_bonus": 0,
+      "craft_work_bonus": 6,
+      "hunger": false
+    },
+    "health": {
+      "label": "health",
+      "about": "resisting illness, recovering, surviving hardship",
+      "curve": "physical",
+      "spread": 12,
+      "sex_offset": {},
+      "heavy_work_bonus": 0,
+      "hunger": true
+    },
+    "wits": {
+      "label": "wits",
+      "about": "learning, planning, bargaining",
+      "curve": "mind",
+      "spread": 12,
+      "sex_offset": {},
+      "heavy_work_bonus": 0,
+      "hunger": false
+    },
+    "perception": {
+      "label": "perception",
+      "about": "noticing, spotting thieves, finding forage",
+      "curve": "mind",
+      "spread": 12,
+      "sex_offset": {},
+      "heavy_work_bonus": 0,
+      "hunger": false
+    },
+    "presence": {
+      "label": "presence",
+      "about": "persuading, leading, standing for office",
+      "curve": "mind",
+      "spread": 12,
+      "sex_offset": {},
+      "heavy_work_bonus": 0,
+      "hunger": false
+    }
+  },
+  "stat_mean": 50,
+  "age_curves_percent": {
+    "note": "share of a person's adult potential at each age; straight lines between points",
+    "physical": [
+      [
+        0,
+        15
+      ],
+      [
+        5,
+        35
+      ],
+      [
+        10,
+        55
+      ],
+      [
+        13,
+        70
+      ],
+      [
+        16,
+        85
+      ],
+      [
+        20,
+        100
+      ],
+      [
+        35,
+        100
+      ],
+      [
+        45,
+        92
+      ],
+      [
+        55,
+        82
+      ],
+      [
+        65,
+        70
+      ],
+      [
+        75,
+        55
+      ],
+      [
+        90,
+        40
+      ]
+    ],
+    "fine": [
+      [
+        0,
+        10
+      ],
+      [
+        5,
+        35
+      ],
+      [
+        10,
+        60
+      ],
+      [
+        13,
+        75
+      ],
+      [
+        16,
+        90
+      ],
+      [
+        20,
+        100
+      ],
+      [
+        50,
+        100
+      ],
+      [
+        60,
+        92
+      ],
+      [
+        70,
+        80
+      ],
+      [
+        80,
+        65
+      ],
+      [
+        95,
+        50
+      ]
+    ],
+    "mind": [
+      [
+        0,
+        15
+      ],
+      [
+        5,
+        45
+      ],
+      [
+        10,
+        70
+      ],
+      [
+        13,
+        80
+      ],
+      [
+        16,
+        90
+      ],
+      [
+        20,
+        100
+      ],
+      [
+        60,
+        100
+      ],
+      [
+        70,
+        92
+      ],
+      [
+        80,
+        80
+      ],
+      [
+        95,
+        65
+      ]
+    ]
+  },
+  "heredity": {
+    "parent_share_percent": 50,
+    "noise": 10
+  },
+  "stat_change": {
+    "note": "stats drift one point at a time toward a target set by potential, age, work and food",
+    "days_per_point_gain": 14,
+    "days_per_point_loss": 10,
+    "days_per_point_loss_hungry": 5,
+    "days_per_point_loss_starving": 2,
+    "hungry_penalty": 5,
+    "starving_penalty": 15,
+    "ill_penalty": 20,
+    "hungry_days_in_week": 3
+  },
+  "heavy_jobs": [
+    "woodcutter",
+    "hurdler",
+    "smith",
+    "collier",
+    "quarryman",
+    "mason",
+    "miller",
+    "farmer",
+    "thatcher",
+    "handyman"
+  ],
+  "craft_jobs": [
+    "carpenter",
+    "smith",
+    "weaver",
+    "tanner",
+    "mason",
+    "baker",
+    "brewer",
+    "dairymaid",
+    "butcher",
+    "healer"
+  ],
+  "skills": {
+    "farming": {
+      "label": "farming",
+      "stats": {
+        "endurance": 2,
+        "strength": 1,
+        "wits": 1
+      },
+      "work": [
+        "farm",
+        "make_hay"
+      ],
+      "jobs": [
+        "farmer"
+      ]
+    },
+    "herding": {
+      "label": "herding",
+      "stats": {
+        "perception": 1,
+        "endurance": 1,
+        "presence": 1
+      },
+      "work": [
+        "herder"
+      ],
+      "jobs": [
+        "herder"
+      ]
+    },
+    "foraging": {
+      "label": "foraging",
+      "stats": {
+        "perception": 2,
+        "endurance": 1
+      },
+      "work": [
+        "forage",
+        "gather_fuel"
+      ],
+      "jobs": [
+        "forager"
+      ]
+    },
+    "woodcraft": {
+      "label": "woodcraft",
+      "stats": {
+        "strength": 2,
+        "endurance": 1,
+        "dexterity": 1
+      },
+      "work": [
+        "fell_timber",
+        "cut_wattle",
+        "strip_bark"
+      ],
+      "process": [
+        "char"
+      ],
+      "jobs": [
+        "woodcutter",
+        "hurdler",
+        "collier"
+      ]
+    },
+    "thatching": {
+      "label": "reed-cutting and thatching",
+      "stats": {
+        "dexterity": 1,
+        "endurance": 1,
+        "agility": 1
+      },
+      "work": [
+        "cut_thatch"
+      ],
+      "jobs": [
+        "thatcher"
+      ]
+    },
+    "milling": {
+      "label": "milling",
+      "stats": {
+        "strength": 1,
+        "wits": 1
+      },
+      "work": [
+        "grind_flour"
+      ],
+      "process": [
+        "grind"
+      ],
+      "jobs": [
+        "miller"
+      ]
+    },
+    "baking": {
+      "label": "baking",
+      "stats": {
+        "dexterity": 1,
+        "wits": 1
+      },
+      "process": [
+        "bake"
+      ],
+      "jobs": [
+        "baker"
+      ]
+    },
+    "brewing": {
+      "label": "brewing",
+      "stats": {
+        "wits": 1,
+        "perception": 1
+      },
+      "process": [
+        "malt",
+        "brew"
+      ],
+      "jobs": [
+        "brewer"
+      ]
+    },
+    "carpentry": {
+      "label": "carpentry",
+      "stats": {
+        "dexterity": 2,
+        "strength": 1
+      },
+      "process": [
+        "saw"
+      ],
+      "jobs": [
+        "carpenter"
+      ]
+    },
+    "smithing": {
+      "label": "smithing",
+      "stats": {
+        "strength": 2,
+        "dexterity": 1,
+        "endurance": 1
+      },
+      "process": [
+        "forge"
+      ],
+      "jobs": [
+        "smith"
+      ]
+    },
+    "masonry": {
+      "label": "quarrying and masonry",
+      "stats": {
+        "strength": 2,
+        "dexterity": 1
+      },
+      "work": [
+        "gather_stone",
+        "dig_earth"
+      ],
+      "process": [
+        "quarry",
+        "dress"
+      ],
+      "jobs": [
+        "quarryman",
+        "mason"
+      ]
+    },
+    "dairying": {
+      "label": "dairying",
+      "stats": {
+        "dexterity": 1,
+        "perception": 1
+      },
+      "process": [
+        "dairy"
+      ],
+      "jobs": [
+        "dairymaid"
+      ]
+    },
+    "butchery": {
+      "label": "butchery",
+      "stats": {
+        "strength": 1,
+        "dexterity": 1
+      },
+      "process": [
+        "butcher"
+      ],
+      "jobs": [
+        "butcher"
+      ]
+    },
+    "tanning": {
+      "label": "tanning",
+      "stats": {
+        "endurance": 1,
+        "dexterity": 1
+      },
+      "process": [
+        "tan"
+      ],
+      "jobs": [
+        "tanner"
+      ]
+    },
+    "weaving": {
+      "label": "spinning and weaving",
+      "stats": {
+        "dexterity": 2,
+        "perception": 1
+      },
+      "process": [
+        "spin",
+        "weave"
+      ],
+      "jobs": [
+        "weaver"
+      ]
+    },
+    "building": {
+      "label": "building and repair",
+      "stats": {
+        "strength": 1,
+        "dexterity": 1,
+        "endurance": 1
+      },
+      "work": [
+        "construction",
+        "repair"
+      ],
+      "jobs": [
+        "handyman"
+      ]
+    },
+    "healing": {
+      "label": "healing",
+      "stats": {
+        "wits": 1,
+        "perception": 1,
+        "dexterity": 1
+      },
+      "jobs": [
+        "healer"
+      ],
+      "used_by": "C2.5 health (not yet built)"
+    },
+    "letters": {
+      "label": "letters and reckoning",
+      "stats": {
+        "wits": 2
+      },
+      "jobs": [
+        "teacher",
+        "steward"
+      ],
+      "used_by": "schooling; C2.13"
+    },
+    "trading": {
+      "label": "trading and haggling",
+      "stats": {
+        "wits": 1,
+        "presence": 1
+      },
+      "jobs": [],
+      "used_by": "C3.1 prices and haggling (not yet built)"
+    },
+    "persuasion": {
+      "label": "persuasion",
+      "stats": {
+        "presence": 2,
+        "wits": 1
+      },
+      "jobs": [
+        "steward"
+      ],
+      "used_by": "C5.1 contests (not yet built)"
+    },
+    "brawling": {
+      "label": "brawling",
+      "stats": {
+        "strength": 1,
+        "agility": 1,
+        "endurance": 1
+      },
+      "jobs": [
+        "constable"
+      ],
+      "used_by": "C5.1 contests (not yet built)"
+    },
+    "stealth": {
+      "label": "stealth",
+      "stats": {
+        "agility": 2,
+        "perception": 1
+      },
+      "jobs": [],
+      "used_by": "theft (desperate-1)"
+    }
+  },
+  "output": {
+    "note": "work output percent = base + (skill - reference) x per_skill / 100 + (governing stats - 50) x per_stat / 100, clamped. Reference is set so the average generated worker keeps the old equal-ability output.",
+    "base_percent": 100,
+    "skill_reference": 65,
+    "percent_per_skill_point_x100": 60,
+    "percent_per_stat_point_x100": 20,
+    "min_percent": 50,
+    "max_percent": 150
+  },
+  "learning": {
+    "note": "hours of practice for the next point = first_point_hours x growth^skill; learning speed scales the practice that counts",
+    "first_point_hours": 48,
+    "growth_per_point_x1000": 1045,
+    "speed_base_percent": 70,
+    "speed_per_wits_point_x100": 60,
+    "speed_per_curiosity_point_x100": 20,
+    "speed_per_patience_point_x100": 20,
+    "speed_per_ambition_point_x100": 10,
+    "disuse_after_days": 90,
+    "disuse_days_per_point": 60,
+    "disuse_floor_percent_of_peak": 60,
+    "work_hours_per_year_for_cast": 1500,
+    "home_teaching": {
+      "ages": [
+        8,
+        15
+      ],
+      "hours_per_day": 2,
+      "note": "children learn the trade of the household's most skilled working adult; better teachers teach faster"
+    },
+    "school": {
+      "ages": [
+        6,
+        12
+      ],
+      "hours_per_day": 2,
+      "skill": "letters",
+      "note": "only where a teacher lives and is well"
+    },
+    "everyone_rural": {
+      "farming": [
+        10,
+        45
+      ],
+      "foraging": [
+        10,
+        40
+      ]
+    }
+  },
+  "traits": {
+    "generosity": {
+      "label": "generosity",
+      "used_by": "meal policy, giving food, hiring the desperate, theft"
+    },
+    "diligence": {
+      "label": "diligence",
+      "used_by": "who works for food or repairs"
+    },
+    "caution": {
+      "label": "caution",
+      "used_by": "meal policy, theft, leaving for work, the steward"
+    },
+    "sociability": {
+      "label": "sociability",
+      "used_by": "who asks for help"
+    },
+    "pride": {
+      "label": "pride",
+      "used_by": "standing for office"
+    },
+    "courage": {
+      "label": "courage",
+      "used_by": "C5.1 contests (not yet built)"
+    },
+    "honesty": {
+      "label": "honesty",
+      "used_by": "theft: only people under the honesty limit steal"
+    },
+    "temper": {
+      "label": "temper",
+      "used_by": "C5.1 contests and quarrels (not yet built)"
+    },
+    "ambition": {
+      "label": "ambition",
+      "used_by": "learning speed; C2.10 goals (not yet built)"
+    },
+    "piety": {
+      "label": "piety",
+      "used_by": "C2.12 faith (not yet built)"
+    },
+    "loyalty": {
+      "label": "loyalty",
+      "used_by": "willingness to help kin and friends"
+    },
+    "curiosity": {
+      "label": "curiosity",
+      "used_by": "learning speed"
+    },
+    "patience": {
+      "label": "patience",
+      "used_by": "learning speed"
+    }
+  },
+  "trait_mean": 50,
+  "trait_spread": 18,
+  "trait_heredity": {
+    "parent_share_percent": 50,
+    "noise": 12,
+    "upbringing_age": 13,
+    "upbringing_percent": 20
+  },
+  "trait_rules": {
+    "theft_honesty_below": 45,
+    "help_loyalty_divisor": 5
+  }
+}

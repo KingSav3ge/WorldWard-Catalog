@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "id": "fulcrum-cooking-1",
+  "status": "cook-split-1 adopted by the user 1 December 2026; recipes, fuel, cook time and water are Claude's numbers awaiting review",
+  "source_ref": "docs/engine/LIVING_WORLD_DESIGN.md",
+  "note": "Households cook their everyday meals at the hearth at mealtime from whatever is in store, and the dish is named by what goes in the pot. Each cooked meal takes fuel and one person's hour. Ovens (the bakehouse) make loaves, pies and cakes in batches for sale. A world's cooking profile is chosen when it is built; worlds and saves without one keep the old rule (raw-1).",
+  "default_profile": "raw-1",
+  "profiles": {
+    "raw-1": {
+      "note": "The rule before cooking existed: every food is eaten as stored at full energy, with no fuel or cook.",
+      "cook": false
+    },
+    "cook-half-1": {
+      "note": "Cooked staples give full energy; eaten uncooked (no fuel or no cook) they give half.",
+      "cook": true,
+      "uncooked_value_percent": 50
+    },
+    "cook-required-1": {
+      "note": "Staples must be cooked: uncooked they give nothing.",
+      "cook": true,
+      "uncooked_value_percent": 0
+    },
+    "cook-variety-1": {
+      "note": "Cooking names the meal and costs fuel and time; energy is the same cooked or not.",
+      "cook": true,
+      "uncooked_value_percent": 100
+    },
+    "cook-split-1": {
+      "note": "Adopted by the user, 1 December 2026: staples must be cooked, except that grain, flour, and peas and beans can be soaked in water without fuel as a basic dish that gives half their energy. Raw meat, fish and eggs give nothing uncooked.",
+      "cook": true,
+      "uncooked_value_percent": 0,
+      "basic_value_percent": {
+        "barley": 50,
+        "wheat": 50,
+        "oats": 50,
+        "rye": 50,
+        "pulses": 50,
+        "flour": 50
+      },
+      "basic_dish": {
+        "id": "soaked_grain",
+        "label": "soaked grain (cold porridge)",
+        "water_ml_per_kg": 1500
+      }
+    }
+  },
+  "needs_cooking": [
+    "barley",
+    "wheat",
+    "oats",
+    "rye",
+    "pulses",
+    "flour",
+    "fresh_meat",
+    "salt_pork",
+    "dried_fish",
+    "eggs"
+  ],
+  "into_the_pot": [
+    "cabbage",
+    "onions",
+    "turnips"
+  ],
+  "fuel": {
+    "material": "brush",
+    "g_per_meal": 1500,
+    "gather_when_below_meals": 4,
+    "gather_hours": [
+      8,
+      12
+    ],
+    "note": "Brushwood for one cooked meal; a household short of fuel sends someone to gather it (1 hour gives 20 kg). Under a cooking profile, a household that starts with no fuel is given a woodpile of 10 cooked meals' worth.",
+    "starting_meals": 10
+  },
+  "cook": {
+    "seconds_per_meal": 3600,
+    "min_age": 10,
+    "note": "Someone at home who is not at work that hour cooks if possible; otherwise a worker loses the hour."
+  },
+  "hearth_dishes": [
+    {
+      "id": "stew",
+      "label": "stew",
+      "any_of": [
+        "fresh_meat",
+        "salt_pork",
+        "dried_fish"
+      ],
+      "water_ml_per_kg": 1000
+    },
+    {
+      "id": "pottage",
+      "label": "pottage",
+      "any_of": [
+        "pulses",
+        "barley",
+        "oats",
+        "wheat",
+        "rye",
+        "flour"
+      ],
+      "also_any_of": [
+        "cabbage",
+        "onions",
+        "turnips"
+      ],
+      "water_ml_per_kg": 2000
+    },
+    {
+      "id": "pease_pottage",
+      "label": "pease pottage",
+      "any_of": [
+        "pulses"
+      ],
+      "water_ml_per_kg": 2000
+    },
+    {
+      "id": "porridge",
+      "label": "porridge",
+      "any_of": [
+        "oats",
+        "barley",
+        "wheat",
+        "rye"
+      ],
+      "water_ml_per_kg": 3000
+    },
+    {
+      "id": "flatbread",
+      "label": "oatcakes and flatbread",
+      "any_of": [
+        "flour"
+      ],
+      "water_ml_per_kg": 500
+    },
+    {
+      "id": "cooked_eggs",
+      "label": "cooked eggs",
+      "any_of": [
+        "eggs"
+      ],
+      "water_ml_per_kg": 0
+    }
+  ],
+  "treats": {
+    "wealth_classes": [
+      "comfortable",
+      "wealthy"
+    ],
+    "every_days": 7,
+    "g_per_person": 250,
+    "prefer": [
+      "meat_pie",
+      "apple_pie",
+      "honey_cake"
+    ],
+    "note": "Comfortable and wealthy households buy a pie or cake from the baker each week; others will on feast days once the calendar (C1.7) exists."
+  }
+}

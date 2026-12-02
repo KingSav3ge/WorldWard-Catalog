@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "id": "fulcrum-jobs-1",
+  "status": "authored fictional occupations for the living-world model",
+  "jobs": {
+    "steward": {
+      "label": "steward of the commons",
+      "work": null,
+      "duty": "steward",
+      "hours": [
+        8,
+        12
+      ],
+      "workplace": "commons",
+      "tools": []
+    },
+    "woodcutter": {
+      "label": "woodcutter",
+      "work": "fell_timber",
+      "hours": [
+        8,
+        14
+      ],
+      "workplace": "woods",
+      "tools": [
+        "axe"
+      ]
+    },
+    "thatcher": {
+      "label": "thatcher and reed-cutter",
+      "work": "cut_thatch",
+      "hours": [
+        8,
+        13
+      ],
+      "workplace": "reedbed",
+      "tools": [
+        "sickle"
+      ]
+    },
+    "hurdler": {
+      "label": "hurdle-maker",
+      "work": "cut_wattle",
+      "hours": [
+        8,
+        13
+      ],
+      "workplace": "woods",
+      "tools": [
+        "billhook"
+      ]
+    },
+    "farmer": {
+      "label": "farmer",
+      "work": "farm",
+      "hours": [
+        7,
+        12
+      ],
+      "workplace": "fields",
+      "tools": [],
+      "note": "sows, tends and harvests the household fields; forages when there is no field work"
+    },
+    "forager": {
+      "label": "forager",
+      "work": "forage",
+      "hours": [
+        7,
+        13
+      ],
+      "workplace": "woods",
+      "tools": []
+    },
+    "elder": {
+      "label": "elder (light work at home)",
+      "work": null,
+      "hours": [],
+      "workplace": "home",
+      "tools": []
+    },
+    "child": {
+      "label": "child",
+      "work": null,
+      "hours": [],
+      "workplace": "home",
+      "tools": []
+    },
+    "miller": {
+      "label": "miller",
+      "work": "craft",
+      "hours": [
+        7,
+        15
+      ],
+      "workplace": "watermill",
+      "tools": []
+    },
+    "baker": {
+      "label": "baker",
+      "work": "craft",
+      "hours": [
+        5,
+        12
+      ],
+      "workplace": "bakehouse",
+      "tools": []
+    },
+    "brewer": {
+      "label": "brewer",
+      "work": "craft",
+      "hours": [
+        7,
+        14
+      ],
+      "workplace": "brewhouse",
+      "tools": []
+    },
+    "collier": {
+      "label": "charcoal burner",
+      "work": "craft",
+      "hours": [
+        7,
+        15
+      ],
+      "workplace": "charcoal_clamp",
+      "tools": [
+        "axe"
+      ]
+    },
+    "carpenter": {
+      "label": "carpenter",
+      "work": "craft",
+      "hours": [
+        7,
+        15
+      ],
+      "workplace": "carpentry",
+      "tools": [
+        "axe"
+      ]
+    },
+    "smith": {
+      "label": "smith",
+      "work": "craft",
+      "hours": [
+        7,
+        15
+      ],
+      "workplace": "smithy",
+      "tools": []
+    },
+    "quarryman": {
+      "label": "quarryman",
+      "work": "craft",
+      "hours": [
+        7,
+        15
+      ],
+      "workplace": "quarry",
+      "tools": [
+        "spade"
+      ]
+    },
+    "mason": {
+      "label": "mason",
+      "work": "craft",
+      "hours": [
+        7,
+        15
+      ],
+      "workplace": "quarry",
+      "tools": []
+    },
+    "herder": {
+      "label": "herder (cattle, sheep, goats, pigs)",
+      "work": "herder",
+      "hours": [
+        6,
+        18
+      ],
+      "workplace": "pasture",
+      "tools": []
+    },
+    "dairymaid": {
+      "label": "dairymaid",
+      "work": "craft",
+      "hours": [
+        6,
+        12
+      ],
+      "workplace": "dairy",
+      "tools": []
+    },
+    "butcher": {
+      "label": "butcher",
+      "work": "craft",
+      "hours": [
+        7,
+        14
+      ],
+      "workplace": "butchers_shop",
+      "tools": [
+        "knife"
+      ]
+    },
+    "tanner": {
+      "label": "tanner",
+      "work": "craft",
+      "hours": [
+        7,
+        15
+      ],
+      "workplace": "tannery",
+      "tools": [
+        "knife"
+      ]
+    },
+    "weaver": {
+      "label": "spinner and weaver",
+      "work": "craft",
+      "hours": [
+        7,
+        16
+      ],
+      "workplace": "weaving_shed",
+      "tools": []
+    },
+    "handyman": {
+      "label": "handyman (repairs for hire)",
+      "work": "handyman",
+      "hours": [
+        7,
+        16
+      ],
+      "workplace": "handyman_yard",
+      "tools": [
+        "axe",
+        "billhook",
+        "spade"
+      ]
+    },
+    "healer": {
+      "label": "healer",
+      "work": "healer",
+      "hours": [
+        8,
+        14
+      ],
+      "workplace": "healers_cottage",
+      "tools": [
+        "knife"
+      ]
+    },
+    "teacher": {
+      "label": "schoolteacher",
+      "work": "teacher",
+      "hours": [
+        8,
+        13
+      ],
+      "workplace": "schoolroom",
+      "tools": []
+    },
+    "constable": {
+      "label": "constable and watchman",
+      "work": "constable",
+      "hours": [
+        18,
+        24
+      ],
+      "workplace": "watch_house",
+      "tools": []
+    }
+  },
+  "routine": {
+    "sleep": [
+      22,
+      6
+    ],
+    "meals": [
+      7,
+      18
+    ],
+    "social": [
+      18,
+      21
+    ]
+  }
+}

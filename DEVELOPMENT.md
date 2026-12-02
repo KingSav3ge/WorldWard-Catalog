@@ -74,3 +74,46 @@ unavailable through the coordinator bridge. Resume the existing owner, not a
 replacement project/chat. The earlier Vercel source-copy denial remains binding:
 do not retry or route around that transfer. No external deployment is part of
 this work. DLVA is separate and receives no WorldWard files.
+
+## Regions-first research handoff
+
+WorldWard Arise's research/content continuation follows Ian's supplied
+NEEDS_LIST_REGIONS_FIRST.md. The packet at catalog/research/regions_first_v1/
+supports R1 with sourced climate/ecology/resource observations and explicit gaps,
+eleven resource constraints, sixteen conditional habitat passages and the
+existing U1 option handoff. Values are unselected evidence sidecars, not an
+Engine region schema or adopted coefficients.
+
+Main sources inspected: Catalog aa0f1a4345cf5cfe2c3581402f2c078f2b8f763f and
+Engine 638e0ae2e7117b486b52c82133cd886ec19f828f. The original Greywater cast and
+provisional abilities remain references, not an initialized R1 population.
+Earlier research draft PR 17 is separate and unchanged.
+
+General threshold/balance changes wait until features are in. Claude owns R1
+dynamics and tests, R2 capacity/U7 preparation, then settlement/trade/play stages.
+Emergent retains browser/AI work. This Catalog branch does not run or qualify a
+region. Validation scope is recorded in the packet and actual results accompany
+the exact branch commit. Branch-only publication: no new PR, VERSION.json edit,
+merge or joined release; the Conductor owns joining and release.
+
+## Needs List research/content handoff — 1 December 2026
+
+WorldWard Arise's G1/G2/G3 delivery is under
+catalog/research/needs_2026_12_01_v2/. It adds sourced topic tables, character
+cards, names, dialogue, held opening passages, parameter review and unselected
+stat/balance options. Forty-four prior research files are retained unchanged.
+The full task attachment and recruitment snapshot are omitted.
+
+Research is pinned to Engine 2ef630f133fdecc65afa98f4d337bc3b94a005fd, with an
+explicit later wage/cooking supplement at 32a20f9d5aafe2d79388df5ffcd04d42a3e0a622.
+Use candidate_observed/ for that later source; it preserves all 84 material
+records and their precision. Candidate data are proposed and inactive. Detailed
+historical/clinical calibration, Ian's U1/U3/U4 decisions and Claude's runtime
+integration remain open. Emergent's browser and AI-call work remains separate.
+
+VALIDATION_V2.md distinguishes executed structural/arithmetic checks, actual
+pinned material validators and the 16-test campaign-record regression from
+source-reported simulations. The final strict check, Catalog verifier and exact
+commit are recorded in the draft PR. This delivery makes no joined release or
+campaign launch claim; the coordinator owns integration. The earlier narrative
+delivery is already in current main and is preserved by this branch.

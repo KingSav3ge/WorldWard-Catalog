@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "status": "Source review; not an Engine loader format",
+  "base_engine_commit": "2ef630f133fdecc65afa98f4d337bc3b94a005fd",
+  "source_path": "FulcrumEngine/runtime/demography.py",
+  "source_git_blob_sha": "98726cf2d22890fbab70da7ea692266cc18534e2",
+  "current": {
+    "births_per_year_x100": 28,
+    "birth_age_inclusive": [
+      18,
+      42
+    ],
+    "minimum_days_after_last_birth": 365,
+    "death_bands_age_less_than_percent": [
+      [
+        1,
+        15
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        50,
+        1
+      ],
+      [
+        60,
+        2
+      ],
+      [
+        70,
+        4
+      ],
+      [
+        80,
+        9
+      ],
+      [
+        90,
+        18
+      ],
+      [
+        200,
+        40
+      ]
+    ],
+    "marry_ages_inclusive": [
+      18,
+      35
+    ],
+    "elder_food_need_age": 60,
+    "elder_job_age": 65
+  },
+  "proposed_historical_replacements": null,
+  "confidence": "high source transcription; low empirical calibration",
+  "findings": [
+    "Daily integer birth hazard differs from the annual label",
+    "Age increments before birthday mortality-band selection, leaving the under-one band unused on that path",
+    "ID-derived birthdays and newborn born_at need reconciliation before demographic calibration",
+    "Food/job age cutoffs differ; do not infer universal historical retirement"
+  ]
+}

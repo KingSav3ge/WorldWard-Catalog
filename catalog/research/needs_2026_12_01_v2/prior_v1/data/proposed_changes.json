@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "status": "Proposed",
+  "base_engine_commit": "4fc0101a105c950d891a5e7b4e0b742cb9e90c88",
+  "runtime_adoption": false,
+  "changes": [
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.charcoal",
+      "old": 150,
+      "proposed": 500,
+      "unit": "g barley-equivalent/kg",
+      "basis": "derived recipe costs plus current authored skilled wage; model sensitivity, not historical market quote",
+      "sources": [
+        "ENGINE"
+      ],
+      "confidence": "high arithmetic; untested general-equilibrium effect"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.ale",
+      "old": 300,
+      "proposed": 450,
+      "unit": "g barley-equivalent/kg",
+      "basis": "derived recipe costs plus current authored skilled wage; model sensitivity, not historical market quote",
+      "sources": [
+        "ENGINE"
+      ],
+      "confidence": "high arithmetic; untested general-equilibrium effect"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.yarn",
+      "old": 4000,
+      "proposed": 7000,
+      "unit": "g barley-equivalent/kg",
+      "basis": "derived recipe costs plus current authored skilled wage; model sensitivity, not historical market quote",
+      "sources": [
+        "ENGINE"
+      ],
+      "confidence": "high arithmetic; untested general-equilibrium effect"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_kg.plank",
+      "old": 120,
+      "proposed": 200,
+      "unit": "g barley-equivalent/kg",
+      "basis": "derived recipe costs plus current authored skilled wage; model sensitivity, not historical market quote",
+      "sources": [
+        "ENGINE"
+      ],
+      "confidence": "high arithmetic; untested general-equilibrium effect"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.axe",
+      "old": 15000,
+      "proposed": 21000,
+      "unit": "g barley-equivalent/piece",
+      "basis": "derived recipe costs plus current authored skilled wage; model sensitivity, not historical market quote",
+      "sources": [
+        "ENGINE"
+      ],
+      "confidence": "high arithmetic; untested general-equilibrium effect"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.billhook",
+      "old": 9000,
+      "proposed": 13000,
+      "unit": "g barley-equivalent/piece",
+      "basis": "derived recipe costs plus current authored skilled wage; model sensitivity, not historical market quote",
+      "sources": [
+        "ENGINE"
+      ],
+      "confidence": "high arithmetic; untested general-equilibrium effect"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.spade",
+      "old": 8000,
+      "proposed": 8500,
+      "unit": "g barley-equivalent/piece",
+      "basis": "derived recipe costs plus current authored skilled wage; model sensitivity, not historical market quote",
+      "sources": [
+        "ENGINE"
+      ],
+      "confidence": "high arithmetic; untested general-equilibrium effect"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.sickle",
+      "old": 4000,
+      "proposed": 5000,
+      "unit": "g barley-equivalent/piece",
+      "basis": "derived recipe costs plus current authored skilled wage; model sensitivity, not historical market quote",
+      "sources": [
+        "ENGINE"
+      ],
+      "confidence": "high arithmetic; untested general-equilibrium effect"
+    },
+    {
+      "file": "materials.json",
+      "path": "value_in_barley.per_piece.knife",
+      "old": 2500,
+      "proposed": 3300,
+      "unit": "g barley-equivalent/piece",
+      "basis": "derived recipe costs plus current authored skilled wage; model sensitivity, not historical market quote",
+      "sources": [
+        "ENGINE"
+      ],
+      "confidence": "high arithmetic; untested general-equilibrium effect"
+    },
+    {
+      "file": "animals.json",
+      "path": "species.sheep.wool_g_per_year",
+      "old": 1200,
+      "proposed": 800,
+      "unit": "g/head/year",
+      "basis": "rounded vicinity of Peterborough estate fleece anchor; regional variation retained in research range",
+      "sources": [
+        "S05"
+      ],
+      "confidence": "medium; not an England-wide mean"
+    },
+    {
+      "file": "currencies.json",
+      "path": "currencies.roman_republic.note",
+      "old": "A modius of wheat (about 6.7 kg) at about 3 sestertii.",
+      "proposed": "Accounting hierarchy for the late-Republican denarius system after c.141/140 BCE and early Empire; aureus availability and the 25-denarius convention need a dated selection. The 5-quadrans/kg-barley price level remains authored, not historically calibrated.",
+      "unit": "text",
+      "basis": "chronological scope correction; no coin values or profile IDs renamed",
+      "sources": [
+        "S20"
+      ],
+      "confidence": "high for denomination scope; price level unqualified"
+    }
+  ]
+}

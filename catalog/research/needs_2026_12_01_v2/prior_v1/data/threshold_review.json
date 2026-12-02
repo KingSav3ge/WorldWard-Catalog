@@ -1,0 +1,1930 @@
+{
+  "source_commit": "4fc0101a105c950d891a5e7b4e0b742cb9e90c88",
+  "numeric_lines": [
+    {
+      "source_line": 3,
+      "section": "Fulcrum living world design",
+      "source_text": "Direction from the user, 1 December 2026:",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 5,
+      "section": "Fulcrum living world design",
+      "source_text": "1. **Real quantities.** Every resource has a real unit and amount. We know how",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 7,
+      "section": "Fulcrum living world design",
+      "source_text": "2. **Recipes.** We know how much timber, stone and other material each structure,",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 9,
+      "section": "Fulcrum living world design",
+      "source_text": "3. **Living characters.** Every character has a routine, a life, a family, friends,",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 11,
+      "section": "Fulcrum living world design",
+      "source_text": "4. **Free text.** Players write what their characters say and do in their own",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 14,
+      "section": "Fulcrum living world design",
+      "source_text": "5. **Intent is not outcome.** What a player writes is what the character",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 20,
+      "section": "Fulcrum living world design",
+      "source_text": "Decisions recorded on 1 December 2026:",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 44,
+      "section": "1. Material model",
+      "source_text": "## 1. Material model",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 63,
+      "section": "Food and eating",
+      "source_text": "| Barley grain | 3,500 kcal per kg |",
+      "category": "food composition",
+      "assessment": "Provisional food definition",
+      "recommendation": "Specify edible form and moisture; flour-to-bread output also needs water accounting. Do not treat an approximate energy value as a medieval ration.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 64,
+      "section": "Food and eating",
+      "source_text": "| Wheat grain | 3,300 kcal per kg |",
+      "category": "food composition",
+      "assessment": "Provisional food definition",
+      "recommendation": "Specify edible form and moisture; flour-to-bread output also needs water accounting. Do not treat an approximate energy value as a medieval ration.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 65,
+      "section": "Food and eating",
+      "source_text": "| Oats | 3,800 kcal per kg |",
+      "category": "food composition",
+      "assessment": "Provisional food definition",
+      "recommendation": "Specify edible form and moisture; flour-to-bread output also needs water accounting. Do not treat an approximate energy value as a medieval ration.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 66,
+      "section": "Food and eating",
+      "source_text": "| Dried peas or beans | 3,400 kcal per kg |",
+      "category": "food composition",
+      "assessment": "Provisional food definition",
+      "recommendation": "Specify edible form and moisture; flour-to-bread output also needs water accounting. Do not treat an approximate energy value as a medieval ration.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 67,
+      "section": "Food and eating",
+      "source_text": "| Bread (from 1 kg flour) | about 1.4 kg of bread |",
+      "category": "food composition",
+      "assessment": "Provisional food definition",
+      "recommendation": "Specify edible form and moisture; flour-to-bread output also needs water accounting. Do not treat an approximate energy value as a medieval ration.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 73,
+      "section": "Food and eating",
+      "source_text": "| Adult, heavy labour | 3,200 |",
+      "category": "energy requirement",
+      "assessment": "Broad authored category",
+      "recommendation": "Keep requirement separate from actual intake and body-size/activity inputs. 3500/2500 = 1.4 food-days.",
+      "evidence": [
+        "S07",
+        "S08",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 74,
+      "section": "Food and eating",
+      "source_text": "| Adult, ordinary work | 2,500 |",
+      "category": "energy requirement",
+      "assessment": "Broad authored category",
+      "recommendation": "Keep requirement separate from actual intake and body-size/activity inputs. 3500/2500 = 1.4 food-days.",
+      "evidence": [
+        "S07",
+        "S08",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 75,
+      "section": "Food and eating",
+      "source_text": "| Adult, resting or idle | 2,000 |",
+      "category": "energy requirement",
+      "assessment": "Broad authored category",
+      "recommendation": "Keep requirement separate from actual intake and body-size/activity inputs. 3500/2500 = 1.4 food-days.",
+      "evidence": [
+        "S07",
+        "S08",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 76,
+      "section": "Food and eating",
+      "source_text": "| Child (5 to 12) | 1,600 |",
+      "category": "energy requirement",
+      "assessment": "Broad authored category",
+      "recommendation": "Keep requirement separate from actual intake and body-size/activity inputs. 3500/2500 = 1.4 food-days.",
+      "evidence": [
+        "S07",
+        "S08",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 77,
+      "section": "Food and eating",
+      "source_text": "| Small child (under 5) | 1,100 |",
+      "category": "energy requirement",
+      "assessment": "Broad authored category",
+      "recommendation": "Keep requirement separate from actual intake and body-size/activity inputs. 3500/2500 = 1.4 food-days.",
+      "evidence": [
+        "S07",
+        "S08",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 78,
+      "section": "Food and eating",
+      "source_text": "| Elder | 2,000 |",
+      "category": "energy requirement",
+      "assessment": "Broad authored category",
+      "recommendation": "Keep requirement separate from actual intake and body-size/activity inputs. 3500/2500 = 1.4 food-days.",
+      "evidence": [
+        "S07",
+        "S08",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 81,
+      "section": "Food and eating",
+      "source_text": "  needed for that person's share of the day's energy, so 1 kg of barley feeds one",
+      "category": "energy requirement",
+      "assessment": "Derived food-day arithmetic",
+      "recommendation": "Keep requirement separate from actual intake and body-size/activity inputs. 3500/2500 = 1.4 food-days.",
+      "evidence": [
+        "S07",
+        "S08",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 82,
+      "section": "Food and eating",
+      "source_text": "  adult doing ordinary work for about 1.4 days. A small household doesn't use a",
+      "category": "energy requirement",
+      "assessment": "Derived food-day arithmetic",
+      "recommendation": "Keep requirement separate from actual intake and body-size/activity inputs. 3500/2500 = 1.4 food-days.",
+      "evidence": [
+        "S07",
+        "S08",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 85,
+      "section": "Food and eating",
+      "source_text": "  - **Fed:** at least 90% of need.",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 86,
+      "section": "Food and eating",
+      "source_text": "  - **Hungry:** under 70%; work goes at three quarters of the normal pace.",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 87,
+      "section": "Food and eating",
+      "source_text": "  - **Weak:** under 50% for 2 days running; no heavy work.",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 88,
+      "section": "Food and eating",
+      "source_text": "- **Starving** (adopted, with warnings): after 5 days running under 50% of need,",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 89,
+      "section": "Food and eating",
+      "source_text": "  a person falls ill. They can do no work and need 100% of need for 3 days to",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 90,
+      "section": "Food and eating",
+      "source_text": "  recover. After 10 more days under 50% while ill, they die. The player is warned",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 91,
+      "section": "Food and eating",
+      "source_text": "  when someone becomes weak, when they fall ill, and 2 days before death is",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 101,
+      "section": "Construction recipes",
+      "source_text": "| Lean-to shelter (2 people, temporary) | timber 80 kg, brush or thatch 60 kg | 8 h | axe |",
+      "category": "construction",
+      "assessment": "Unverified bill of quantities and productivity",
+      "recommendation": "Keep as an explicit recipe estimate; separate crew labour, elapsed drying, tools and hauling. Seek measured reconstruction evidence before historical relabelling.",
+      "evidence": [
+        "S21",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 102,
+      "section": "Construction recipes",
+      "source_text": "| Wattle-and-daub hut (4 x 5 m, household of 2 to 5) | timber 450 kg, wattle rods 250 kg, daub earth 2,500 kg, thatch 700 kg | 160 h | axe, billhook, spade |",
+      "category": "construction",
+      "assessment": "Unverified bill of quantities and productivity",
+      "recommendation": "Keep as an explicit recipe estimate; separate crew labour, elapsed drying, tools and hauling. Seek measured reconstruction evidence before historical relabelling.",
+      "evidence": [
+        "S21",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 103,
+      "section": "Construction recipes",
+      "source_text": "| Stone footing for the hut | fieldstone 2,000 kg | 30 h | spade |",
+      "category": "construction",
+      "assessment": "Unverified bill of quantities and productivity",
+      "recommendation": "Keep as an explicit recipe estimate; separate crew labour, elapsed drying, tools and hauling. Seek measured reconstruction evidence before historical relabelling.",
+      "evidence": [
+        "S21",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 104,
+      "section": "Construction recipes",
+      "source_text": "| Wattle fence (per 10 m) | stakes 25 kg timber, wattle rods 60 kg | 6 h | billhook |",
+      "category": "construction",
+      "assessment": "Unverified bill of quantities and productivity",
+      "recommendation": "Keep as an explicit recipe estimate; separate crew labour, elapsed drying, tools and hauling. Seek measured reconstruction evidence before historical relabelling.",
+      "evidence": [
+        "S21",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 105,
+      "section": "Construction recipes",
+      "source_text": "| Raised granary (2 x 2 m) | timber 200 kg, thatch 150 kg | 40 h | axe |",
+      "category": "construction",
+      "assessment": "Unverified bill of quantities and productivity",
+      "recommendation": "Keep as an explicit recipe estimate; separate crew labour, elapsed drying, tools and hauling. Seek measured reconstruction evidence before historical relabelling.",
+      "evidence": [
+        "S21",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 106,
+      "section": "Construction recipes",
+      "source_text": "| Garden plot (100 m², dug) | none | 12 h | spade |",
+      "category": "construction",
+      "assessment": "Unverified bill of quantities and productivity",
+      "recommendation": "Keep as an explicit recipe estimate; separate crew labour, elapsed drying, tools and hauling. Seek measured reconstruction evidence before historical relabelling.",
+      "evidence": [
+        "S21",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 107,
+      "section": "Construction recipes",
+      "source_text": "| Hearth (stone) | fieldstone 300 kg, clay 100 kg | 6 h | none |",
+      "category": "construction",
+      "assessment": "Unverified bill of quantities and productivity",
+      "recommendation": "Keep as an explicit recipe estimate; separate crew labour, elapsed drying, tools and hauling. Seek measured reconstruction evidence before historical relabelling.",
+      "evidence": [
+        "S21",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 113,
+      "section": "Gathering and processing (one adult with the right tool)",
+      "source_text": "| Fell and dress timber | 25 kg | axe |",
+      "category": "gathering, processing or carrying",
+      "assessment": "Unverified task rate",
+      "recommendation": "State tool, material condition, terrain, carry distance and season. Retain as a play sensitivity input, not an observed medieval average.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 114,
+      "section": "Gathering and processing (one adult with the right tool)",
+      "source_text": "| Cut wattle rods | 15 kg | billhook |",
+      "category": "gathering, processing or carrying",
+      "assessment": "Unverified task rate",
+      "recommendation": "State tool, material condition, terrain, carry distance and season. Retain as a play sensitivity input, not an observed medieval average.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 115,
+      "section": "Gathering and processing (one adult with the right tool)",
+      "source_text": "| Cut thatch or reed | 20 kg | sickle |",
+      "category": "gathering, processing or carrying",
+      "assessment": "Unverified task rate",
+      "recommendation": "State tool, material condition, terrain, carry distance and season. Retain as a play sensitivity input, not an observed medieval average.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 116,
+      "section": "Gathering and processing (one adult with the right tool)",
+      "source_text": "| Dig earth or clay | 400 kg | spade |",
+      "category": "gathering, processing or carrying",
+      "assessment": "Unverified task rate",
+      "recommendation": "State tool, material condition, terrain, carry distance and season. Retain as a play sensitivity input, not an observed medieval average.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 117,
+      "section": "Gathering and processing (one adult with the right tool)",
+      "source_text": "| Gather fieldstone (short carry) | 150 kg | none |",
+      "category": "gathering, processing or carrying",
+      "assessment": "Unverified task rate",
+      "recommendation": "State tool, material condition, terrain, carry distance and season. Retain as a play sensitivity input, not an observed medieval average.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 118,
+      "section": "Gathering and processing (one adult with the right tool)",
+      "source_text": "| Forage (season-dependent, finite per area) | 0.3 kg of food | none |",
+      "category": "gathering, processing or carrying",
+      "assessment": "Unverified task rate",
+      "recommendation": "State tool, material condition, terrain, carry distance and season. Retain as a play sensitivity input, not an observed medieval average.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 119,
+      "section": "Gathering and processing (one adult with the right tool)",
+      "source_text": "| Grind grain to flour (hand quern) | 1.5 kg | quern |",
+      "category": "gathering, processing or carrying",
+      "assessment": "Unverified task rate",
+      "recommendation": "State tool, material condition, terrain, carry distance and season. Retain as a play sensitivity input, not an observed medieval average.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 120,
+      "section": "Gathering and processing (one adult with the right tool)",
+      "source_text": "| Carry on foot (load limit) | 25 kg per person per trip | none |",
+      "category": "gathering, processing or carrying",
+      "assessment": "Unverified task rate",
+      "recommendation": "State tool, material condition, terrain, carry distance and season. Retain as a play sensitivity input, not an observed medieval average.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 126,
+      "section": "Tools, weapons and equipment",
+      "source_text": "| Axe | iron 1.3 kg, ash haft 0.9 kg | smith | regrind after 600 h of use |",
+      "category": "equipment",
+      "assessment": "Recipe estimate; wear threshold unqualified",
+      "recommendation": "Distinguish sharpening, repair and rehafting from total item destruction. No replacement hours are claimed as measured.",
+      "evidence": [
+        "S24",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 127,
+      "section": "Tools, weapons and equipment",
+      "source_text": "| Billhook | iron 0.8 kg, wood 0.3 kg | smith | 600 h |",
+      "category": "equipment",
+      "assessment": "Recipe estimate; wear threshold unqualified",
+      "recommendation": "Distinguish sharpening, repair and rehafting from total item destruction. No replacement hours are claimed as measured.",
+      "evidence": [
+        "S24",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 128,
+      "section": "Tools, weapons and equipment",
+      "source_text": "| Spade (iron-shod) | iron 0.5 kg, wood 1.5 kg | smith and carpenter | 800 h |",
+      "category": "equipment",
+      "assessment": "Recipe estimate; wear threshold unqualified",
+      "recommendation": "Distinguish sharpening, repair and rehafting from total item destruction. No replacement hours are claimed as measured.",
+      "evidence": [
+        "S24",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 129,
+      "section": "Tools, weapons and equipment",
+      "source_text": "| Sickle | iron 0.3 kg, wood 0.1 kg | smith | 400 h |",
+      "category": "equipment",
+      "assessment": "Recipe estimate; wear threshold unqualified",
+      "recommendation": "Distinguish sharpening, repair and rehafting from total item destruction. No replacement hours are claimed as measured.",
+      "evidence": [
+        "S24",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 130,
+      "section": "Tools, weapons and equipment",
+      "source_text": "| Knife | iron 0.2 kg, wood or horn 0.05 kg | smith | 1,000 h |",
+      "category": "equipment",
+      "assessment": "Recipe estimate; wear threshold unqualified",
+      "recommendation": "Distinguish sharpening, repair and rehafting from total item destruction. No replacement hours are claimed as measured.",
+      "evidence": [
+        "S24",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 131,
+      "section": "Tools, weapons and equipment",
+      "source_text": "| Hand quern | stone 25 kg | mason | lasts years |",
+      "category": "equipment",
+      "assessment": "Recipe estimate; wear threshold unqualified",
+      "recommendation": "Distinguish sharpening, repair and rehafting from total item destruction. No replacement hours are claimed as measured.",
+      "evidence": [
+        "S24",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 132,
+      "section": "Tools, weapons and equipment",
+      "source_text": "| Spear | iron 0.4 kg, ash shaft 1.6 kg | smith and carpenter | n/a |",
+      "category": "equipment",
+      "assessment": "Recipe estimate; wear threshold unqualified",
+      "recommendation": "Distinguish sharpening, repair and rehafting from total item destruction. No replacement hours are claimed as measured.",
+      "evidence": [
+        "S24",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 133,
+      "section": "Tools, weapons and equipment",
+      "source_text": "| Bow | yew stave 0.8 kg, linen string | bowyer | n/a |",
+      "category": "equipment",
+      "assessment": "Recipe estimate; wear threshold unqualified",
+      "recommendation": "Distinguish sharpening, repair and rehafting from total item destruction. No replacement hours are claimed as measured.",
+      "evidence": [
+        "S24",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 134,
+      "section": "Tools, weapons and equipment",
+      "source_text": "| Arrows (12) | wood 0.4 kg, iron 0.1 kg, feathers | fletcher and smith | lost or broken in use |",
+      "category": "equipment",
+      "assessment": "Recipe estimate; wear threshold unqualified",
+      "recommendation": "Distinguish sharpening, repair and rehafting from total item destruction. No replacement hours are claimed as measured.",
+      "evidence": [
+        "S24",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 141,
+      "section": "Farming",
+      "source_text": "| Crop | Seed rate | Yield | Growing time | Labour per 100 m² |",
+      "category": "crop calibration",
+      "assessment": "Table units; not a threshold",
+      "recommendation": "Separate sowing season, gross/net yield, tithe basis, seed replacement and fallow; do not convert customary acres without evidence.",
+      "evidence": [
+        "S02",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 143,
+      "section": "Farming",
+      "source_text": "| Barley | 1.5 kg per 100 m² | 4x seed (6 kg) | about 100 days | dig 12 h, sow 1 h, tend 6 h, harvest and thresh 10 h |",
+      "category": "crop calibration",
+      "assessment": "Plausible gross-yield model, not locally calibrated",
+      "recommendation": "Separate sowing season, gross/net yield, tithe basis, seed replacement and fallow; do not convert customary acres without evidence.",
+      "evidence": [
+        "S02",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 144,
+      "section": "Farming",
+      "source_text": "| Peas or beans | 2 kg per 100 m² | 3x seed | about 80 days | similar |",
+      "category": "crop calibration",
+      "assessment": "Plausible gross-yield model, not locally calibrated",
+      "recommendation": "Separate sowing season, gross/net yield, tithe basis, seed replacement and fallow; do not convert customary acres without evidence.",
+      "evidence": [
+        "S02",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 146,
+      "section": "Farming",
+      "source_text": "Feeding one adult for a year takes about 260 kg of grain, roughly 4,500 m² of",
+      "category": "arithmetic correction",
+      "assessment": "4500 m2 omits seed replacement",
+      "recommendation": "At current values, 5793.65 m2 supplies the adult after seed alone; 7427.76 m2 after a hypothetical 10% gross tithe and 10% net-storage loss, before fallow.",
+      "evidence": [
+        "CALC"
+      ]
+    },
+    {
+      "source_line": 157,
+      "section": "Play scale",
+      "source_text": "| Barley growing time | about 100 days | **30 days** |",
+      "category": "play scale",
+      "assessment": "Authored compression",
+      "recommendation": "Publish one consistent mapping of crop cycles to elapsed and civil years. Do not describe faster yields as historical productivity.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 158,
+      "section": "Play scale",
+      "source_text": "| Peas or beans growing time | about 80 days | **24 days** |",
+      "category": "play scale",
+      "assessment": "Authored compression",
+      "recommendation": "Publish one consistent mapping of crop cycles to elapsed and civil years. Do not describe faster yields as historical productivity.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 159,
+      "section": "Play scale",
+      "source_text": "| Barley yield | 4x seed | **8x seed** (12 kg per 100 m²) |",
+      "category": "play scale",
+      "assessment": "Authored compression",
+      "recommendation": "Publish one consistent mapping of crop cycles to elapsed and civil years. Do not describe faster yields as historical productivity.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 160,
+      "section": "Play scale",
+      "source_text": "| Foraging | 0.3 kg food per hour | **0.6 kg per hour**, finite per area, renewing each season |",
+      "category": "play scale",
+      "assessment": "Authored compression",
+      "recommendation": "Publish one consistent mapping of crop cycles to elapsed and civil years. Do not describe faster yields as historical productivity.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 161,
+      "section": "Play scale",
+      "source_text": "| Fell and dress timber | 25 kg per hour | **40 kg per hour** |",
+      "category": "play scale",
+      "assessment": "Authored compression",
+      "recommendation": "Publish one consistent mapping of crop cycles to elapsed and civil years. Do not describe faster yields as historical productivity.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 162,
+      "section": "Play scale",
+      "source_text": "| A year of grain for one adult | about 4,500 m² of barley | about **2,200 m²**, harvested about 4 times a year in play |",
+      "category": "play scale",
+      "assessment": "Area and four-cycle example do not match one adult-year",
+      "recommendation": "2200 m2 x 12 kg/100 m2 x 4 = 1056 kg gross; after 132 kg seed, 924 kg remains before dues/loss. Choose a consistent cycle count.",
+      "evidence": [
+        "CALC"
+      ]
+    },
+    {
+      "source_line": 170,
+      "section": "2. People model",
+      "source_text": "## 2. People model",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 176,
+      "section": "2. People model",
+      "source_text": "- **Friends and standing:** a per-pair affinity from -100 to 100, changed only by",
+      "category": "social scale",
+      "assessment": "Authored bounded scale",
+      "recommendation": "Keep traits, affinity, knowledge and events separate; numeric boundaries do not establish historical probabilities.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 178,
+      "section": "2. People model",
+      "source_text": "- **Personality:** a few traits from 0 to 100, such as generosity, caution,",
+      "category": "social scale",
+      "assessment": "Authored bounded scale",
+      "recommendation": "Keep traits, affinity, knowledge and events separate; numeric boundaries do not establish historical probabilities.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 202,
+      "section": "Exchange",
+      "source_text": "- Households trade by barter against a value table (for example 1 kg barley is",
+      "category": "document inconsistency",
+      "assessment": "Early timber barter example conflicts with current value table",
+      "recommendation": "One kg barley for two kg timber implies 500 g barley/kg timber; current table uses 60. Remove the obsolete example or explicitly version it.",
+      "evidence": [
+        "ENGINE",
+        "CALC"
+      ]
+    },
+    {
+      "source_line": 203,
+      "section": "Exchange",
+      "source_text": "  worth 2 kg timber), help family and friends first, lend with obligations, and",
+      "category": "document inconsistency",
+      "assessment": "Early timber barter example conflicts with current value table",
+      "recommendation": "One kg barley for two kg timber implies 500 g barley/kg timber; current table uses 60. Remove the obsolete example or explicitly version it.",
+      "evidence": [
+        "ENGINE",
+        "CALC"
+      ]
+    },
+    {
+      "source_line": 208,
+      "section": "3. Free text: write it, the game plays it",
+      "source_text": "## 3. Free text: write it, the game plays it",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 212,
+      "section": "3. Free text: write it, the game plays it",
+      "source_text": "1. **Interpret.** The text becomes structured intents:",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 218,
+      "section": "3. Free text: write it, the game plays it",
+      "source_text": "2. **Ask only when needed.** If the meaning is unclear, the game asks one short",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 221,
+      "section": "3. Free text: write it, the game plays it",
+      "source_text": "3. **Attempt, not outcome.** The interpreter separates what the character tries",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 226,
+      "section": "3. Free text: write it, the game plays it",
+      "source_text": "4. **Others can intervene.** Before the attempt resolves, everyone present who",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 231,
+      "section": "3. Free text: write it, the game plays it",
+      "source_text": "5. **Resolve.** Each intent that survives is checked against the world (who and",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 241,
+      "section": "3. Free text: write it, the game plays it",
+      "source_text": "6. **Write the scene.** Narration combines the player's own words with what",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 246,
+      "section": "3. Free text: write it, the game plays it",
+      "source_text": "7. **Consequences persist.** Witnesses remember. Affinities change. The person",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 263,
+      "section": "Build order",
+      "source_text": "| 1 | Material model: units, food energy, recipes, tools, gathering and farming data with validation | Engine |",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 264,
+      "section": "Build order",
+      "source_text": "| 2 | People model: families, affinities, traits, jobs, routines, hourly NPC decisions | Engine |",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 265,
+      "section": "Build order",
+      "source_text": "| 3 | Rise rebuilt on both: Greywater Reach as a hamlet of about 15 people in 4 households; sowing and harvest; herders on the path; Mira, Elin and Rowan living their own days | Engine |",
+      "category": "cast or planning count",
+      "assessment": "Source-version-specific count",
+      "recommendation": "The pinned cast has 11 people in four households; the 15-person phase aim is not current cast evidence. The proposed packet expands authored seeds to 25.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 266,
+      "section": "Build order",
+      "source_text": "| 4 | Free text: action grammar, attempt and intention split, reactions and interruption, contested resolution, injuries, rule-based parser, interpretation API | Engine |",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 267,
+      "section": "Build order",
+      "source_text": "| 5 | AI interpreter, clarifying questions and scene narration | Emergent |",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 274,
+      "section": "Built so far (1 December 2026)",
+      "source_text": "## Built so far (1 December 2026)",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 276,
+      "section": "Phase 1: material model",
+      "source_text": "### Phase 1: material model",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 285,
+      "section": "Phase 2: people model",
+      "source_text": "### Phase 2: people model",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 290,
+      "section": "Phase 2: people model",
+      "source_text": "**The cast.** Greywater Reach has 11 people in 4 households, each with an age,",
+      "category": "cast or planning count",
+      "assessment": "Source-version-specific count",
+      "recommendation": "The pinned cast has 11 people in four households; the 15-person phase aim is not current cast evidence. The proposed packet expands authored seeds to 25.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 293,
+      "section": "Phase 2: people model",
+      "source_text": "- Oren (woodcutter), his wife Sela (farmer) and their children Nell (9) and Pip (4).",
+      "category": "cast or planning count",
+      "assessment": "Source-version-specific count",
+      "recommendation": "The pinned cast has 11 people in four households; the 15-person phase aim is not current cast evidence. The proposed packet expands authored seeds to 25.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 298,
+      "section": "Phase 2: people model",
+      "source_text": "- sleeps 22:00 to 06:00;",
+      "category": "routine",
+      "assessment": "Authored clock schedule",
+      "recommendation": "Keep as a configurable routine; daylight, occupation, season and events can differ. No universal medieval mealtime is asserted.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 299,
+      "section": "Phase 2: people model",
+      "source_text": "- eats at 07:00 and 18:00 from the household stock, the exact grams their share of",
+      "category": "routine",
+      "assessment": "Authored clock schedule",
+      "recommendation": "Keep as a configurable routine; daylight, occupation, season and events can differ. No universal medieval mealtime is asserted.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 302,
+      "section": "Phase 2: people model",
+      "source_text": "  without an axe produces nothing). Hunger slows work to 75%; weakness or illness",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 306,
+      "section": "Phase 2: people model",
+      "source_text": "- **Foraging (`help-seeking-1`):** a household with under 5 days of food forages",
+      "category": "help and farming decision",
+      "assessment": "Game decision threshold",
+      "recommendation": "Retain the visible selected rule and evaluate buffer outcomes by household. Historical evidence does not determine generosity, affinity or a universal five-day trigger.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 309,
+      "section": "Phase 2: people model",
+      "source_text": "- **Asking for help (`help-seeking-1`):** a household with under a day of food",
+      "category": "help and farming decision",
+      "assessment": "Game decision threshold",
+      "recommendation": "Retain the visible selected rule and evaluate buffer outcomes by household. Historical evidence does not determine generosity, affinity or a universal five-day trigger.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 310,
+      "section": "Phase 2: people model",
+      "source_text": "  asks others, kin first, then friends (affinity 20 or more). The asker is its most",
+      "category": "help and farming decision",
+      "assessment": "Game decision threshold",
+      "recommendation": "Retain the visible selected rule and evaluate buffer outcomes by household. Historical evidence does not determine generosity, affinity or a universal five-day trigger.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 312,
+      "section": "Phase 2: people model",
+      "source_text": "  a day of food when they hold over 5 days and their generosity plus half the",
+      "category": "help and farming decision",
+      "assessment": "Game decision threshold",
+      "recommendation": "Retain the visible selected rule and evaluate buffer outcomes by household. Historical evidence does not determine generosity, affinity or a universal five-day trigger.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 313,
+      "section": "Phase 2: people model",
+      "source_text": "  affinity (plus 30 for kin) reaches 60. A gift raises affinity by 10; a refusal",
+      "category": "help and farming decision",
+      "assessment": "Game decision threshold",
+      "recommendation": "Retain the visible selected rule and evaluate buffer outcomes by household. Historical evidence does not determine generosity, affinity or a universal five-day trigger.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 314,
+      "section": "Phase 2: people model",
+      "source_text": "  lowers it by 3.",
+      "category": "help and farming decision",
+      "assessment": "Game decision threshold",
+      "recommendation": "Retain the visible selected rule and evaluate buffer outcomes by household. Historical evidence does not determine generosity, affinity or a universal five-day trigger.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 317,
+      "section": "Phase 2: people model",
+      "source_text": "  beyond 3 days of food. Yield follows the play scale and drops with poor tending,",
+      "category": "help and farming decision",
+      "assessment": "Game decision threshold",
+      "recommendation": "Retain the visible selected rule and evaluate buffer outcomes by household. Historical evidence does not determine generosity, affinity or a universal five-day trigger.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 318,
+      "section": "Phase 2: people model",
+      "source_text": "  to no less than 25%. A household with no farmer turns its adults to the harvest",
+      "category": "help and farming decision",
+      "assessment": "Game decision threshold",
+      "recommendation": "Retain the visible selected rule and evaluate buffer outcomes by household. Historical evidence does not determine generosity, affinity or a universal five-day trigger.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 320,
+      "section": "Phase 2: people model",
+      "source_text": "- **The trader:** visits every 7 days. They buy timber, wattle and thatch above",
+      "category": "stock and trade policy",
+      "assessment": "Authored market/buffer parameter",
+      "recommendation": "Version thresholds and audit finite counterpart stock, knowledge, rounding, access and household distribution. A weekly interval needs a selected institution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 321,
+      "section": "Phase 2: people model",
+      "source_text": "  what each household keeps, at 80% of the published value, up to a finite weekly",
+      "category": "stock and trade policy",
+      "assessment": "Authored market/buffer parameter",
+      "recommendation": "Version thresholds and audit finite counterpart stock, knowledge, rounding, access and household distribution. A weekly interval needs a selected institution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 323,
+      "section": "Phase 2: people model",
+      "source_text": "- **Health:** follows the adopted starvation steps, with warnings: weak after 2",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 324,
+      "section": "Phase 2: people model",
+      "source_text": "  starving days, ill after 5, a warning 2 days before death, death after 10 starving",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 329,
+      "section": "Phase 2: people model",
+      "source_text": "about 55 days.",
+      "category": "reported development result",
+      "assessment": "Not reproduced in this research task",
+      "recommendation": "Keep date and exact scenario/source provenance; do not treat a benchmark or one stress run as historical validation.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 331,
+      "section": "Phase 2: people model",
+      "source_text": "**Next: Phase 3.** Embed the people model in the Core as the Rise world, with the",
+      "category": "authored parameter",
+      "assessment": "Not historically calibrated",
+      "recommendation": "Retain as a labelled game parameter pending adopted tuning.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 336,
+      "section": "Generated settlements and stress testing (1 December 2026)",
+      "source_text": "### Generated settlements and stress testing (1 December 2026)",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 340,
+      "section": "Generated settlements and stress testing (1 December 2026)",
+      "source_text": "  - wealth classes: poor 40%, modest 40%, comfortable 15%, wealthy 5%;",
+      "category": "wealth distribution",
+      "assessment": "Authored generator mixture",
+      "recommendation": "Treat 40/40/15/5 as a scenario composition, not an observed national class distribution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 344,
+      "section": "Generated settlements and stress testing (1 December 2026)",
+      "source_text": "- **Results:** 1,100 people live a year in about 23 s with no deaths in an",
+      "category": "reported development result",
+      "assessment": "Not reproduced in this research task",
+      "recommendation": "Keep date and exact scenario/source provenance; do not treat a benchmark or one stress run as historical validation.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 347,
+      "section": "More decisions about people (user, 1 December 2026)",
+      "source_text": "### More decisions about people (user, 1 December 2026)",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 349,
+      "section": "More decisions about people (user, 1 December 2026)",
+      "source_text": "- **Who eats first (`meal-share-1`):** set by the household's adults' traits:",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 351,
+      "section": "More decisions about people (user, 1 December 2026)",
+      "source_text": "- **Relief (`relief-1`):** a tenth of every harvest goes to a commons store, and the",
+      "category": "dues and relief",
+      "assessment": "Authored communal levy; recipient matters",
+      "recommendation": "Do not equate the commons tenth with a church tithe or combine all liabilities into it; review each recipient and assessment base.",
+      "evidence": [
+        "S10",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 353,
+      "section": "More decisions about people (user, 1 December 2026)",
+      "source_text": "- **When nobody helps (`desperate-1`):**",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 355,
+      "section": "More decisions about people (user, 1 December 2026)",
+      "source_text": "  - leave for the market town for 14 days and return with food;",
+      "category": "work and credit policy",
+      "assessment": "Uncalibrated duration",
+      "recommendation": "Fourteen-day work absence and eight-visit default are disclosed rules; research local contracts and travel before historical claims.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 358,
+      "section": "More decisions about people (user, 1 December 2026)",
+      "source_text": "- **Credit (`credit-1`):** the trader sells grain on credit. It is repaid from",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 359,
+      "section": "More decisions about people (user, 1 December 2026)",
+      "source_text": "  sales or in grain; unpaid after 8 visits it goes bad and the steward is told.",
+      "category": "work and credit policy",
+      "assessment": "Uncalibrated duration",
+      "recommendation": "Fourteen-day work absence and eight-visit default are disclosed rules; research local contracts and travel before historical claims.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 361,
+      "section": "Buildings and roads (user direction, 1 December 2026)",
+      "source_text": "### Buildings and roads (user direction, 1 December 2026)",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 363,
+      "section": "Buildings and roads (user direction, 1 December 2026)",
+      "source_text": "`data/buildings.json` and `runtime/buildings.py` hold 33 buildings. Each has a real",
+      "category": "document count",
+      "assessment": "Historical progress note",
+      "recommendation": "The pinned data now has 45 buildings; preserve the dated 33-building note as history, not a current inventory.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 374,
+      "section": "Buildings and roads (user direction, 1 December 2026)",
+      "source_text": "There are five road tiers, each with a cost and upkeep per 100 m and a travel",
+      "category": "settlement and institution thresholds",
+      "assessment": "Fictional tier/office model",
+      "recommendation": "Keep population bands and seat formulas authored. Historical status depends on charter, jurisdiction and local custom; no automatic historical mayor is implied.",
+      "evidence": [
+        "S10",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 381,
+      "section": "Buildings and roads (user direction, 1 December 2026)",
+      "source_text": "| Hamlet | up to 80 people | a well and farm buildings |",
+      "category": "settlement and institution thresholds",
+      "assessment": "Fictional tier/office model",
+      "recommendation": "Keep population bands and seat formulas authored. Historical status depends on charter, jurisdiction and local custom; no automatic historical mayor is implied.",
+      "evidence": [
+        "S10",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 382,
+      "section": "Buildings and roads (user direction, 1 December 2026)",
+      "source_text": "| Village | up to 400 people | adds a chapel, steward's house, pound, alehouse, smithy, bakehouse, mill and others |",
+      "category": "settlement and institution thresholds",
+      "assessment": "Fictional tier/office model",
+      "recommendation": "Keep population bands and seat formulas authored. Historical status depends on charter, jurisdiction and local custom; no automatic historical mayor is implied.",
+      "evidence": [
+        "S10",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 391,
+      "section": "Next",
+      "source_text": "1. **Production chains for the shop and workshop trades.** Smith, carpenter,",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 395,
+      "section": "Next",
+      "source_text": "2. **Construction and upkeep as work.** Buildings decay without upkeep, people",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 397,
+      "section": "Next",
+      "source_text": "3. **Phase 3:** Rise on all of this, with larger starting casts.",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 399,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "### Money, foods, markets and barter (user direction, 1 December 2026)",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 403,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "it's conserved like any stock. Each currency has a price level (coins per 1 kg of",
+      "category": "currency and price",
+      "assessment": "Denominations need chronology; price is authored",
+      "recommendation": "English accounting is distinct from coin availability. Roman gold and denarius ratios require a dated profile. Volume grain measures need a density assumption.",
+      "evidence": [
+        "S20",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 408,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "| Medieval English | £1 = 20s = 240d = 960 farthings | a quarter of barley (about 200 kg) costs 4s 2d; 1 kg of cheese 1½d; an axe about 4d |",
+      "category": "currency and price",
+      "assessment": "Denominations need chronology; price is authored",
+      "recommendation": "English accounting is distinct from coin availability. Roman gold and denarius ratios require a dated profile. Volume grain measures need a density assumption.",
+      "evidence": [
+        "S20",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 409,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "| Roman Republic | aureus, denarius, sestertius, as, quadrans | a modius of wheat costs about 2 sestertii 1 as |",
+      "category": "currency and price",
+      "assessment": "Denominations need chronology; price is authored",
+      "recommendation": "English accounting is distinct from coin availability. Roman gold and denarius ratios require a dated profile. Volume grain measures need a density assumption.",
+      "evidence": [
+        "S20",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 419,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "  about 10% a year, greens 5% a day.",
+      "category": "spoilage",
+      "assessment": "Approximately 10.37% compounded annual grain loss at 3 bp/day",
+      "recommendation": "Separate preservation method, moisture, pests and storage; do not apply a single shelf-life rate to mixed forage.",
+      "evidence": [
+        "CALC",
+        "S04"
+      ]
+    },
+    {
+      "source_line": 430,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "  and a purse to buy surplus timber, wattle and thatch at 80% of value.",
+      "category": "stock and trade policy",
+      "assessment": "Authored market/buffer parameter",
+      "recommendation": "Version thresholds and audit finite counterpart stock, knowledge, rounding, access and household distribution. A weekly interval needs a selected institution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 431,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "  Households under 20 days of food buy from them. Credit is now in money.",
+      "category": "stock and trade policy",
+      "assessment": "Authored market/buffer parameter",
+      "recommendation": "Version thresholds and audit finite counterpart stock, knowledge, rounding, access and household distribution. A weekly interval needs a selected institution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 433,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "  - households over 40 days of food bring their surplus;",
+      "category": "stock and trade policy",
+      "assessment": "Authored market/buffer parameter",
+      "recommendation": "Version thresholds and audit finite counterpart stock, knowledge, rounding, access and household distribution. A weekly interval needs a selected institution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 438,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "  another good at the published values, never an equal quantity. 1 kg of cheese",
+      "category": "stock and trade policy",
+      "assessment": "Authored market/buffer parameter",
+      "recommendation": "Version thresholds and audit finite counterpart stock, knowledge, rounding, access and household distribution. A weekly interval needs a selected institution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 439,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "  is worth 6 kg of barley, and 100 kg of timber is worth 6 kg of barley.",
+      "category": "stock and trade policy",
+      "assessment": "Authored market/buffer parameter",
+      "recommendation": "Version thresholds and audit finite counterpart stock, knowledge, rounding, access and household distribution. A weekly interval needs a selected institution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 445,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "- A generated village of 312 people lives a year with no deaths: 524 sales, 493",
+      "category": "reported development result",
+      "assessment": "Not reproduced in this research task",
+      "recommendation": "Keep date and exact scenario/source provenance; do not treat a benchmark or one stress run as historical validation.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 446,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "  purchases, 96 barters.",
+      "category": "reported development result",
+      "assessment": "Not reproduced in this research task",
+      "recommendation": "Keep date and exact scenario/source provenance; do not treat a benchmark or one stress run as historical validation.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 447,
+      "section": "Money, foods, markets and barter (user direction, 1 December 2026)",
+      "source_text": "- In a quarter-harvest year with no outside trader, 211 of 312 die: the village",
+      "category": "reported development result",
+      "assessment": "Not reproduced in this research task",
+      "recommendation": "Keep date and exact scenario/source provenance; do not treat a benchmark or one stress run as historical validation.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 450,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "### Seeds, production, tools and upkeep (1 December 2026)",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 454,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "- **Seeds (`seed-1`).**",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 463,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "- **Production chains (`craft-1`).** Each trade works in its building, while it has",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 468,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "  | Miller (watermill) | 60 kg of grain an hour | 51 kg of flour |",
+      "category": "production",
+      "assessment": "Recipe throughput and margins need review",
+      "recommendation": "Use PROPOSED_DATA.md for current/candidate cost arithmetic. Separate active work from batch time and account for water and named coproducts.",
+      "evidence": [
+        "CALC",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 469,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "  | Baker (bakehouse) | flour and brushwood | bread, about 1.4 kg per kg of flour |",
+      "category": "production",
+      "assessment": "Recipe throughput and margins need review",
+      "recommendation": "Use PROPOSED_DATA.md for current/candidate cost arithmetic. Separate active work from batch time and account for water and named coproducts.",
+      "evidence": [
+        "CALC",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 470,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "  | Brewer (brewhouse) | barley | malt, then ale at about 4 l per kg of malt |",
+      "category": "production",
+      "assessment": "Recipe throughput and margins need review",
+      "recommendation": "Use PROPOSED_DATA.md for current/candidate cost arithmetic. Separate active work from batch time and account for water and named coproducts.",
+      "evidence": [
+        "CALC",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 471,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "  | Collier (charcoal clamp) | wood | charcoal, about 5:1 |",
+      "category": "production",
+      "assessment": "20% charcoal mass yield is an analogue, not a timing observation",
+      "recommendation": "Keep wood moisture and active work distinct from the elapsed burn. Candidate value repairs a negative material margin.",
+      "evidence": [
+        "S17",
+        "CALC"
+      ]
+    },
+    {
+      "source_line": 474,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "  | Smith (smithy) | iron, wood and charcoal (4 kg per kg of iron), 3 hours per kg of iron | the tools that are wanted |",
+      "category": "production",
+      "assessment": "Recipe throughput and margins need review",
+      "recommendation": "Use PROPOSED_DATA.md for current/candidate cost arithmetic. Separate active work from batch time and account for water and named coproducts.",
+      "evidence": [
+        "CALC",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 478,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "- **Supply (`supply-1`).**",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 480,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "    money at published prices. A household keeps 30 days of food, and a producer",
+      "category": "stock and trade policy",
+      "assessment": "Authored market/buffer parameter",
+      "recommendation": "Version thresholds and audit finite counterpart stock, knowledge, rounding, access and household distribution. A weekly interval needs a selected institution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 483,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "- **Tools (`tools-1`).**",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 484,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "  - Tools wear out after their working hours: an axe after 600 hours, a sickle",
+      "category": "tool life",
+      "assessment": "Authored expiry, not measured lifespan",
+      "recommendation": "Review repair/regrinding versus replacement and test demand against the smith's attainable output.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 485,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "    after 400.",
+      "category": "tool life",
+      "assessment": "Authored expiry, not measured lifespan",
+      "recommendation": "Review repair/regrinding versus replacement and test demand against the smith's attainable output.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 488,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "- **Upkeep (`upkeep-1`).**",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 490,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "  - Below 70%, the household repairs with its yearly upkeep materials and labour,",
+      "category": "building condition",
+      "assessment": "Authored condition triggers",
+      "recommendation": "70/40/15% are meter thresholds. Separate leaking, structural failure and ordinary maintenance before claiming a realistic lifespan.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 493,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "  - Below 40%, food spoils twice as fast. Below 15%, the home is ruinous.",
+      "category": "building condition",
+      "assessment": "Authored condition triggers",
+      "recommendation": "70/40/15% are meter thresholds. Separate leaking, structural failure and ordinary maintenance before claiming a realistic lifespan.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 496,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "- A 312-person village has a year of no deaths: 1.1 t of flour, 670 kg of bread,",
+      "category": "reported development result",
+      "assessment": "Not reproduced in this research task",
+      "recommendation": "Keep date and exact scenario/source provenance; do not treat a benchmark or one stress run as historical validation.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 497,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "  30 tools made, 114 worn out and 183 repairs. Homes average about 70% condition.",
+      "category": "reported development result",
+      "assessment": "Not reproduced in this research task",
+      "recommendation": "Keep date and exact scenario/source provenance; do not treat a benchmark or one stress run as historical validation.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 498,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "- In a famine year with no outside trade, 14 households eat their seed corn.",
+      "category": "reported development result",
+      "assessment": "Not reproduced in this research task",
+      "recommendation": "Keep date and exact scenario/source provenance; do not treat a benchmark or one stress run as historical validation.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 499,
+      "section": "Seeds, production, tools and upkeep (1 December 2026)",
+      "source_text": "- The 1,210-person town runs a year in about 41 s.",
+      "category": "reported development result",
+      "assessment": "Not reproduced in this research task",
+      "recommendation": "Keep date and exact scenario/source provenance; do not treat a benchmark or one stress run as historical validation.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 511,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "### Livestock, roles, growth and community institutions (1 December 2026)",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 513,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "**Livestock (`livestock-1`)** in `runtime/animals.py` and `data/animals.json`.",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 522,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "  age, or after 10 underfed days.",
+      "category": "health or work penalty",
+      "assessment": "Adopted game threshold; historical calibration unqualified",
+      "recommendation": "Preserve the selected warning rule; do not describe a fixed illness/death/recovery day as a universal physiological fact.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 537,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "- **The handyman (`handyman-1`):**",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 539,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "    day wage plus materials (wages: labourer 6 kg and skilled 12 kg of barley's",
+      "category": "wage",
+      "assessment": "Authored price level; not all medieval periods",
+      "recommendation": "Use dated wage profiles. The current 1.5d labourer day is low for the 1415 decade; hourly whole-coin rounding is a separate Engine issue.",
+      "evidence": [
+        "S01",
+        "CALC"
+      ]
+    },
+    {
+      "source_line": 540,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "    worth a day, about 1½d and 3d);",
+      "category": "wage",
+      "assessment": "Authored price level; not all medieval periods",
+      "recommendation": "Use dated wage profiles. The current 1.5d labourer day is low for the 1415 decade; hourly whole-coin rounding is a separate Engine issue.",
+      "evidence": [
+        "S01",
+        "CALC"
+      ]
+    },
+    {
+      "source_line": 546,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "**Growth (`life-1`)** in `runtime/demography.py`. Uncertain events use the",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 548,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "- **Births:** about 28% a year for a married woman aged 18 to 42.",
+      "category": "demography",
+      "assessment": "Authored demographic abstraction",
+      "recommendation": "Separate annual probability from hazard, age-boundary application, pregnancy spacing, legal age, work stage and ageing. No universal historical replacement schedule is established.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 549,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "- **Deaths by age:** about a quarter of children die before 5; adults about 1% a",
+      "category": "demography",
+      "assessment": "Authored demographic abstraction",
+      "recommendation": "Separate annual probability from hazard, age-boundary application, pregnancy spacing, legal age, work stage and ageing. No universal historical replacement schedule is established.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 551,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "- **Coming of age:** at 13, children take up a parent's trade or farming; at 65,",
+      "category": "demography",
+      "assessment": "Authored demographic abstraction",
+      "recommendation": "Separate annual probability from hazard, age-boundary application, pregnancy spacing, legal age, work stage and ageing. No universal historical replacement schedule is established.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 559,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "- **Result:** a village of 312 is 317 three years later (about 0.5% a year).",
+      "category": "reported result",
+      "assessment": "Growth arithmetic check",
+      "recommendation": "312 to 317 over three years is about 0.53% compounded yearly. It is one reported run, not demographic calibration.",
+      "evidence": [
+        "CALC",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 561,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "**Construction (`build-1`)** in `runtime/construction.py`.",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 569,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "**Institutions (`council-1`)** in `runtime/governance.py`.",
+      "category": "identifier or document structure",
+      "assessment": "Not a numerical threshold",
+      "recommendation": "Preserve identity/date; no historical rate inferred.",
+      "evidence": [
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 575,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "  | Village | village chief | 3 |",
+      "category": "settlement and institution thresholds",
+      "assessment": "Fictional tier/office model",
+      "recommendation": "Keep population bands and seat formulas authored. Historical status depends on charter, jurisdiction and local custom; no automatic historical mayor is implied.",
+      "evidence": [
+        "S10",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 576,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "  | Town | mayor | 5, plus one seat per 500 people above 400, at most 12 |",
+      "category": "settlement and institution thresholds",
+      "assessment": "Fictional tier/office model",
+      "recommendation": "Keep population bands and seat formulas authored. Historical status depends on charter, jurisdiction and local custom; no automatic historical mayor is implied.",
+      "evidence": [
+        "S10",
+        "ENGINE"
+      ]
+    },
+    {
+      "source_line": 592,
+      "section": "Livestock, roles, growth and community institutions (1 December 2026)",
+      "source_text": "  thieves, and sells the commons store's surplus over 60 days at market.",
+      "category": "stock and trade policy",
+      "assessment": "Authored market/buffer parameter",
+      "recommendation": "Version thresholds and audit finite counterpart stock, knowledge, rounding, access and household distribution. A weekly interval needs a selected institution.",
+      "evidence": [
+        "ENGINE"
+      ]
+    }
+  ],
+  "calculations": {
+    "adult_annual_barley_kg": 260.7142857142857,
+    "net_harvest_after_seed_kg_per_100m2": 4.5,
+    "area_after_seed_m2": 5793.650793650793,
+    "area_after_seed_gross_tithe_and_storage_m2": 7427.757427757428,
+    "play_2200m2_four_gross_kg": 1056,
+    "play_2200m2_four_seed_kg": 132,
+    "annual_grain_loss_at_3bp_percent": 10.373255989643193,
+    "growth_312_to_317_three_years_percent": 0.531359603054482,
+    "newborn_year_mortality_at_7_per10000_daily": 0.22554015494720714
+  }
+}
