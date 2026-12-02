@@ -1,0 +1,67 @@
+# Cloud continuation of WorldWard Arise
+
+This continues the regions-first research draft at Catalog commit
+`5dbff5502b9844170bf8e7e1835590d5dbf9a22f`, on a branch based on current
+Catalog main `aa0f1a4345cf5cfe2c3581402f2c078f2b8f763f`. The original
+[Windows validation](VALIDATION.md) remains its dated execution record.
+Fresh Cloud results belong to the exact tested commit and external run report.
+
+## Fixture reconciliation
+
+The first Linux discovery removed all nine Windows symlink errors. With the
+required historical Engine/App sources supplied, it ran 289 tests with one
+setup error and 120 skips: the sustained-ordinary fixture README did not match
+its manifest. No journey ran from that rejected source set.
+
+The directory rename in `75a6c540cae702417f78536016ab087a014353b2` changed only
+the verifier command in that README from `IRGS_Catalog/verify_catalog.py` to
+`catalog/verify_catalog.py`. Its authored hash remained
+`c5a39d68e41fb58481b4c9f84a1c8e89d031ed308ce932c7dd77448baab1cc9f`.
+Restore the original README bytes, rather than replacing its historical
+binding. Actor inputs, evaluator expectations, source admission, test assertions
+and Engine/App pins remain unchanged. The original command in that historical
+README is retained as provenance; use the current commands below.
+
+## Reproduction
+
+Use Python 3.12+ without `-O`, with `-B`. Keep the tested Catalog checkout
+clean and record its full SHA. For the historical sustained consumer, use
+Engine `ecca8094a2d2cdb8a11e018a085487288b26e88d` and App
+`c04ba5524ae95316c7e826fc63085a4916d7dd67`, each in its own clean checkout.
+App's committed Engine pin is that Engine; its Catalog pin is
+`a18cb48928da25d40d057a182c69f71ef149ce80`. This consumer explicitly overrides
+that Catalog pin with the tested research branch. It is historical regression
+evidence, not a compatible component set for release.
+
+From the Catalog root:
+
+```sh
+python3 -B catalog/research/regions_first_v1/check_packet.py
+python3 -B catalog/verify_catalog.py
+
+IRGS_SUSTAINED_ENGINE_SOURCE="$engine_checkout" \
+IRGS_SUSTAINED_APP_SOURCE="$app_checkout" \
+IRGS_SUSTAINED_CATALOG_SOURCE="$PWD" \
+IRGS_SUSTAINED_CATALOG_COMMIT="$catalog_review_sha" \
+IRGS_SUSTAINED_SELECTION_MODE=historical-baseline-override \
+python3 -B -m unittest discover -s tools/tests -v
+
+python3 -B tools/tests/test_sustained_ordinary_consumers.py \
+  --engine-source "$engine_checkout" --app-source "$app_checkout" \
+  --catalog-commit "$catalog_review_sha" --output "$report_outside_checkout" \
+  --require-g10
+```
+
+Other historical consumer groups require their own exact fixture-selected
+Engine/App commits. Run each in a fresh interpreter to avoid importing modules
+from another snapshot. Report skips separately. A successful historical
+diagnostic may assert an old App limitation; it does not qualify that feature.
+The strict sustained command returns 2 when its bounded journeys pass while
+G10 remains held; an execution failure returns 1.
+
+## Scope
+
+This work verifies Catalog research and existing synthetic regressions. It
+does not implement or run an empty region, demonstrate ten-year stability,
+close the eight research gaps, choose U7, or qualify Alpha. Claude retains
+R1 dynamics and region runs; the Conductor retains joins and releases.
