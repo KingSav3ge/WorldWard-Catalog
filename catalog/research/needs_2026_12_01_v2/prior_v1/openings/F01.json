@@ -1,0 +1,58 @@
+{
+  "catalogue_id": "F01",
+  "tier_code": "RISE",
+  "title": "Humans in elven lands",
+  "tagline": "A home depends on more than welcome.",
+  "approval": {
+    "identity": "existing held Rise family ID; opening text proposed",
+    "premise": "draft_unapproved",
+    "public_preview": "requires_approval",
+    "implementation": "not_implemented_by_this_packet",
+    "playability_designation": "held",
+    "launch_control_enabled": false
+  },
+  "catalogue_status": "proposed_unselected",
+  "public": {
+    "setting_label": "Humans in elven lands",
+    "period_label": "Date and locality unselected",
+    "synopsis": "A human household seeks permission to live and work among elven neighbours. Neither species is given a fixed moral character, automatic friendship or a biological model the setting has not chosen.",
+    "playable_perspectives": [
+      "Household member",
+      "Independent newcomer"
+    ],
+    "featured_experiences": [
+      "Receiving and checking terms",
+      "Securing a livelihood",
+      "Negotiating with independent households"
+    ]
+  },
+  "design": {
+    "setting_kind": "original_fiction_requires_setting_selection",
+    "opening_received_information": [
+      "A received introduction from a particular neighbour",
+      "A limited offer whose issuer must have authority",
+      "The human household's declared needs and supplies"
+    ],
+    "possible_attempts": [
+      "Ask what the offer permits",
+      "Inspect the proposed home and work",
+      "Negotiate expectations without speaking for every elf"
+    ],
+    "historical_cultural_validation": false,
+    "additional_dependencies": [
+      "Independent setting canon; not assumed to be Kira",
+      "Species physiology, lifespan, language and institutions",
+      "Land rights, cultural variation and actual consent"
+    ],
+    "player_agency_requirement": "No forced acceptance, speech, allegiance, marriage or voluntary movement.",
+    "core_integration_policy": "Use the existing Core; content establishes no new state owner or resolver.",
+    "acceptance_checks": [
+      "Verify source and authority of each permission",
+      "Allocate every opening good to one real account",
+      "Keep each character's received information separate",
+      "Show a safe refusal or alternative livelihood where physically supported",
+      "Qualify save/reload and no duplicate effects before enabling play"
+    ],
+    "source_archive": "Engine settlement_setup.FAMILIES at pinned review source; this packet supplies original proposed prose"
+  }
+}

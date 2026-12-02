@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "status": "Proposed",
+  "runtime_adoption": false,
+  "base_engine_commit": "4fc0101a105c950d891a5e7b4e0b742cb9e90c88",
+  "biographies": [
+    {
+      "actor_id": "elin",
+      "history": "Keeps the commons records and must explain how finite relief was allocated.",
+      "hook": "May be asked to distinguish an offered permission from an accepted right.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "tam",
+      "history": "Elin's son works in the woods and is more sociable than cautious.",
+      "hook": "A work disagreement can expose conflicting priorities without making him inevitably reckless.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "ada",
+      "history": "Elin's mother remembers earlier households and local customs.",
+      "hook": "Her account should identify what she witnessed and what she heard.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "oren",
+      "history": "A diligent woodcutter with Sela, Nell and Pip in his household in this living-world cast.",
+      "hook": "Can weigh paid work against his family's actual food and repair needs; earlier Rise saves keep their own cast.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "sela",
+      "history": "A farmer sharing Oren's household and parenting Nell and Pip.",
+      "hook": "Her work and food knowledge are her own; Oren does not automatically speak for her.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "nell",
+      "history": "Nine years old, living with Oren, Sela and Pip.",
+      "hook": "Can have safe, local concerns and observations without being assigned adult labour.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "pip",
+      "history": "Four years old and dependent on household care.",
+      "hook": "His presence creates care needs, not a predetermined emergency.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "mira",
+      "history": "A forager sharing a household with her brother Jory.",
+      "hook": "Can negotiate help while retaining her own household's goods and consent.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "jory",
+      "history": "A hurdle-maker with sociable manners and considerable pride.",
+      "hook": "A poorly phrased bargain can become a disagreement; no response is guaranteed.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "bram",
+      "history": "A cautious thatcher sharing a household with Wenna.",
+      "hook": "Can insist on sound materials or disagree about work without becoming a compulsory antagonist.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "wenna",
+      "history": "A farmer with ties to Ada and Mira in the source affinity records.",
+      "hook": "Can help connect households while preserving their independent decisions.",
+      "source": "Existing identities, family and traits preserved; prose is proposed fiction."
+    },
+    {
+      "actor_id": "maud",
+      "history": "A widow who kept a small dairy with her late husband. She is careful about promised deliveries because a missed milking cannot be recovered tomorrow.",
+      "hook": "Wants a workable exchange of dairy labour for fodder and secure storage.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "annis",
+      "history": "Maud's daughter knows the paths used by their animals and notices changes to gates and boundaries. She dislikes being spoken for.",
+      "hook": "May ask for a say in a proposed grazing arrangement; no consent is pre-written.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "hugh",
+      "history": "Maud's son helps with small household errands when safe and permitted. He repeats stories readily but does not know whether every story is true.",
+      "hook": "Can report something he actually saw; adults must distinguish it from what he was told.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "robert",
+      "history": "A smith used to repairing worn edges and reusing serviceable iron. His household cannot live on prestige if customers cannot pay.",
+      "hook": "Needs an agreed supply of iron and fuel; an order is not completed until inputs and work exist.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "alice",
+      "history": "Robert's wife manages their crops and knows which reserves were set aside for sowing. She keeps her own view of the household's prospects.",
+      "hook": "May dispute spending seed money on a workshop improvement.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "margery",
+      "history": "Robert and Alice's daughter watches skilled work and asks direct questions. Watching has not made her an independent smith.",
+      "hook": "May seek teaching; no apprenticeship or skill is granted by this biography.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "edmund",
+      "history": "A carpenter accustomed to working with neighbours on roofs and frames. He knows the cost of a badly sequenced job.",
+      "hook": "Can propose shared work without committing another household's time or timber.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "joan",
+      "history": "Edmund's wife tends their fields and garden. She is generous with practical advice but wary of a promise that leaves their own stores short.",
+      "hook": "Wants a fair arrangement for harvest help and childcare.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "edith",
+      "history": "Edmund and Joan's daughter knows familiar people and paths near home. Her understanding remains local and age-appropriate.",
+      "hook": "A lost household object can prompt a search, not a forced danger scene.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "beatrice",
+      "history": "A healer with practical experience of tending sick neighbours and dressing minor wounds. Experience does not guarantee a cure or reveal a hidden diagnosis.",
+      "hook": "Can ask who has received food, rest or care and offer the treatment actually available.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "isobel",
+      "history": "Beatrice's mother remembers former neighbours and old disputes. Her recollection is testimony, not an authoritative history.",
+      "hook": "May give a competing account of a boundary promise, with its source kept explicit.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "stephen",
+      "history": "A widower who manages animals with his adult children. He respects careful work and watches winter fodder more closely than boasts of a large herd.",
+      "hook": "Needs a workable winter-feed plan before agreeing to keep more stock.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "thomas",
+      "history": "Stephen's son hopes to establish a household of his own. He is sociable, impatient with delay and still dependent on actual means.",
+      "hook": "Can seek work or negotiate a future arrangement; no marriage or entitlement is predetermined.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    },
+    {
+      "actor_id": "agnes",
+      "history": "Stephen's daughter works carefully and wants her contribution recognised in household choices. She can disagree with both father and brother.",
+      "hook": "May ask for a clear share in the work or goods promised to another household.",
+      "source": "Proposed original fiction; new opening allocations are authored, not historical wealth estimates."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "catalogue_id": "MC-01",
+  "opening_id": "proposed-civilian-livelihood-1415",
+  "title": "A livelihood beside the dispatch",
+  "approval": {
+    "identity": "existing MC-01; new opening proposal only",
+    "premise": "draft_unapproved",
+    "public_preview": "requires_approval",
+    "implementation": "not_verified",
+    "launch_control_enabled": false
+  },
+  "catalogue_status": "proposed_unselected",
+  "public": {
+    "setting_label": "Existing selected 1415 local opening",
+    "period_label": "Bind only to the exact verified snapshot and disclosed time precision",
+    "synopsis": "Offer a civilian continuation through local work, provisions or a household introduction alongside the existing bounded opening. A player may seek ordinary work without being forced into military service or a predetermined war story."
+  },
+  "design": {
+    "setting_kind": "historical_research_required",
+    "preserve": [
+      "The exact published historical snapshot",
+      "The existing selected dispatch deadline and outcome records",
+      "Current actor control, received evidence and actual inventory"
+    ],
+    "possible_attempts": [
+      "Ask an identified local contact about legitimate paid work",
+      "Discuss lodging with a willing household",
+      "Inspect received information before choosing an affiliation"
+    ],
+    "additional_dependencies": [
+      "A sourced local cast and jurisdiction",
+      "Actual Engine support for offered employment and lodging",
+      "A separately reviewed opening manifest and finite accounts"
+    ],
+    "acceptance_checks": [
+      "No inferred historical hour",
+      "No dispatch or inventory duplicated",
+      "A refusal remains a valid result",
+      "No new playable catalogue flag until qualified"
+    ]
+  }
+}

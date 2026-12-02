@@ -1,0 +1,58 @@
+{
+  "catalogue_id": "N01",
+  "tier_code": "RISE",
+  "title": "New world founding",
+  "tagline": "Build a place people can choose to share.",
+  "approval": {
+    "identity": "existing held Rise family ID; opening text proposed",
+    "premise": "draft_unapproved",
+    "public_preview": "requires_approval",
+    "implementation": "not_implemented_by_this_packet",
+    "playability_designation": "held",
+    "launch_control_enabled": false
+  },
+  "catalogue_status": "proposed_unselected",
+  "public": {
+    "setting_label": "New world founding",
+    "period_label": "Date and locality unselected",
+    "synopsis": "An original fictional settlement begins with a small group deciding how to secure shelter and support themselves. Leadership and common rules are negotiated rather than granted by the opening.",
+    "playable_perspectives": [
+      "Household member",
+      "Independent newcomer"
+    ],
+    "featured_experiences": [
+      "Receiving and checking terms",
+      "Securing a livelihood",
+      "Negotiating with independent households"
+    ]
+  },
+  "design": {
+    "setting_kind": "original_fiction_requires_setting_selection",
+    "opening_received_information": [
+      "Explicitly authored physical setting",
+      "Independent households with finite opening stock",
+      "A received proposal for temporary cooperation"
+    ],
+    "possible_attempts": [
+      "Inspect the selected landing or arrival site",
+      "Propose a bounded shared task",
+      "Discuss temporary rights and dispute handling"
+    ],
+    "historical_cultural_validation": false,
+    "additional_dependencies": [
+      "World, technology and ecology selected by Ian",
+      "Authority and consent procedure",
+      "Qualified resources, hazards and local knowledge"
+    ],
+    "player_agency_requirement": "No forced acceptance, speech, allegiance, marriage or voluntary movement.",
+    "core_integration_policy": "Use the existing Core; content establishes no new state owner or resolver.",
+    "acceptance_checks": [
+      "Verify source and authority of each permission",
+      "Allocate every opening good to one real account",
+      "Keep each character's received information separate",
+      "Show a safe refusal or alternative livelihood where physically supported",
+      "Qualify save/reload and no duplicate effects before enabling play"
+    ],
+    "source_archive": "Engine settlement_setup.FAMILIES at pinned review source; this packet supplies original proposed prose"
+  }
+}

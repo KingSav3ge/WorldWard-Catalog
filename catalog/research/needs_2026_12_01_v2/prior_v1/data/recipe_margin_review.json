@@ -1,0 +1,283 @@
+{
+  "assumptions": [
+    "Unrounded grams of barley-equivalent, not integer coin settlement.",
+    "Eight-hour day as production.wage defines; skilled day wage 12000 g.",
+    "Recipes treated as current one-worker-hour throughput; elapsed-process realism unqualified.",
+    "Grind comparison uses barley input. No capital, tools, hauling, spoilage or sales bottleneck charged.",
+    "Positive margin is a necessary local check, not a sustainable-village result."
+  ],
+  "processes": [
+    {
+      "process": "grind",
+      "existing": {
+        "input_g_barley": 60000,
+        "output_g_barley": 66300,
+        "gross_margin_g_barley": 6300,
+        "after_skilled_wage_g_barley": 4800
+      },
+      "candidate": {
+        "input_g_barley": 60000,
+        "output_g_barley": 66300,
+        "gross_margin_g_barley": 6300,
+        "after_skilled_wage_g_barley": 4800
+      }
+    },
+    {
+      "process": "bake",
+      "existing": {
+        "input_g_barley": 26300,
+        "output_g_barley": 44800,
+        "gross_margin_g_barley": 18500,
+        "after_skilled_wage_g_barley": 17000
+      },
+      "candidate": {
+        "input_g_barley": 26300,
+        "output_g_barley": 44800,
+        "gross_margin_g_barley": 18500,
+        "after_skilled_wage_g_barley": 17000
+      }
+    },
+    {
+      "process": "malt",
+      "existing": {
+        "input_g_barley": 20000,
+        "output_g_barley": 22400,
+        "gross_margin_g_barley": 2400,
+        "after_skilled_wage_g_barley": 900
+      },
+      "candidate": {
+        "input_g_barley": 20000,
+        "output_g_barley": 22400,
+        "gross_margin_g_barley": 2400,
+        "after_skilled_wage_g_barley": 900
+      }
+    },
+    {
+      "process": "brew",
+      "existing": {
+        "input_g_barley": 14200,
+        "output_g_barley": 12000,
+        "gross_margin_g_barley": -2200,
+        "after_skilled_wage_g_barley": -3700
+      },
+      "candidate": {
+        "input_g_barley": 14200,
+        "output_g_barley": 18000,
+        "gross_margin_g_barley": 3800,
+        "after_skilled_wage_g_barley": 2300
+      }
+    },
+    {
+      "process": "char",
+      "existing": {
+        "input_g_barley": 3000,
+        "output_g_barley": 1500,
+        "gross_margin_g_barley": -1500,
+        "after_skilled_wage_g_barley": -3000
+      },
+      "candidate": {
+        "input_g_barley": 3000,
+        "output_g_barley": 5000,
+        "gross_margin_g_barley": 2000,
+        "after_skilled_wage_g_barley": 500
+      }
+    },
+    {
+      "process": "saw",
+      "existing": {
+        "input_g_barley": 1500,
+        "output_g_barley": 2200,
+        "gross_margin_g_barley": 700,
+        "after_skilled_wage_g_barley": -800
+      },
+      "candidate": {
+        "input_g_barley": 1500,
+        "output_g_barley": 3400,
+        "gross_margin_g_barley": 1900,
+        "after_skilled_wage_g_barley": 400
+      }
+    },
+    {
+      "process": "quarry",
+      "existing": {
+        "input_g_barley": 0,
+        "output_g_barley": 750,
+        "gross_margin_g_barley": 750,
+        "after_skilled_wage_g_barley": -750
+      },
+      "candidate": {
+        "input_g_barley": 0,
+        "output_g_barley": 750,
+        "gross_margin_g_barley": 750,
+        "after_skilled_wage_g_barley": -750
+      }
+    },
+    {
+      "process": "dress",
+      "existing": {
+        "input_g_barley": 300,
+        "output_g_barley": 1200,
+        "gross_margin_g_barley": 900,
+        "after_skilled_wage_g_barley": -600
+      },
+      "candidate": {
+        "input_g_barley": 300,
+        "output_g_barley": 1200,
+        "gross_margin_g_barley": 900,
+        "after_skilled_wage_g_barley": -600
+      }
+    },
+    {
+      "process": "dairy",
+      "existing": {
+        "input_g_barley": 5240,
+        "output_g_barley": 8700,
+        "gross_margin_g_barley": 3460,
+        "after_skilled_wage_g_barley": 1960
+      },
+      "candidate": {
+        "input_g_barley": 5240,
+        "output_g_barley": 8700,
+        "gross_margin_g_barley": 3460,
+        "after_skilled_wage_g_barley": 1960
+      }
+    },
+    {
+      "process": "butcher",
+      "existing": {
+        "input_g_barley": 82400,
+        "output_g_barley": 85000,
+        "gross_margin_g_barley": 2600,
+        "after_skilled_wage_g_barley": 1100
+      },
+      "candidate": {
+        "input_g_barley": 82400,
+        "output_g_barley": 85000,
+        "gross_margin_g_barley": 2600,
+        "after_skilled_wage_g_barley": 1100
+      }
+    },
+    {
+      "process": "tan",
+      "existing": {
+        "input_g_barley": 15800,
+        "output_g_barley": 25000,
+        "gross_margin_g_barley": 9200,
+        "after_skilled_wage_g_barley": 7700
+      },
+      "candidate": {
+        "input_g_barley": 15800,
+        "output_g_barley": 25000,
+        "gross_margin_g_barley": 9200,
+        "after_skilled_wage_g_barley": 7700
+      }
+    },
+    {
+      "process": "spin",
+      "existing": {
+        "input_g_barley": 1250,
+        "output_g_barley": 1800,
+        "gross_margin_g_barley": 550,
+        "after_skilled_wage_g_barley": -950
+      },
+      "candidate": {
+        "input_g_barley": 1250,
+        "output_g_barley": 3150,
+        "gross_margin_g_barley": 1900,
+        "after_skilled_wage_g_barley": 400
+      }
+    },
+    {
+      "process": "weave",
+      "existing": {
+        "input_g_barley": 2400,
+        "output_g_barley": 6600.000000000001,
+        "gross_margin_g_barley": 4200.000000000001,
+        "after_skilled_wage_g_barley": 2700.000000000001
+      },
+      "candidate": {
+        "input_g_barley": 4200,
+        "output_g_barley": 6600.000000000001,
+        "gross_margin_g_barley": 2400.000000000001,
+        "after_skilled_wage_g_barley": 900.0000000000009
+      }
+    }
+  ],
+  "forge_items": [
+    {
+      "item": "axe",
+      "existing": {
+        "input_g_barley": 11252,
+        "hours": 3.9000000000000004,
+        "gross_margin_g_barley": 3748,
+        "after_skilled_wage_g_barley": -2102.000000000001
+      },
+      "candidate": {
+        "input_g_barley": 13072,
+        "hours": 3.9000000000000004,
+        "gross_margin_g_barley": 7928,
+        "after_skilled_wage_g_barley": 2077.999999999999
+      }
+    },
+    {
+      "item": "billhook",
+      "existing": {
+        "input_g_barley": 6904,
+        "hours": 2.4000000000000004,
+        "gross_margin_g_barley": 2096,
+        "after_skilled_wage_g_barley": -1504.0000000000005
+      },
+      "candidate": {
+        "input_g_barley": 8024,
+        "hours": 2.4000000000000004,
+        "gross_margin_g_barley": 4976,
+        "after_skilled_wage_g_barley": 1375.9999999999995
+      }
+    },
+    {
+      "item": "spade",
+      "existing": {
+        "input_g_barley": 4420,
+        "hours": 1.5,
+        "gross_margin_g_barley": 3580,
+        "after_skilled_wage_g_barley": 1330
+      },
+      "candidate": {
+        "input_g_barley": 5120,
+        "hours": 1.5,
+        "gross_margin_g_barley": 3380,
+        "after_skilled_wage_g_barley": 1130
+      }
+    },
+    {
+      "item": "sickle",
+      "existing": {
+        "input_g_barley": 2588,
+        "hours": 0.8999999999999999,
+        "gross_margin_g_barley": 1412,
+        "after_skilled_wage_g_barley": 62.00000000000023
+      },
+      "candidate": {
+        "input_g_barley": 3008,
+        "hours": 0.8999999999999999,
+        "gross_margin_g_barley": 1992,
+        "after_skilled_wage_g_barley": 642.0000000000002
+      }
+    },
+    {
+      "item": "knife",
+      "existing": {
+        "input_g_barley": 1724,
+        "hours": 0.6000000000000001,
+        "gross_margin_g_barley": 776,
+        "after_skilled_wage_g_barley": -124.00000000000011
+      },
+      "candidate": {
+        "input_g_barley": 2004,
+        "hours": 0.6000000000000001,
+        "gross_margin_g_barley": 1296,
+        "after_skilled_wage_g_barley": 395.9999999999999
+      }
+    }
+  ]
+}

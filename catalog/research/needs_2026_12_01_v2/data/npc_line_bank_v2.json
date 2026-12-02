@@ -1,0 +1,957 @@
+{
+  "schema_version": 1,
+  "status": "Proposed original writing",
+  "runtime_adoption": false,
+  "engine_selects_speech": true,
+  "replaces_default": false,
+  "entries": [
+    {
+      "id": "G2-L2-001",
+      "trait_style": "generosity",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "I can offer that part. Ask again before taking more.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-002",
+      "trait_style": "generosity",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "No. Helping once doesn't make the rest mine.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-003",
+      "trait_style": "generosity",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "I was told about it. I wasn't there.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-004",
+      "trait_style": "generosity",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Ask before you pass my offer on.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-005",
+      "trait_style": "generosity",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "What help do you actually want?",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-006",
+      "trait_style": "generosity",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "I'd like to put it right. Hear the offer first.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-007",
+      "trait_style": "diligence",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "Show me where the agreed work stops.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-008",
+      "trait_style": "diligence",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "I won't call it done while that part is unfinished.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-009",
+      "trait_style": "diligence",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "I checked this part, not the rest.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-010",
+      "trait_style": "diligence",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "If the work changes, ask again.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-011",
+      "trait_style": "diligence",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "I can take a defined part of the job.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-012",
+      "trait_style": "diligence",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "I'll go through what I actually did.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-013",
+      "trait_style": "caution",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "Let me hear the terms before committing.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-014",
+      "trait_style": "caution",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "No. There are questions I need answered.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-015",
+      "trait_style": "caution",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "That's the report I received. I can't confirm it myself.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-016",
+      "trait_style": "caution",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Leave me a way to ask if conditions change.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-017",
+      "trait_style": "caution",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "I can discuss help once we know what's involved.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-018",
+      "trait_style": "caution",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "Let's settle what we know before promising more.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-019",
+      "trait_style": "sociability",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "Let's hear what each person is being asked to do.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-020",
+      "trait_style": "sociability",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "No, but we can finish the conversation.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-021",
+      "trait_style": "sociability",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "You can ask them for their own account.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-022",
+      "trait_style": "sociability",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Ask the others directly. I don't answer for them.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-023",
+      "trait_style": "sociability",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "Would company help, or would you rather have space?",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-024",
+      "trait_style": "sociability",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "I'd rather speak with you than exchange guesses through somebody else.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-025",
+      "trait_style": "pride",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "Put my name against the part I accept.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-026",
+      "trait_style": "pride",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "Don't use my name for work I didn't agree to.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-027",
+      "trait_style": "pride",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "Say where that account came from.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-028",
+      "trait_style": "pride",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Don't promise my work to someone else.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-029",
+      "trait_style": "pride",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "I'll offer my work and leave you credit for yours.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-030",
+      "trait_style": "pride",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "I can answer for my part without taking blame for everything.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-031",
+      "trait_style": "courage",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "Tell me the risk and what you're asking.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-032",
+      "trait_style": "courage",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "No. This isn't a promise about the next risk either.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-033",
+      "trait_style": "courage",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "I'll say what I saw without making the gaps sound smaller.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-034",
+      "trait_style": "courage",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "I'll stand by my answer. You can ask another question.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-035",
+      "trait_style": "courage",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "If I take it on, we agree when we can stop.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-036",
+      "trait_style": "courage",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "You can tell me the complaint without fighting to be heard.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-037",
+      "trait_style": "honesty",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "I'll say what I can promise and what I can't.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-038",
+      "trait_style": "honesty",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "No. I don't want to dress that up as a delay.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-039",
+      "trait_style": "honesty",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "That is what I was told, not what I witnessed.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-040",
+      "trait_style": "honesty",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Keep my words with the limits I gave.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-041",
+      "trait_style": "honesty",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "I can offer this part. I haven't agreed to the rest.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-042",
+      "trait_style": "honesty",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "I said something I couldn't support. I want to correct it.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-043",
+      "trait_style": "temper",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "Tell me plainly what you want.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-044",
+      "trait_style": "temper",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "No. I'm not taking that on.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-045",
+      "trait_style": "temper",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "I'm annoyed. That doesn't give me better evidence.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-046",
+      "trait_style": "temper",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Let me finish before answering for me.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-047",
+      "trait_style": "temper",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "Discuss it with me before volunteering me.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-048",
+      "trait_style": "temper",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "I want to answer one complaint without making another.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-049",
+      "trait_style": "ambition",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "State the work and its share before I accept.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-050",
+      "trait_style": "ambition",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "No. That would keep me from work I've chosen.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-051",
+      "trait_style": "ambition",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "A confident account still needs a source.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-052",
+      "trait_style": "ambition",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Ask about the next job. Don't assign it because I did this one.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-053",
+      "trait_style": "ambition",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "I can discuss a part if we agree what comes of it.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-054",
+      "trait_style": "ambition",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "I want to work together again. This needs settling first.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-055",
+      "trait_style": "piety",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "I have an observance to keep. We need another time.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision.",
+        "Actual belief/practice is relevant; a piety score supplies no faith/calendar."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-056",
+      "trait_style": "piety",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "I won't make that promise in my faith's name.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision.",
+        "Actual belief/practice is relevant; a piety score supplies no faith/calendar."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-057",
+      "trait_style": "piety",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "Belief doesn't tell me what happened in a room I didn't see.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision.",
+        "Actual belief/practice is relevant; a piety score supplies no faith/calendar."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-058",
+      "trait_style": "piety",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Ask what I observe before planning around it.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision.",
+        "Actual belief/practice is relevant; a piety score supplies no faith/calendar."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-059",
+      "trait_style": "piety",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "I can offer help within the commitment I've described.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision.",
+        "Actual belief/practice is relevant; a piety score supplies no faith/calendar."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-060",
+      "trait_style": "piety",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "I'd like to make amends in a way that means something to you.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision.",
+        "Actual belief/practice is relevant; a piety score supplies no faith/calendar."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-061",
+      "trait_style": "loyalty",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "I'll keep the promise I made, within its terms.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision.",
+        "Referenced relationship/promise actually exists and is known to the speaker."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-062",
+      "trait_style": "loyalty",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "Helping you doesn't let me promise somebody else's work.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision.",
+        "Referenced relationship/promise actually exists and is known to the speaker."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-063",
+      "trait_style": "loyalty",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "I trust them. That isn't the same as seeing it.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision.",
+        "Referenced relationship/promise actually exists and is known to the speaker."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-064",
+      "trait_style": "loyalty",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Ask before using our relationship to answer for me.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision.",
+        "Referenced relationship/promise actually exists and is known to the speaker."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-065",
+      "trait_style": "loyalty",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "I can offer my part. The others choose theirs.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision.",
+        "Referenced relationship/promise actually exists and is known to the speaker."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-066",
+      "trait_style": "loyalty",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "I want to keep the relationship and name what went wrong.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision.",
+        "Referenced relationship/promise actually exists and is known to the speaker."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-067",
+      "trait_style": "curiosity",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "Tell me how the work is meant to go.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-068",
+      "trait_style": "curiosity",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "I want an answer before agreeing to the experiment.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-069",
+      "trait_style": "curiosity",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "That leaves a question. It doesn't answer it.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-070",
+      "trait_style": "curiosity",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Let me ask without treating the question as agreement.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-071",
+      "trait_style": "curiosity",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "I can discuss looking into it if we agree what can be inspected.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-072",
+      "trait_style": "curiosity",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "Can we find where our accounts began to differ?",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-073",
+      "trait_style": "patience",
+      "mood": "calm",
+      "situation": "work_offer",
+      "text": "We can take the terms one part at a time.",
+      "conditions": [
+        "Engine selected a real compatible work offer; the speaker can express these limits.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-074",
+      "trait_style": "patience",
+      "mood": "wary",
+      "situation": "refusal",
+      "text": "No. Taking time to answer hasn't changed that.",
+      "conditions": [
+        "Engine selected this speaker's refusal, with any reason grounded in their actual information.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-075",
+      "trait_style": "patience",
+      "mood": "thoughtful",
+      "situation": "uncertain_report",
+      "text": "We can leave it unconfirmed while we ask.",
+      "conditions": [
+        "Speaker has exactly the stated observation/report scope; uncertainty is not a hidden global fact.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-076",
+      "trait_style": "patience",
+      "mood": "irritated",
+      "situation": "boundary",
+      "text": "Wait for my answer before recording one.",
+      "conditions": [
+        "Engine selected this boundary statement; no new rights or outcome created.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-077",
+      "trait_style": "patience",
+      "mood": "hopeful",
+      "situation": "help_offer",
+      "text": "I can stay for the part I've agreed to.",
+      "conditions": [
+        "Engine selected discussion or an optional offer of help; no fulfillment implied.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    },
+    {
+      "id": "G2-L2-078",
+      "trait_style": "patience",
+      "mood": "embarrassed",
+      "situation": "repair_relation",
+      "text": "We needn't settle every part in one conversation.",
+      "conditions": [
+        "Referenced dispute/admission/promise is legitimately known and separately selected.",
+        "Style tags never force a decision."
+      ],
+      "effects_granted": []
+    }
+  ]
+}

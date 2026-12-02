@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "id": "fulcrum-production-1",
+  "status": "authored approximations for play; not historical calibration",
+  "note": "Each process runs for one worker-hour in its building, with its tools, turning inputs into outputs. Producers make goods while they hold inputs and their stock of the output is below its target; they buy inputs from whoever has them spare and sell outputs for money.",
+  "processes": {
+    "grind": {
+      "job": "miller",
+      "building": "watermill",
+      "inputs_any": {
+        "grain": [
+          "wheat",
+          "rye",
+          "barley",
+          "oats"
+        ]
+      },
+      "input_g": 60000,
+      "output": "flour",
+      "output_g": 51000,
+      "tools": [],
+      "target_g": 300000,
+      "note": "About 85% extraction; a watermill grinds about 60 kg an hour."
+    },
+    "bake": {
+      "job": "baker",
+      "building": "bakehouse",
+      "inputs": {
+        "flour": 20000,
+        "brush": 15000
+      },
+      "output": "bread",
+      "output_g": 28000,
+      "tools": [],
+      "target_g": 120000,
+      "note": "1 kg flour gives about 1.4 kg bread; brushwood fuels the oven."
+    },
+    "malt": {
+      "job": "brewer",
+      "building": "brewhouse",
+      "inputs": {
+        "barley": 20000
+      },
+      "output": "malt",
+      "output_g": 16000,
+      "tools": [],
+      "target_g": 80000
+    },
+    "brew": {
+      "job": "brewer",
+      "building": "brewhouse",
+      "inputs": {
+        "malt": 10000,
+        "brush": 10000
+      },
+      "output": "ale",
+      "output_g": 40000,
+      "tools": [],
+      "target_g": 400000,
+      "note": "About 4 litres of ale per kg of malt."
+    },
+    "char": {
+      "job": "collier",
+      "building": "charcoal_clamp",
+      "inputs": {
+        "timber": 50000
+      },
+      "output": "charcoal",
+      "output_g": 10000,
+      "tools": [
+        "axe"
+      ],
+      "target_g": 200000,
+      "note": "About 5 kg of wood per kg of charcoal."
+    },
+    "saw": {
+      "job": "carpenter",
+      "building": "carpentry",
+      "inputs": {
+        "timber": 25000
+      },
+      "output": "plank",
+      "output_g": 15000,
+      "byproducts": {
+        "wood": 5000
+      },
+      "tools": [
+        "axe"
+      ],
+      "target_g": 500000
+    },
+    "quarry": {
+      "job": "quarryman",
+      "building": "quarry",
+      "inputs": {},
+      "output": "stone",
+      "output_g": 150000,
+      "tools": [
+        "spade"
+      ],
+      "target_g": 20000000
+    },
+    "dress": {
+      "job": "mason",
+      "building": "quarry",
+      "inputs": {
+        "stone": 60000
+      },
+      "output": "dressed_stone",
+      "output_g": 40000,
+      "tools": [],
+      "target_g": 10000000
+    },
+    "forge": {
+      "job": "smith",
+      "building": "smithy",
+      "makes_items": [
+        "axe",
+        "billhook",
+        "spade",
+        "sickle",
+        "knife"
+      ],
+      "charcoal_g_per_kg_iron": 4000,
+      "labour_seconds_per_kg_iron": 10800,
+      "tools": [],
+      "target_items": 3,
+      "note": "Items take their recipe's materials plus charcoal; demand comes from worn-out and missing tools."
+    },
+    "dairy": {
+      "job": "dairymaid",
+      "building": "dairy",
+      "inputs": {
+        "milk": 10000,
+        "salt": 300
+      },
+      "output": "cheese",
+      "output_g": 1000,
+      "byproducts": {
+        "butter": 300
+      },
+      "tools": [],
+      "target_g": 60000,
+      "note": "About 10 litres of milk per kg of hard cheese."
+    },
+    "butcher": {
+      "job": "butcher",
+      "building": "butchers_shop",
+      "inputs": {
+        "fresh_meat": 20000,
+        "salt": 3000
+      },
+      "output": "salt_pork",
+      "output_g": 17000,
+      "tools": [
+        "knife"
+      ],
+      "target_g": 150000,
+      "note": "Salting fresh meat to keep."
+    },
+    "tan": {
+      "job": "tanner",
+      "building": "tannery",
+      "inputs": {
+        "hide": 10000,
+        "bark": 20000
+      },
+      "output": "leather",
+      "output_g": 5000,
+      "tools": [
+        "knife"
+      ],
+      "target_g": 60000
+    },
+    "spin": {
+      "job": "weaver",
+      "building": "weaving_shed",
+      "inputs": {
+        "wool": 500
+      },
+      "output": "yarn",
+      "output_g": 450,
+      "tools": [],
+      "target_g": 20000
+    },
+    "weave": {
+      "job": "weaver",
+      "building": "weaving_shed",
+      "inputs": {
+        "yarn": 600
+      },
+      "output": "cloth",
+      "output_g": 550,
+      "tools": [],
+      "target_g": 30000
+    }
+  },
+  "upkeep": {
+    "homes": true,
+    "condition_max": 10000,
+    "decay_per_day": 27,
+    "repair_below": 7000,
+    "leaky_below": 4000,
+    "ruinous_below": 1500,
+    "note": "Condition in hundredths of a percent. A home loses about all its condition in a year without upkeep; repair spends its yearly upkeep (materials and labour) in proportion to the condition restored. Below 40% food spoils twice as fast; below 15% the home is ruinous."
+  },
+  "handyman": {
+    "job": "handyman",
+    "building": "handyman_yard",
+    "speed_percent": 200,
+    "note": "A handyman repairs others' homes at twice a household's pace, paid a skilled day wage plus materials."
+  },
+  "wages_in_barley_g_per_day": {
+    "labourer": 6000,
+    "skilled": 12000,
+    "note": "About 1½d and 3d a day at medieval English prices."
+  },
+  "community_work": {
+    "status": "adopted by the user 1 December 2026 (monthly work day plus paid labourers); the specific day, hours, food threshold and hiring limit are Claude's numbers for the user to review",
+    "work_day_every_days": 30,
+    "work_day_offset_days": 20,
+    "hours": [
+      8,
+      16
+    ],
+    "work_day_min_food_days_x10": 50,
+    "repair_below": 7000,
+    "labourer_wage": "labourer",
+    "labourers_max_per_day": 4,
+    "labourer_household_food_days_x10_below": 200,
+    "note": "workday-1: once a month (day 20 of each 30, five days after the council meets) the settlement's leader calls a work day when community buildings are below 70% or community building projects are open. Each household holding at least 5 days of food sends its most diligent able adult, unpaid, from 8 to 16. labour-hire-1: on other days, while a community project is open or a community building is below 50% (work the monthly day is not keeping up with) and the treasury can pay, the leader hires up to 4 able adults from households with under 20 days of food (or poor households) paid in money, never food: a labourer's day wage (the published value of 6 kg of barley, 1½d in the medieval English setting) for the hours worked, from the treasury at the end of the working day. Both kinds of worker repair the worst community building first (materials bought by the treasury, or gathered by the worker), then work on open community projects.",
+    "labourers_for_repairs_below": 5000
+  },
+  "local_supply": {
+    "lime": {
+      "inputs_g_per_kg": {
+        "stone": 1800,
+        "brush": 1000
+      },
+      "labour_seconds_per_kg": 180,
+      "note": "User decision 1 December 2026: lime is burned locally in a kiln from stone and fuel. The figures are Claude's, for the user and research (G1.6) to review: about 1.8 kg of limestone and 1 kg of brushwood per kg of quicklime (burning drives off a little under half the stone's weight), and 3 minutes of loading, tending and drawing the kiln per kg. Whoever needs lime gathers the stone and fuel and burns it, paying in labour time."
+    }
+  }
+}

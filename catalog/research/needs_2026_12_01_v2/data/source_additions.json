@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "S26",
+      "author": "Walter of Henley / anonymous manorial treatises; Fordham University edition",
+      "title": "Manorial Management and Organization, c.1275",
+      "year": "c.1275",
+      "url": "https://sourcebooks.web.fordham.edu/source/1275manors1.asp",
+      "locator": "Reaping; Plowing; Steward",
+      "limits": "Prescriptive earlier comparator; local acres and working days vary.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S27",
+      "author": "IPCC",
+      "title": "Emission Factor Database, Lime Production 2.A.2",
+      "year": "2006 and later database",
+      "url": "https://www.ipcc-nggip.iges.or.jp/EFDB/find_ef.php?ipcc_code=2.A.2&ipcc_level=2",
+      "locator": "EF 23028; Volume 3 Chapter 2 equation 2.8",
+      "limits": "Chemical comparator, not medieval kiln throughput.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S28",
+      "author": "James A. Galloway, Derek Keene and Margaret Murphy",
+      "title": "Fuelling the city: production and distribution of firewood and fuel in London's region, 1290–1400",
+      "year": "1996",
+      "url": "https://www.academia.edu/166759078/Fuelling_the_City_Production_and_Distribution_of_Firewood_and_Fuel_in_Londons_Region_1290_1400",
+      "locator": "Economic History Review 49(3), pp.447–472; fuel-demand estimate",
+      "limits": "City-wide reconstruction partly using later coal data; includes industrial fuel. Paper's ton convention unresolved.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S29",
+      "author": "Walter Scheidel, Elijah Meeks and Jonathan Weiland",
+      "title": "ORBIS: The Stanford Geospatial Network Model of the Roman World, version 1.0",
+      "year": "2012",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/ETUDESarchivees/MedNavigationRoutes/ORBIS-Scheidel2012.pdf",
+      "locator": "Printed/PDF p.20",
+      "limits": "Authors' transport model, read via mirror; not instantaneous speed or medieval observations.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S30",
+      "author": "DMNES editors",
+      "title": "John",
+      "year": "ongoing; accessed 2026-12-01",
+      "url": "https://dmnes.org/name/John",
+      "locator": "Country/language blocks and record locators in names_v2.json",
+      "limits": "Attestations, not representative population frequencies; grammatical case and byname context matter.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S31",
+      "author": "DMNES editors",
+      "title": "William",
+      "year": "ongoing; accessed 2026-12-01",
+      "url": "https://dmnes.org/name/William",
+      "locator": "Country/language blocks and record locators in names_v2.json",
+      "limits": "Attestations, not representative population frequencies; grammatical case and byname context matter.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S32",
+      "author": "DMNES editors",
+      "title": "Joan",
+      "year": "ongoing; accessed 2026-12-01",
+      "url": "https://dmnes.org/name/Joan",
+      "locator": "Country/language blocks and record locators in names_v2.json",
+      "limits": "Attestations, not representative population frequencies; grammatical case and byname context matter.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S33",
+      "author": "DMNES editors",
+      "title": "Agnes",
+      "year": "ongoing; accessed 2026-12-01",
+      "url": "https://dmnes.org/name/Agnes",
+      "locator": "Country/language blocks and record locators in names_v2.json",
+      "limits": "Attestations, not representative population frequencies; grammatical case and byname context matter.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S34",
+      "author": "DMNES editors",
+      "title": "Alice",
+      "year": "ongoing; accessed 2026-12-01",
+      "url": "https://dmnes.org/name/Alice",
+      "locator": "Country/language blocks and record locators in names_v2.json",
+      "limits": "Attestations, not representative population frequencies; grammatical case and byname context matter.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S35",
+      "author": "DMNES editors",
+      "title": "Margaret",
+      "year": "ongoing; accessed 2026-12-01",
+      "url": "https://dmnes.org/name/Margaret",
+      "locator": "Country/language blocks and record locators in names_v2.json",
+      "limits": "Attestations, not representative population frequencies; grammatical case and byname context matter.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S36",
+      "author": "DMNES editors",
+      "title": "Katherine",
+      "year": "ongoing; accessed 2026-12-01",
+      "url": "https://dmnes.org/name/Katherine",
+      "locator": "Country/language blocks and record locators in names_v2.json",
+      "limits": "Attestations, not representative population frequencies; grammatical case and byname context matter.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S37",
+      "author": "NIST",
+      "title": "Guide to the SI, Appendix B.8: Conversion Factors",
+      "year": "online; accessed 2026-12-01",
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8",
+      "locator": "foot entry; area computed using 43,560 square international feet",
+      "limits": "The table's acre entry uses the U.S. survey foot. Our explicit normalization instead uses the international foot, 0.3048 m. Neither defines a medieval customary acre.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S38",
+      "author": "Parco Archeologico di Pompei; Veronica Cicalò, Marta Lanzini, Chiara Maria Piccoli",
+      "title": "Pompei: Museo per tutti guide",
+      "year": "2024",
+      "url": "https://pompeiisites.org/wp-content/uploads/Pompei-ING-LR-link.pdf",
+      "locator": "Printed pp.68 and 73, named establishments",
+      "limits": "Names only. No guide prose, photographs, pictograms or logos imported.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S39",
+      "author": "Parco Archeologico di Pompei",
+      "title": "Eumachia",
+      "year": "online; accessed 2026-12-01",
+      "url": "https://pompeiisites.org/en/exhibitions-and-events/eumachia-en/",
+      "locator": "Dedicatory inscription",
+      "limits": "Elite individuals supply naming evidence, not a representative social sample.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S40",
+      "author": "Parco Archeologico di Pompei",
+      "title": "Mamia",
+      "year": "online; accessed 2026-12-01",
+      "url": "https://pompeiisites.org/en/exhibitions-and-events/mamia-en/",
+      "locator": "Schola tomb, early first century CE",
+      "limits": "Named individual, not a general social-status model.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S41",
+      "author": "Parco Archeologico di Pompei",
+      "title": "Julia Felix",
+      "year": "online; accessed 2026-12-01",
+      "url": "https://pompeiisites.org/en/exhibitions-and-events/julia-felix/",
+      "locator": "Title and historical identity",
+      "limits": "First-person voice is modern interpretation; only the historical name is used.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S42",
+      "author": "University of Nottingham, Manuscripts and Special Collections",
+      "title": "Dating by Religious Feast Day",
+      "year": "online; accessed 2026-12-01",
+      "url": "https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/datingdocuments/feastday.aspx",
+      "locator": "Quitclaim Ne D 2002, 1325; English quarter-day list",
+      "limits": "English archival dating, not a universal French liturgy.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    },
+    {
+      "id": "S43",
+      "author": "Worshipful Company of Brewers, archivist",
+      "title": "A Rose Garland at Midsummer",
+      "year": "2018",
+      "url": "https://www.brewershall.co.uk/news/a-rose-garland-at-midsummer",
+      "locator": "1291 deed and subsequent Hall accounts",
+      "limits": "One property's obligation. The article's inconsistent 80-mark money conversion is not imported.",
+      "accessed": "2026-12-01",
+      "evidence_scope": "opened source or specified passage; source is not permission to change rules"
+    }
+  ]
+}

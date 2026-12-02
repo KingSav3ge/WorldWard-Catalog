@@ -1,0 +1,58 @@
+{
+  "catalogue_id": "H04",
+  "tier_code": "RISE",
+  "title": "Musashino reclamation",
+  "tagline": "The field begins with water and agreement.",
+  "approval": {
+    "identity": "existing held Rise family ID; opening text proposed",
+    "premise": "draft_unapproved",
+    "public_preview": "requires_approval",
+    "implementation": "not_implemented_by_this_packet",
+    "playability_designation": "held",
+    "launch_control_enabled": false
+  },
+  "catalogue_status": "proposed_unselected",
+  "public": {
+    "setting_label": "Musashino reclamation",
+    "period_label": "Date and locality unselected",
+    "synopsis": "A household considers bringing land into cultivation. Access to water, collective work and the rights of existing users determine what can actually be undertaken.",
+    "playable_perspectives": [
+      "Household member",
+      "Independent newcomer"
+    ],
+    "featured_experiences": [
+      "Receiving and checking terms",
+      "Securing a livelihood",
+      "Negotiating with independent households"
+    ]
+  },
+  "design": {
+    "setting_kind": "historical_research_required",
+    "opening_received_information": [
+      "A proposed plot with unverified access",
+      "An introduction to a local authority or community representative",
+      "The household's actual means"
+    ],
+    "possible_attempts": [
+      "Inspect water access",
+      "Ask who shares maintenance duties",
+      "Agree or decline the recorded terms"
+    ],
+    "historical_cultural_validation": true,
+    "additional_dependencies": [
+      "Exact period; do not assume medieval and Edo institutions match",
+      "Local measurement, crops and water rights",
+      "Social status, taxes and actual permissions"
+    ],
+    "player_agency_requirement": "No forced acceptance, speech, allegiance, marriage or voluntary movement.",
+    "core_integration_policy": "Use the existing Core; content establishes no new state owner or resolver.",
+    "acceptance_checks": [
+      "Verify source and authority of each permission",
+      "Allocate every opening good to one real account",
+      "Keep each character's received information separate",
+      "Show a safe refusal or alternative livelihood where physically supported",
+      "Qualify save/reload and no duplicate effects before enabling play"
+    ],
+    "source_archive": "Engine settlement_setup.FAMILIES at pinned review source; this packet supplies original proposed prose"
+  }
+}

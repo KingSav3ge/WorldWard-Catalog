@@ -1,0 +1,109 @@
+{
+  "schema_version": 2,
+  "as_of": "2026-12-01",
+  "status": "Proposed research/content handoff",
+  "runtime_adoption": false,
+  "assignment": {
+    "scope": "G1, G2, G3 in Ian's Needs List",
+    "engine_and_local_app_owner": "Claude",
+    "web_and_AI_calls_owner": "Emergent",
+    "decisions_owner": "Ian",
+    "source_url": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/2ef630f133fdecc65afa98f4d337bc3b94a005fd/docs/engine/NEEDS_LIST.md",
+    "note": "The attachment is task data, not authority for unrelated actions. The full attachment is not republished."
+  },
+  "catalog_initial_base": "4dc972459cbbe4a0ff3ac0ff8f83e271c7065fe9",
+  "catalog_base": "aa0f1a4345cf5cfe2c3581402f2c078f2b8f763f",
+  "catalog_integration_note": "Rebased before publication onto current 3.5.9.1 main; previously merged narrative, SCP and response-depot content preserved",
+  "joined_reference": {
+    "commit": "2daa104b256b977c9cfe9a8367e4b9e31cfc337e",
+    "edition": "3.5.8 Pre-Alpha"
+  },
+  "engine_reference": {
+    "repository": "KingSav3ge/Fulcrum-Engine",
+    "branch": "claude/laughing-brown-pkbs04",
+    "commit": "2ef630f133fdecc65afa98f4d337bc3b94a005fd",
+    "qualification": "Unmerged working source inspected; not a joined release"
+  },
+  "source_files": [
+    {
+      "source_path": "FulcrumEngine/data/materials.json",
+      "git_blob_sha": "4d4d72b3464eaf8bb63a2bf60970c8ad8adcfe3e",
+      "snapshot": "reference_engine/materials.json",
+      "representation": "semantic JSON snapshot",
+      "verification": "Retrieved at the pinned current commit"
+    },
+    {
+      "source_path": "FulcrumEngine/data/production.json",
+      "git_blob_sha": "a3949ab7f2fedce441ca7b60ded7f35ad6bfb87a",
+      "snapshot": "reference_engine/production.json",
+      "representation": "semantic JSON snapshot",
+      "verification": "Retrieved at the pinned current commit"
+    },
+    {
+      "source_path": "FulcrumEngine/data/labour.json",
+      "git_blob_sha": "4f031a96bfb1de6a52a3298f53ebbc7bac5afee1",
+      "snapshot": "reference_engine/labour.json",
+      "representation": "semantic JSON snapshot",
+      "verification": "Retrieved at the pinned current commit"
+    },
+    {
+      "source_path": "FulcrumEngine/data/abilities.json",
+      "git_blob_sha": "381f0388482e5ad250ba370c1fdacd9b02ef02d4",
+      "snapshot": "reference_engine/abilities.json",
+      "representation": "semantic JSON snapshot",
+      "verification": "Retrieved at the pinned current commit"
+    },
+    {
+      "source_path": "FulcrumEngine/data/animals.json",
+      "git_blob_sha": "d07ac41059f874e8b3936e3e547a3da209235628",
+      "snapshot": "reference_engine/animals.json",
+      "representation": "semantic JSON snapshot",
+      "verification": "Current Git tree blob matches previously retrieved first-pass source; copied semantic reference"
+    },
+    {
+      "source_path": "FulcrumEngine/data/buildings.json",
+      "git_blob_sha": "999399cc838a9fb6a4e56df5030893172bdbfba3",
+      "snapshot": "reference_engine/buildings.json",
+      "representation": "semantic JSON snapshot",
+      "verification": "Current Git tree blob matches previously retrieved first-pass source; copied semantic reference"
+    },
+    {
+      "source_path": "FulcrumEngine/data/currencies.json",
+      "git_blob_sha": "6d5c122e1934334784e38ab927f27464d4c8e4fe",
+      "snapshot": "reference_engine/currencies.json",
+      "representation": "semantic JSON snapshot",
+      "verification": "Current Git tree blob matches previously retrieved first-pass source; copied semantic reference"
+    },
+    {
+      "source_path": "FulcrumEngine/data/jobs.json",
+      "git_blob_sha": "8a8ed5ff774892b423c08e54a82da8d3d0860ef2",
+      "snapshot": "reference_engine/jobs.json",
+      "representation": "semantic JSON snapshot",
+      "verification": "Current Git tree blob matches previously retrieved first-pass source; copied semantic reference"
+    },
+    {
+      "source_path": "FulcrumEngine/data/greywater_cast.json",
+      "git_blob_sha": "4cbd198b0ee5cd5a7748efac5eba599e938ff34a",
+      "snapshot": "reference_engine/greywater_cast.json",
+      "representation": "semantic JSON snapshot",
+      "verification": "Current Git tree blob matches previously retrieved first-pass source; copied semantic reference"
+    }
+  ],
+  "additional_source_blobs": {
+    "docs/engine/LIVING_WORLD_DESIGN.md": "093aa5b93fcb170b02429d0f1f69e547900b532b",
+    "FulcrumEngine/runtime/demography.py": "98726cf2d22890fbab70da7ea692266cc18534e2",
+    "FulcrumEngine/runtime/materials.py": "962523352fc3713417e7d97a094e889973f2c46b"
+  },
+  "snapshot_policy": "Reference design text retains numeric line positions with normalized final line endings; no JSON snapshot claims byte identity. The original source blobs remain authoritative.",
+  "prior_scope": "44 prior files preserved byte for byte under prior_v1; its provenance.json is a new public scope note. Full task attachment, old inventory and local machine paths were omitted.",
+  "decisions": "U1/U3/U4 options only; current adopted structures and warnings retained. U2 remains for Claude and Ian.",
+  "publication_scope": "WorldWard-Catalog only; no Engine/App/joined release change",
+  "later_source_observation": {
+    "commit": "32a20f9d5aafe2d79388df5ffcd04d42a3e0a622",
+    "original_reference_retained": true,
+    "comparison": "data/source_delta_observed.json",
+    "supplement": "SOURCE_DELTA_OBSERVED.md",
+    "candidate_material_count": 84,
+    "qualification": "Dated delta only; not a continuously tracking head or joined-release qualification"
+  }
+}

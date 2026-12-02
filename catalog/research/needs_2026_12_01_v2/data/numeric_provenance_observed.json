@@ -1,0 +1,3316 @@
+{
+  "base_engine_commit": "32a20f9d5aafe2d79388df5ffcd04d42a3e0a622",
+  "values": [
+    {
+      "file": "reference_observed/materials.json",
+      "path": "schema_version",
+      "value": 1,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.barley.food.kcal_per_kg",
+      "value": 3500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.barley.food.shelf_life_days",
+      "value": 365,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.barley.food.spoil_bp_per_day",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.wheat.food.kcal_per_kg",
+      "value": 3300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.wheat.food.shelf_life_days",
+      "value": 365,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.wheat.food.spoil_bp_per_day",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.oats.food.kcal_per_kg",
+      "value": 3800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.oats.food.shelf_life_days",
+      "value": 365,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.oats.food.spoil_bp_per_day",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.pulses.food.kcal_per_kg",
+      "value": 3400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.pulses.food.shelf_life_days",
+      "value": 540,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.pulses.food.spoil_bp_per_day",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.flour.food.kcal_per_kg",
+      "value": 3400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.flour.food.shelf_life_days",
+      "value": 120,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.flour.food.spoil_bp_per_day",
+      "value": 20,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.forage.food.kcal_per_kg",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.forage.food.shelf_life_days",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.forage.food.spoil_bp_per_day",
+      "value": 2500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.rye.food.kcal_per_kg",
+      "value": 3400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.rye.food.shelf_life_days",
+      "value": 365,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.rye.food.spoil_bp_per_day",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.cabbage.food.kcal_per_kg",
+      "value": 250,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.cabbage.food.shelf_life_days",
+      "value": 14,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.cabbage.food.spoil_bp_per_day",
+      "value": 500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.onions.food.kcal_per_kg",
+      "value": 400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.onions.food.shelf_life_days",
+      "value": 120,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.onions.food.spoil_bp_per_day",
+      "value": 40,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.turnips.food.kcal_per_kg",
+      "value": 280,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.turnips.food.shelf_life_days",
+      "value": 90,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.turnips.food.spoil_bp_per_day",
+      "value": 60,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.apples.food.kcal_per_kg",
+      "value": 520,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.apples.food.shelf_life_days",
+      "value": 120,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.apples.food.spoil_bp_per_day",
+      "value": 60,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.cheese.food.kcal_per_kg",
+      "value": 3700,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.cheese.food.shelf_life_days",
+      "value": 180,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.cheese.food.spoil_bp_per_day",
+      "value": 10,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.butter.food.kcal_per_kg",
+      "value": 7000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.butter.food.shelf_life_days",
+      "value": 120,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.butter.food.spoil_bp_per_day",
+      "value": 30,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.eggs.food.kcal_per_kg",
+      "value": 1450,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.eggs.food.shelf_life_days",
+      "value": 21,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.eggs.food.spoil_bp_per_day",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.salt_pork.food.kcal_per_kg",
+      "value": 2600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.salt_pork.food.shelf_life_days",
+      "value": 270,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.salt_pork.food.spoil_bp_per_day",
+      "value": 5,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.fresh_meat.food.kcal_per_kg",
+      "value": 2200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.fresh_meat.food.shelf_life_days",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.fresh_meat.food.spoil_bp_per_day",
+      "value": 3000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.dried_fish.food.kcal_per_kg",
+      "value": 2900,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.dried_fish.food.shelf_life_days",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.dried_fish.food.spoil_bp_per_day",
+      "value": 5,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.honey.food.kcal_per_kg",
+      "value": 3000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.honey.food.shelf_life_days",
+      "value": 1000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.honey.food.spoil_bp_per_day",
+      "value": 0,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.bread.food.kcal_per_kg",
+      "value": 2500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.bread.food.shelf_life_days",
+      "value": 5,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.bread.food.spoil_bp_per_day",
+      "value": 2000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.milk.food.kcal_per_kg",
+      "value": 640,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.milk.food.shelf_life_days",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.milk.food.spoil_bp_per_day",
+      "value": 5000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.ale.food.kcal_per_kg",
+      "value": 450,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.ale.food.shelf_life_days",
+      "value": 10,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.ale.food.spoil_bp_per_day",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.meat_pie.food.kcal_per_kg",
+      "value": 3100,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.meat_pie.food.shelf_life_days",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.meat_pie.food.spoil_bp_per_day",
+      "value": 2500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.apple_pie.food.kcal_per_kg",
+      "value": 2450,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.apple_pie.food.shelf_life_days",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.apple_pie.food.spoil_bp_per_day",
+      "value": 2500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.honey_cake.food.kcal_per_kg",
+      "value": 3450,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.honey_cake.food.shelf_life_days",
+      "value": 10,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "materials.honey_cake.food.spoil_bp_per_day",
+      "value": 800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "daily_need_kcal.adult_heavy",
+      "value": 3200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "daily_need_kcal.adult",
+      "value": 2500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "daily_need_kcal.adult_idle",
+      "value": 2000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "daily_need_kcal.child",
+      "value": 1600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "daily_need_kcal.small_child",
+      "value": 1100,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "daily_need_kcal.elder",
+      "value": 2000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "meals_per_day",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "hunger.fed_at_least",
+      "value": 90,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "hunger.hungry_below",
+      "value": 70,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "hunger.weak_below",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "hunger.weak_after_days",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "hunger.hungry_work_pace_percent",
+      "value": 75,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "starvation.ill_after_days_below_weak",
+      "value": 5,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "starvation.recover_days_at_full",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "starvation.death_after_days_ill_below_weak",
+      "value": 10,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "starvation.warn_days_before_death",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.lean_to.capacity_people",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.lean_to.materials_g.timber",
+      "value": 80000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.lean_to.materials_g.brush",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.lean_to.labour_seconds",
+      "value": 28800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hut.capacity_people",
+      "value": 5,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hut.materials_g.timber",
+      "value": 450000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hut.materials_g.wattle",
+      "value": 250000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hut.materials_g.earth",
+      "value": 2500000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hut.materials_g.thatch",
+      "value": 700000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hut.labour_seconds",
+      "value": 576000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hut_footing.materials_g.stone",
+      "value": 2000000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hut_footing.labour_seconds",
+      "value": 108000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.fence_10m.materials_g.timber",
+      "value": 25000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.fence_10m.materials_g.wattle",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.fence_10m.labour_seconds",
+      "value": 21600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.granary.materials_g.timber",
+      "value": 200000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.granary.materials_g.thatch",
+      "value": 150000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.granary.labour_seconds",
+      "value": 144000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.plot.area_m2",
+      "value": 100,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.plot.labour_seconds",
+      "value": 43200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hearth.materials_g.stone",
+      "value": 300000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hearth.materials_g.earth",
+      "value": 100000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "structures.hearth.labour_seconds",
+      "value": 21600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.fell_timber.real_g_per_hour",
+      "value": 25000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.fell_timber.play_g_per_hour",
+      "value": 40000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.cut_wattle.real_g_per_hour",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.cut_wattle.play_g_per_hour",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.cut_thatch.real_g_per_hour",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.cut_thatch.play_g_per_hour",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.dig_earth.real_g_per_hour",
+      "value": 400000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.dig_earth.play_g_per_hour",
+      "value": 400000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.gather_stone.real_g_per_hour",
+      "value": 150000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.gather_stone.play_g_per_hour",
+      "value": 150000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.forage.real_g_per_hour",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.forage.play_g_per_hour",
+      "value": 600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.grind_flour.real_g_per_hour",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.grind_flour.play_g_per_hour",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.gather_fuel.real_g_per_hour",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.gather_fuel.play_g_per_hour",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.make_hay.real_g_per_hour",
+      "value": 40000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.make_hay.play_g_per_hour",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.strip_bark.real_g_per_hour",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.strip_bark.play_g_per_hour",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.dig_gravel.real_g_per_hour",
+      "value": 250000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "gathering.dig_gravel.play_g_per_hour",
+      "value": 250000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "carry_limit_g_per_person",
+      "value": 25000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.axe.materials_g.iron",
+      "value": 1300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.axe.materials_g.wood",
+      "value": 900,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.axe.wear_hours",
+      "value": 600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.billhook.materials_g.iron",
+      "value": 800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.billhook.materials_g.wood",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.billhook.wear_hours",
+      "value": 600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.spade.materials_g.iron",
+      "value": 500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.spade.materials_g.wood",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.spade.wear_hours",
+      "value": 800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.sickle.materials_g.iron",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.sickle.materials_g.wood",
+      "value": 100,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.sickle.wear_hours",
+      "value": 400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.knife.materials_g.iron",
+      "value": 200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.knife.materials_g.wood",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.knife.wear_hours",
+      "value": 1000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.quern.materials_g.stone",
+      "value": 25000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.spear.materials_g.iron",
+      "value": 400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.spear.materials_g.wood",
+      "value": 1600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.bow.materials_g.yew",
+      "value": 800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.arrow.materials_g.wood",
+      "value": 33,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.arrow.materials_g.iron",
+      "value": 8,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.anvil.materials_g.iron",
+      "value": 70000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.bellows.materials_g.wood",
+      "value": 8000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.bellows.materials_g.iron",
+      "value": 500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.bellows.wear_hours",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.millstones.materials_g.dressed_stone",
+      "value": 900000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.millstones.wear_hours",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "items.bell.materials_g.bronze",
+      "value": 150000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.barley.seed_g_per_100m2",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.barley.real_days",
+      "value": 100,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.barley.play_days",
+      "value": 30,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.barley.real_yield_x",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.barley.play_yield_x",
+      "value": 8,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.barley.labour_seconds_per_100m2.sow",
+      "value": 3600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.barley.labour_seconds_per_100m2.tend",
+      "value": 21600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.barley.labour_seconds_per_100m2.harvest",
+      "value": 36000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.pulses.seed_g_per_100m2",
+      "value": 2000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.pulses.real_days",
+      "value": 80,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.pulses.play_days",
+      "value": 24,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.pulses.real_yield_x",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.pulses.play_yield_x",
+      "value": 6,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.pulses.labour_seconds_per_100m2.sow",
+      "value": 3600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.pulses.labour_seconds_per_100m2.tend",
+      "value": 21600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.pulses.labour_seconds_per_100m2.harvest",
+      "value": 36000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.wheat.seed_g_per_100m2",
+      "value": 1800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.wheat.real_days",
+      "value": 110,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.wheat.play_days",
+      "value": 33,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.wheat.real_yield_x",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.wheat.play_yield_x",
+      "value": 8,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.wheat.labour_seconds_per_100m2.sow",
+      "value": 3600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.wheat.labour_seconds_per_100m2.tend",
+      "value": 21600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.wheat.labour_seconds_per_100m2.harvest",
+      "value": 36000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.rye.seed_g_per_100m2",
+      "value": 1600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.rye.real_days",
+      "value": 100,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.rye.play_days",
+      "value": 30,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.rye.real_yield_x",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.rye.play_yield_x",
+      "value": 8,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.rye.labour_seconds_per_100m2.sow",
+      "value": 3600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.rye.labour_seconds_per_100m2.tend",
+      "value": 18000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.rye.labour_seconds_per_100m2.harvest",
+      "value": 36000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.oats.seed_g_per_100m2",
+      "value": 1600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.oats.real_days",
+      "value": 95,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.oats.play_days",
+      "value": 28,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.oats.real_yield_x",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.oats.play_yield_x",
+      "value": 8,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.oats.labour_seconds_per_100m2.sow",
+      "value": 3600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.oats.labour_seconds_per_100m2.tend",
+      "value": 18000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.oats.labour_seconds_per_100m2.harvest",
+      "value": 32400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.cabbage.seed_g_per_100m2",
+      "value": 20,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.cabbage.real_days",
+      "value": 90,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.cabbage.play_days",
+      "value": 27,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.cabbage.labour_seconds_per_100m2.sow",
+      "value": 7200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.cabbage.labour_seconds_per_100m2.tend",
+      "value": 36000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.cabbage.labour_seconds_per_100m2.harvest",
+      "value": 14400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.cabbage.seed_yield_g_per_100m2",
+      "value": 150,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.cabbage.real_yield_g_per_100m2",
+      "value": 250000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.cabbage.play_yield_g_per_100m2",
+      "value": 300000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.onions.seed_g_per_100m2",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.onions.real_days",
+      "value": 120,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.onions.play_days",
+      "value": 36,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.onions.labour_seconds_per_100m2.sow",
+      "value": 7200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.onions.labour_seconds_per_100m2.tend",
+      "value": 28800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.onions.labour_seconds_per_100m2.harvest",
+      "value": 14400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.onions.seed_yield_g_per_100m2",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.onions.real_yield_g_per_100m2",
+      "value": 150000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.onions.play_yield_g_per_100m2",
+      "value": 180000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.turnips.seed_g_per_100m2",
+      "value": 30,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.turnips.real_days",
+      "value": 70,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.turnips.play_days",
+      "value": 21,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.turnips.labour_seconds_per_100m2.sow",
+      "value": 3600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.turnips.labour_seconds_per_100m2.tend",
+      "value": 21600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.turnips.labour_seconds_per_100m2.harvest",
+      "value": 14400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.turnips.seed_yield_g_per_100m2",
+      "value": 200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.turnips.real_yield_g_per_100m2",
+      "value": 240000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "crops.turnips.play_yield_g_per_100m2",
+      "value": 300000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.barley",
+      "value": 1000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.wheat",
+      "value": 1100,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.oats",
+      "value": 900,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.pulses",
+      "value": 1000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.flour",
+      "value": 1300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.forage",
+      "value": 400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.timber",
+      "value": 60,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.wattle",
+      "value": 80,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.thatch",
+      "value": 100,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.brush",
+      "value": 20,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.stone",
+      "value": 5,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.earth",
+      "value": 0,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.iron",
+      "value": 8000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.wood",
+      "value": 80,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.yew",
+      "value": 500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.plank",
+      "value": 120,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.lime",
+      "value": 40,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.sand",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.gravel",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.dressed_stone",
+      "value": 30,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.glass",
+      "value": 6000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.lead",
+      "value": 3000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.bronze",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.rye",
+      "value": 950,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.cabbage",
+      "value": 250,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.onions",
+      "value": 400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.turnips",
+      "value": 220,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.apples",
+      "value": 450,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.cheese",
+      "value": 6000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.butter",
+      "value": 9000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.eggs",
+      "value": 3000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.salt_pork",
+      "value": 5000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.fresh_meat",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.dried_fish",
+      "value": 4500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.honey",
+      "value": 8000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.bread",
+      "value": 1600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.milk",
+      "value": 500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.malt",
+      "value": 1400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.ale",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.charcoal",
+      "value": 150,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.cabbage_seed",
+      "value": 40000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.onion_sets",
+      "value": 3000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.turnip_seed",
+      "value": 30000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.hay",
+      "value": 30,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.wool",
+      "value": 2500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.yarn",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.cloth",
+      "value": 12000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.hide",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.leather",
+      "value": 5000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.tallow",
+      "value": 2000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.salt",
+      "value": 800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.bark",
+      "value": 40,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.meat_pie",
+      "value": 3600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.apple_pie",
+      "value": 2300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_kg.honey_cake",
+      "value": 4200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.axe",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.billhook",
+      "value": 9000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.spade",
+      "value": 8000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.sickle",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.knife",
+      "value": 2500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.quern",
+      "value": 12000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.spear",
+      "value": 7000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.bow",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.arrow",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.anvil",
+      "value": 600000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.bellows",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.millstones",
+      "value": 400000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.bell",
+      "value": 1500000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.cow",
+      "value": 240000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.ox",
+      "value": 300000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.sheep",
+      "value": 30000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.goat",
+      "value": 25000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.pig",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.hen",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "value_in_barley.per_piece.horse",
+      "value": 500000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.every_days",
+      "value": 7,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.arrives_hour",
+      "value": 10,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.buys_at_percent",
+      "value": 80,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.keep_g.timber",
+      "value": 100000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.keep_g.wattle",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.keep_g.thatch",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.buys_up_to_g.timber",
+      "value": 400000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.buys_up_to_g.wattle",
+      "value": 150000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.buys_up_to_g.thatch",
+      "value": 150000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_g.barley",
+      "value": 120000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_g.rye",
+      "value": 80000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_g.salt_pork",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_g.dried_fish",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_g.cheese",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_g.iron",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_g.salt",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_g.lead",
+      "value": 5000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.purse_coins",
+      "value": 480,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_items.axe",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_items.sickle",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_items.spade",
+      "value": 1,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_items.billhook",
+      "value": 1,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_items.knife",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_seed_g.cabbage_seed",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_seed_g.onion_sets",
+      "value": 3000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_seed_g.turnip_seed",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_seed_g.wheat",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_seed_g.rye",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_seed_g.oats",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "trader.brings_seed_g.pulses",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/materials.json",
+      "path": "diet.prefer_groups_per_day",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/materials.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "schema_version",
+      "value": 1,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.grind.input_g",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.grind.output_g",
+      "value": 51000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.grind.target_g",
+      "value": 300000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake.inputs.flour",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake.inputs.brush",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake.output_g",
+      "value": 28000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake.target_g",
+      "value": 120000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_meat_pie.inputs.flour",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_meat_pie.inputs.butter",
+      "value": 1200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_meat_pie.inputs.fresh_meat",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_meat_pie.inputs.onions",
+      "value": 800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_meat_pie.inputs.brush",
+      "value": 6000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_meat_pie.output_g",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_meat_pie.target_g",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_apple_pie.inputs.flour",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_apple_pie.inputs.butter",
+      "value": 1200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_apple_pie.inputs.apples",
+      "value": 4800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_apple_pie.inputs.honey",
+      "value": 400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_apple_pie.inputs.brush",
+      "value": 6000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_apple_pie.output_g",
+      "value": 10400,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_apple_pie.target_g",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_honey_cake.inputs.flour",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_honey_cake.inputs.butter",
+      "value": 1200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_honey_cake.inputs.eggs",
+      "value": 1600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_honey_cake.inputs.honey",
+      "value": 1200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_honey_cake.inputs.brush",
+      "value": 6000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_honey_cake.output_g",
+      "value": 8000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.bake_honey_cake.target_g",
+      "value": 8000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.malt.inputs.barley",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.malt.output_g",
+      "value": 16000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.malt.target_g",
+      "value": 80000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.brew.inputs.malt",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.brew.inputs.brush",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.brew.output_g",
+      "value": 40000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.brew.target_g",
+      "value": 400000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.char.inputs.timber",
+      "value": 50000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.char.output_g",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.char.target_g",
+      "value": 200000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.saw.inputs.timber",
+      "value": 25000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.saw.output_g",
+      "value": 15000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.saw.byproducts.wood",
+      "value": 5000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.saw.target_g",
+      "value": 500000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.quarry.output_g",
+      "value": 150000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.quarry.target_g",
+      "value": 20000000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.dress.inputs.stone",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.dress.output_g",
+      "value": 40000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.dress.target_g",
+      "value": 10000000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.forge.charcoal_g_per_kg_iron",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.forge.labour_seconds_per_kg_iron",
+      "value": 10800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.forge.target_items",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.dairy.inputs.milk",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.dairy.inputs.salt",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.dairy.output_g",
+      "value": 1000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.dairy.byproducts.butter",
+      "value": 300,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.dairy.target_g",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.butcher.inputs.fresh_meat",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.butcher.inputs.salt",
+      "value": 3000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.butcher.output_g",
+      "value": 17000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.butcher.target_g",
+      "value": 150000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.tan.inputs.hide",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.tan.inputs.bark",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.tan.output_g",
+      "value": 5000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.tan.target_g",
+      "value": 60000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.spin.inputs.wool",
+      "value": 500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.spin.output_g",
+      "value": 450,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.spin.target_g",
+      "value": 20000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.weave.inputs.yarn",
+      "value": 600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.weave.output_g",
+      "value": 550,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "processes.weave.target_g",
+      "value": 30000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "upkeep.condition_max",
+      "value": 10000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "upkeep.decay_per_day",
+      "value": 27,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "upkeep.repair_below",
+      "value": 7000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "upkeep.leaky_below",
+      "value": 4000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "upkeep.ruinous_below",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "handyman.speed_percent",
+      "value": 200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "wages_in_barley_g_per_day.labourer",
+      "value": 6000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "wages_in_barley_g_per_day.skilled",
+      "value": 12000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "community_work.work_day_every_days",
+      "value": 30,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "community_work.work_day_offset_days",
+      "value": 20,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "community_work.hours[0]",
+      "value": 8,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "community_work.hours[1]",
+      "value": 16,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "community_work.work_day_min_food_days_x10",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "community_work.repair_below",
+      "value": 7000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "community_work.labourers_max_per_day",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "community_work.labourer_household_food_days_x10_below",
+      "value": 200,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "community_work.labourers_for_repairs_below",
+      "value": 5000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "local_supply.lime.inputs_g_per_kg.stone",
+      "value": 1800,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "local_supply.lime.inputs_g_per_kg.brush",
+      "value": 1000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/production.json",
+      "path": "local_supply.lime.labour_seconds_per_kg",
+      "value": 180,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/production.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "schema_version",
+      "value": 1,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.work_hours[0]",
+      "value": 8,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.work_hours[1]",
+      "value": 16,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.seekers.first_below_food_days",
+      "value": 20,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.seekers.idle_hours_yesterday",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.employers.hire_when_outstanding_days",
+      "value": 3,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.employers.max_day_labourers",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.wages_g_per_day.day",
+      "value": 6000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.wages_g_per_day.harvest",
+      "value": 8000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.servants.per_wealth_class.comfortable",
+      "value": 1,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.servants.per_wealth_class.wealthy",
+      "value": 2,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.servants.wage_g_per_day",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.servants.paid_every_days",
+      "value": 91,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.servants.review_every_days",
+      "value": 30,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.care.every_days",
+      "value": 7,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.care.below_food_days",
+      "value": 12,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.care.kin_keep_days",
+      "value": 20,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.care.top_up_to_days",
+      "value": 12,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.care.almshouse_below_food_days",
+      "value": 5,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/labour.json",
+      "path": "profiles.labour-1.care.almshouse_supply_days",
+      "value": 12,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/labour.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "schema_version",
+      "value": 1,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-half-1.uncooked_value_percent",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-required-1.uncooked_value_percent",
+      "value": 0,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-variety-1.uncooked_value_percent",
+      "value": 100,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-split-1.uncooked_value_percent",
+      "value": 0,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-split-1.basic_value_percent.barley",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-split-1.basic_value_percent.wheat",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-split-1.basic_value_percent.oats",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-split-1.basic_value_percent.rye",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-split-1.basic_value_percent.pulses",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-split-1.basic_value_percent.flour",
+      "value": 50,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "profiles.cook-split-1.basic_dish.water_ml_per_kg",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "fuel.g_per_meal",
+      "value": 1500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "fuel.gather_when_below_meals",
+      "value": 4,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "fuel.gather_hours[0]",
+      "value": 8,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "fuel.gather_hours[1]",
+      "value": 12,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "fuel.starting_meals",
+      "value": 10,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "cook.seconds_per_meal",
+      "value": 3600,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "cook.min_age",
+      "value": 10,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "hearth_dishes[0].water_ml_per_kg",
+      "value": 1000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "hearth_dishes[1].water_ml_per_kg",
+      "value": 2000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "hearth_dishes[2].water_ml_per_kg",
+      "value": 2000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "hearth_dishes[3].water_ml_per_kg",
+      "value": 3000,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "hearth_dishes[4].water_ml_per_kg",
+      "value": 500,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "hearth_dishes[5].water_ml_per_kg",
+      "value": 0,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "treats.every_days",
+      "value": 7,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    },
+    {
+      "file": "reference_observed/cooking.json",
+      "path": "treats.g_per_person",
+      "value": 250,
+      "source": "https://github.com/KingSav3ge/Fulcrum-Engine/blob/32a20f9d5aafe2d79388df5ffcd04d42a3e0a622/FulcrumEngine/data/cooking.json",
+      "confidence": "High transcription; historical calibration not established"
+    }
+  ]
+}

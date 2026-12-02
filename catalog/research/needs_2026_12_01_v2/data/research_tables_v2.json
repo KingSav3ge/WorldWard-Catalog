@@ -1,0 +1,1298 @@
+{
+  "schema_version": 2,
+  "status": "Proposed",
+  "runtime_adoption": false,
+  "base_engine_commit": "2ef630f133fdecc65afa98f4d337bc3b94a005fd",
+  "topics": [
+    {
+      "id": "G1.1",
+      "title": "Diet",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Grain meals, pottage, pulses and available animal foods differed by season, means and work. Harvest allowances (S03) describe a selected workforce, not every household. Cato S18 is a separate prescriptive estate context. Calories alone do not establish nutritional adequacy.",
+      "measurements": [
+        {
+          "id": "R1-001",
+          "topic": "G1.1",
+          "quantity": "Adult energy planning envelope",
+          "unit": "kcal/person/day",
+          "low": 2000,
+          "typical": 2500,
+          "high": 3200,
+          "region": "Modern physiological comparator",
+          "period": "FAO/WHO/UNU 2004",
+          "sources": [
+            "S07"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "modern physiological analogue",
+          "confidence": "low",
+          "original_confidence": "medium for design; low as medieval intake",
+          "notes": "Retains current adult design values as a sensitivity envelope, not a population measurement."
+        },
+        {
+          "id": "R1-002",
+          "topic": "G1.1",
+          "quantity": "Young child reference examples",
+          "unit": "kcal/person/day",
+          "low": 950,
+          "typical": 1150,
+          "high": 1350,
+          "region": "Modern physiological comparator",
+          "period": "FAO/WHO/UNU 2004",
+          "sources": [
+            "S08"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "modern age-specific examples",
+          "confidence": "low",
+          "original_confidence": "high for the cited examples; low as a universal under-five value",
+          "notes": "Examples span ages one to five and differing reference bodies, not statistical quantiles. Infants need a separate feeding model."
+        },
+        {
+          "id": "R2-001",
+          "topic": "G1.1",
+          "quantity": "Field-hand wheat allowance",
+          "unit": "modii/person/month",
+          "low": 4,
+          "typical": null,
+          "high": 4.5,
+          "region": "Roman Italy",
+          "period": "c.160 BCE",
+          "sources": [
+            "S18"
+          ],
+          "locator": "56",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Winter/summer; enslaved estate labour."
+        },
+        {
+          "id": "R2-002",
+          "topic": "G1.1",
+          "quantity": "Overseer/housekeeper/shepherd allowance",
+          "unit": "modii/person/month",
+          "low": 3,
+          "typical": 3,
+          "high": 3,
+          "region": "Roman Italy",
+          "period": "c.160 BCE",
+          "sources": [
+            "S18"
+          ],
+          "locator": "56",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Specific roles, not a free-household mean."
+        },
+        {
+          "id": "R2-003",
+          "topic": "G1.1",
+          "quantity": "Chain-gang bread allowance",
+          "unit": "Roman librae/person/day",
+          "low": 4,
+          "typical": null,
+          "high": 5,
+          "region": "Roman Italy",
+          "period": "c.160 BCE",
+          "sources": [
+            "S18"
+          ],
+          "locator": "56",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Seasonal; libra is not modern lb."
+        }
+      ]
+    },
+    {
+      "id": "G1.2",
+      "title": "Food storage and spoilage",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Grain could be kept in different barns and granaries with distinct moisture, pests and handling (S04). Drying, salting and other preservation were different processes. Exact medieval shelf-life distributions for each food/store remain unqualified.",
+      "measurements": [
+        {
+          "id": "R1-003",
+          "topic": "G1.2",
+          "quantity": "Annual dry-grain loss sensitivity",
+          "unit": "percent/year",
+          "low": 5,
+          "typical": 10,
+          "high": 20,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S04"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "authored sensitivity informed by storage research",
+          "confidence": "low",
+          "original_confidence": "low",
+          "notes": "Only the middle value resembles a modern comparison discussed by the source. This is not a measured medieval low/mean/high."
+        },
+        {
+          "id": "R1-004",
+          "topic": "G1.2",
+          "quantity": "Current 3 bp daily compounded loss",
+          "unit": "percent/year",
+          "low": null,
+          "typical": 10.37,
+          "high": null,
+          "region": "Authored Greywater/game baseline",
+          "period": "Versioned model, not historical measurement",
+          "sources": [
+            "ENGINE_V1"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "calculation from source data",
+          "confidence": "high",
+          "original_confidence": "high arithmetic",
+          "notes": "1-(1-0.0003)^365. The daily floor for tiny stocks and handling losses need separate review."
+        }
+      ]
+    },
+    {
+      "id": "G1.3",
+      "title": "Crops and farming",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Accounts distinguish sowing, seed and harvest; fallow and rotation affect land use (S02). Retain local measures and gross/net conventions. Roman prescriptions S19 belong to a different setting; French local series remain to be extracted.",
+      "measurements": [
+        {
+          "id": "R1-005",
+          "topic": "G1.3",
+          "quantity": "Barley harvest-to-seed ratio",
+          "unit": "ratio",
+          "low": 2,
+          "typical": 3.75,
+          "high": 6,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S02"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "historical anchor plus authored sensitivity bounds",
+          "confidence": "medium",
+          "original_confidence": "medium",
+          "notes": "3.75 is Campbell's Alciston 1378 worked example. 2 and 6 are proposed scenario bounds, not database percentiles. Establish whether an account yield is already net of tithe before applying dues."
+        },
+        {
+          "id": "R1-006",
+          "topic": "G1.3",
+          "quantity": "Current barley seed application",
+          "unit": "kg/100 m2",
+          "low": null,
+          "typical": 1.5,
+          "high": null,
+          "region": "Authored Greywater/game baseline",
+          "period": "Versioned model, not historical measurement",
+          "sources": [
+            "ENGINE_V1"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "authored branch baseline",
+          "confidence": "low",
+          "original_confidence": "unverified historical rate",
+          "notes": "Keep pending local-account extraction and historical measure conversion. Gross harvest must reserve the next sowing."
+        },
+        {
+          "id": "R2-005",
+          "topic": "G1.3",
+          "quantity": "Wheat seed",
+          "unit": "modii/iugerum",
+          "low": 4,
+          "typical": null,
+          "high": 5,
+          "region": "Roman Italy",
+          "period": "c.60 CE",
+          "sources": [
+            "S19"
+          ],
+          "locator": "II.9; II.12.1",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Soil-dependent; retain volume unit."
+        },
+        {
+          "id": "R2-006",
+          "topic": "G1.3",
+          "quantity": "Barley seed",
+          "unit": "modii/iugerum",
+          "low": 5,
+          "typical": 5,
+          "high": 5,
+          "region": "Roman Italy",
+          "period": "c.60 CE",
+          "sources": [
+            "S19"
+          ],
+          "locator": "II.9.15; II.12.2",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "No automatic mass conversion."
+        },
+        {
+          "id": "R2-013",
+          "topic": "G1.3",
+          "quantity": "Cropped rotation share",
+          "unit": "fraction arable",
+          "low": 0.5,
+          "typical": null,
+          "high": 0.6666666666666666,
+          "region": "England",
+          "period": "c.1275 comparator",
+          "sources": [
+            "S26"
+          ],
+          "locator": "Surveying",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Two systems, not average holdings."
+        }
+      ]
+    },
+    {
+      "id": "G1.4",
+      "title": "Labour and working time",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Roman prescriptions separate draught ploughing, harrowing, hoeing, weeding and reaping (S19). Distinguish worker, team, crew and elapsed processing. The English cutting/binding comparison does not include every grain-to-store task.",
+      "measurements": [
+        {
+          "id": "R1-007",
+          "topic": "G1.4",
+          "quantity": "Medieval task rates for felling, digging, reaping and building",
+          "unit": "person-hours/task",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S24"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "The branch's task rates remain game estimates; no newly verified universal replacement is supplied."
+        },
+        {
+          "id": "R2-007",
+          "topic": "G1.4",
+          "quantity": "Wheat cultivation through reaping",
+          "unit": "labour-days/iugerum",
+          "low": 10.5,
+          "typical": 10.5,
+          "high": 10.5,
+          "region": "Roman Italy",
+          "period": "c.60 CE",
+          "sources": [
+            "S19"
+          ],
+          "locator": "II.12.1",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Draught and hand tasks remain distinct."
+        },
+        {
+          "id": "R2-008",
+          "topic": "G1.4",
+          "quantity": "Barley cultivation through reaping",
+          "unit": "labour-days/iugerum",
+          "low": 6.5,
+          "typical": 6.5,
+          "high": 6.5,
+          "region": "Roman Italy",
+          "period": "c.60 CE",
+          "sources": [
+            "S19"
+          ],
+          "locator": "II.12.2",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Not measured English productivity."
+        },
+        {
+          "id": "R2-009",
+          "topic": "G1.4",
+          "quantity": "Bean cultivation",
+          "unit": "labour-days/iugerum",
+          "low": 7,
+          "typical": null,
+          "high": 8,
+          "region": "Roman Italy",
+          "period": "c.60 CE",
+          "sources": [
+            "S19"
+          ],
+          "locator": "II.12.2",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Different ground histories; no mean."
+        },
+        {
+          "id": "R2-010",
+          "topic": "G1.4",
+          "quantity": "Reaping and binding",
+          "unit": "worker-days/acre",
+          "low": 2.5,
+          "typical": 2.5,
+          "high": 2.5,
+          "region": "England",
+          "period": "c.1275 comparator",
+          "sources": [
+            "S26"
+          ],
+          "locator": "Reaping",
+          "basis": "prescription-derived",
+          "confidence": "medium",
+          "notes": "25 workers / 10 acres; later handling excluded."
+        },
+        {
+          "id": "R2-011",
+          "topic": "G1.4",
+          "quantity": "Reaping/binding normalization",
+          "unit": "person-hours/international-acre",
+          "low": 20,
+          "typical": 25,
+          "high": 30,
+          "region": "Modern normalization",
+          "period": "assumed 8/10/12-hour days",
+          "sources": [
+            "S26",
+            "S37"
+          ],
+          "locator": "25/10 times assumed day length",
+          "basis": "calculated sensitivity",
+          "confidence": "high",
+          "notes": "Day-length scenarios, not historical percentiles."
+        },
+        {
+          "id": "R2-012",
+          "topic": "G1.4",
+          "quantity": "Reaping/binding normalization",
+          "unit": "seconds/100 m2",
+          "low": 1779.158746564,
+          "typical": 2223.948433204,
+          "high": 2668.738119845,
+          "region": "Modern normalization",
+          "period": "assumed 8/10/12-hour days",
+          "sources": [
+            "S26",
+            "S37"
+          ],
+          "locator": "2.5 × hours × 3600 × 100 / 4046.8564224",
+          "basis": "calculated sensitivity",
+          "confidence": "high",
+          "notes": "Comparison stage, not whole grain-to-store harvest."
+        }
+      ]
+    },
+    {
+      "id": "G1.5",
+      "title": "Livestock",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Estate dairying and wool work produced different seasonal outputs (S05). Calf feed, milk retained and products sold are separate. Cato's ox ration is a distinct ancient prescription, not total intake for every animal.",
+      "measurements": [
+        {
+          "id": "R1-008",
+          "topic": "G1.5",
+          "quantity": "Peterborough cow milk equivalent",
+          "unit": "historical gallons/lactation",
+          "low": 100,
+          "typical": 115,
+          "high": 130,
+          "region": "Peterborough estate, England",
+          "period": "Medieval accounts; exact series needs source-specific dating",
+          "sources": [
+            "S05"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "estate study; midpoint calculated",
+          "confidence": "medium",
+          "original_confidence": "medium",
+          "notes": "Do not silently convert medieval gallons to modern imperial gallons; milk for calves is not saleable surplus."
+        },
+        {
+          "id": "R1-009",
+          "topic": "G1.5",
+          "quantity": "Sheep fleece proposal",
+          "unit": "g/head/year",
+          "low": 500,
+          "typical": 800,
+          "high": 1200,
+          "region": "Peterborough estate, England",
+          "period": "Medieval accounts; exact series needs source-specific dating",
+          "sources": [
+            "S05"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "historical anchor plus proposed envelope",
+          "confidence": "low",
+          "original_confidence": "medium for the vicinity of the anchor; low for bounds",
+          "notes": "The estate discussion gives about 0.79 kg; 800 g is the proposed rounded baseline, not an all-England mean."
+        },
+        {
+          "id": "R2-004",
+          "topic": "G1.5",
+          "quantity": "Ox hay supplement",
+          "unit": "Roman librae/head/day",
+          "low": 15,
+          "typical": null,
+          "high": 25,
+          "region": "Roman Italy",
+          "period": "c.160 BCE",
+          "sources": [
+            "S18"
+          ],
+          "locator": "54",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Other feed also supplied; not total intake."
+        }
+      ]
+    },
+    {
+      "id": "G1.6",
+      "title": "Buildings",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Frames, infill, roof, foundations and fittings need different work and repair schedules. The lime chemistry constrains feed/output; it does not measure a medieval firing cycle. Local building bills remain open.",
+      "measurements": [
+        {
+          "id": "R1-010",
+          "topic": "G1.6",
+          "quantity": "Historical bill of materials and labour distribution",
+          "unit": "kg and person-hours/building",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S21"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Do not relabel the existing 45 building recipes as measured reconstructions."
+        },
+        {
+          "id": "R1-011",
+          "topic": "G1.6",
+          "quantity": "Universal one-year total decay",
+          "unit": "years to zero condition",
+          "low": null,
+          "typical": 1,
+          "high": null,
+          "region": "Authored Greywater/game baseline",
+          "period": "Versioned model, not historical measurement",
+          "sources": [
+            "ENGINE_V1"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "current authored baseline; historical claim rejected",
+          "confidence": "low",
+          "original_confidence": "high source inspection; low realism",
+          "notes": "Review as an abstract repair-demand meter. Structural life, roof wear and damage events should be separate."
+        },
+        {
+          "id": "R2-016",
+          "topic": "G1.6",
+          "quantity": "Pure-calcite feed ideal",
+          "unit": "kg CaCO3/kg CaO",
+          "low": 1.785,
+          "typical": 1.785,
+          "high": 1.785,
+          "region": "Chemical comparator",
+          "period": "modern reference",
+          "sources": [
+            "S27"
+          ],
+          "locator": "EF 23028; 1 + 0.785",
+          "basis": "chemical calculation",
+          "confidence": "high",
+          "notes": "Pure limestone; generic fieldstone insufficient."
+        },
+        {
+          "id": "R2-017",
+          "topic": "G1.6",
+          "quantity": "Process CO2 ideal",
+          "unit": "kg CO2/kg CaO",
+          "low": 0.785,
+          "typical": 0.785,
+          "high": 0.785,
+          "region": "Chemical comparator",
+          "period": "modern reference",
+          "sources": [
+            "S27"
+          ],
+          "locator": "EF 23028",
+          "basis": "stoichiometric reference",
+          "confidence": "high",
+          "notes": "Fuel combustion is additional."
+        }
+      ]
+    },
+    {
+      "id": "G1.7",
+      "title": "Tools and clothing",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Inventories and finds show assemblages of tools and repairable goods (S24); clothing reconstructions use layered, patched garments (S23). Rehafting, sharpening, patching and reuse do not equal destroying an entire item. Exact replacement intervals remain open.",
+      "measurements": [
+        {
+          "id": "R1-012",
+          "topic": "G1.7",
+          "quantity": "Universal axe expiry",
+          "unit": "working hours",
+          "low": 300,
+          "typical": 600,
+          "high": 1200,
+          "region": "Authored Greywater/game baseline",
+          "period": "Versioned model, not historical measurement",
+          "sources": [
+            "ENGINE_V1"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "authored test envelope",
+          "confidence": "low",
+          "original_confidence": "low",
+          "notes": "600 is the existing value; bounds are scenario tests, not observed historical tool lives."
+        },
+        {
+          "id": "R1-013",
+          "topic": "G1.7",
+          "quantity": "Clothing replacement and iron per tool",
+          "unit": "years/item and kg/item",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S23",
+            "S24"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Retain repair, rehafting, sharpening, patching and reuse as distinct activities."
+        }
+      ]
+    },
+    {
+      "id": "G1.8",
+      "title": "Prices and wages",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Accounts record money alongside food or other allowances, and task pay alongside day pay. Clark S01 and Leach S22 represent different workers and dates. Keep those contexts instead of making one national wage.",
+      "measurements": [
+        {
+          "id": "R1-014",
+          "topic": "G1.8",
+          "quantity": "English farm day wage, 1300s–1340s estimates",
+          "unit": "d/day",
+          "low": 1.32,
+          "typical": 1.46,
+          "high": 1.51,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S01"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "historical estimated decade series",
+          "confidence": "medium",
+          "original_confidence": "medium",
+          "notes": "Range and representative decade values from Table 1, not individual-worker percentiles."
+        },
+        {
+          "id": "R1-015",
+          "topic": "G1.8",
+          "quantity": "English farm day wage, 1370s–1440s estimates",
+          "unit": "d/day",
+          "low": 2.97,
+          "typical": 3.46,
+          "high": 3.65,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S01"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "historical estimated decade series",
+          "confidence": "medium",
+          "original_confidence": "medium",
+          "notes": "Use a dated profile. Meals, season, place and occupation prevent a universal rate."
+        },
+        {
+          "id": "R2-023",
+          "topic": "G1.8",
+          "quantity": "Disputed carpenter wage floor",
+          "unit": "d/day plus drink",
+          "low": 6,
+          "typical": null,
+          "high": null,
+          "region": "London, England",
+          "period": "1339 dispute",
+          "sources": [
+            "S22"
+          ],
+          "locator": "printed p.70; CPMR 1323–64 p.108",
+          "basis": "particular dispute",
+          "confidence": "medium",
+          "notes": "Not a general wage average; no asserted completed assault."
+        }
+      ]
+    },
+    {
+      "id": "G1.9",
+      "title": "Money, cash, credit and barter",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Accounting value, actual coin, a tally or delayed debt were distinct. A price unit need not mean a coin changed hands. French account systems and Roman chronology require their own profiles; household cash distributions remain open.",
+      "measurements": [
+        {
+          "id": "R1-016",
+          "topic": "G1.9",
+          "quantity": "English accounting equivalence",
+          "unit": "pence/pound",
+          "low": 240,
+          "typical": 240,
+          "high": 240,
+          "region": "Authored Greywater/game baseline",
+          "period": "Versioned model, not historical measurement",
+          "sources": [
+            "ENGINE_V1"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "accounting identity",
+          "confidence": "low",
+          "original_confidence": "high arithmetic",
+          "notes": "Twelve pence/shilling and twenty shillings/pound; denominations are not proof every household holds cash."
+        },
+        {
+          "id": "R1-017",
+          "topic": "G1.9",
+          "quantity": "Household cash stocks or general credit rate",
+          "unit": "coins/household or percent/year",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "Cambrai, northern France",
+          "period": "1298–1360 source scope",
+          "sources": [
+            "S10",
+            "S14"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Northern French account systems and local debts must be researched separately."
+        }
+      ]
+    },
+    {
+      "id": "G1.10",
+      "title": "Population",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Households changed through births, deaths, marriage and migration. The records here do not supply a complete age-specific population schedule. Model rates remain authored; source/code timing must be reconciled before fitting historical hazards.",
+      "measurements": [
+        {
+          "id": "R1-018",
+          "topic": "G1.10",
+          "quantity": "Fertility stress-test envelope",
+          "unit": "births/eligible woman/year",
+          "low": 0.2,
+          "typical": 0.28,
+          "high": 0.35,
+          "region": "Authored Greywater/game baseline",
+          "period": "Versioned model, not historical measurement",
+          "sources": [
+            "ENGINE_V1"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "authored sensitivity",
+          "confidence": "low",
+          "original_confidence": "low",
+          "notes": "These are model targets, not demographic estimates extracted from the cited mortality research."
+        },
+        {
+          "id": "R1-019",
+          "topic": "G1.10",
+          "quantity": "Infant mortality, marriage ages and life expectancy",
+          "unit": "probability and years",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S25"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Do not infer a general survival table from one cemetery or conflate life expectancy at birth with remaining adult life."
+        }
+      ]
+    },
+    {
+      "id": "G1.11",
+      "title": "Health and care",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "The opened mortality evidence concerns outcomes, not a treatment manual or universal healer effectiveness. Select a dated care tradition and appropriate clinical/historical review before assigning treatment effects or healing times. No clinical replacement timer is supplied.",
+      "measurements": [
+        {
+          "id": "R1-020",
+          "topic": "G1.11",
+          "quantity": "Universal starvation death or recovery timer",
+          "unit": "days",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S25"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "historical/medical calibration gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Keep adopted warning rules labelled game rules. No researched replacement death timer is proposed."
+        },
+        {
+          "id": "R1-021",
+          "topic": "G1.11",
+          "quantity": "Injury healing or childbirth risk",
+          "unit": "days or probability",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S25"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "No universal rate is supported by the opened material."
+        }
+      ]
+    },
+    {
+      "id": "G1.12",
+      "title": "Village government",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Manorial records distinguish officers, courts, obligations and local custom (S10). Estates, parishes, boroughs and Crown offices overlap rather than forming one population ladder. A fictional council must be labelled as such.",
+      "measurements": [
+        {
+          "id": "R1-022",
+          "topic": "G1.12",
+          "quantity": "Universal village council size or election interval",
+          "unit": "seats or days",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S10"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "no universal historical value",
+          "confidence": "high",
+          "original_confidence": "high that local evidence is required",
+          "notes": "The game's three seats, annual election and population bands remain authored."
+        },
+        {
+          "id": "R2-014",
+          "topic": "G1.12",
+          "quantity": "Steward's inspection rounds",
+          "unit": "visits/manor/year",
+          "low": 2,
+          "typical": null,
+          "high": 3,
+          "region": "England",
+          "period": "c.1275 comparator",
+          "sources": [
+            "S26"
+          ],
+          "locator": "Office of the Steward",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Estate office, not council elections."
+        }
+      ]
+    },
+    {
+      "id": "G1.13",
+      "title": "Law and crime",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Coroners record fatal cases rather than all quarrels (S06); courts also preserve accusations, testimony and decisions. Do not turn an urban person-year rate into a probability that one village fight kills.",
+      "measurements": [
+        {
+          "id": "R1-023",
+          "topic": "G1.13",
+          "quantity": "London/York homicide estimate",
+          "unit": "deaths/100000 person-years",
+          "low": 20,
+          "typical": 25,
+          "high": 30,
+          "region": "Named English cities",
+          "period": "Medieval coroners: source-specific series",
+          "sources": [
+            "S06"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "historical reconstruction; midpoint derived",
+          "confidence": "medium",
+          "original_confidence": "medium",
+          "notes": "Population denominators and missing records limit precision."
+        },
+        {
+          "id": "R1-024",
+          "topic": "G1.13",
+          "quantity": "Oxford homicide estimate",
+          "unit": "deaths/100000 person-years",
+          "low": 90,
+          "typical": 100,
+          "high": 110,
+          "region": "Named English cities",
+          "period": "Medieval coroners: source-specific series",
+          "sources": [
+            "S06"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "historical reconstruction; midpoint derived",
+          "confidence": "medium",
+          "original_confidence": "medium",
+          "notes": "Exceptional urban case; not a village setting or per-contest lethality estimate."
+        }
+      ]
+    },
+    {
+      "id": "G1.14",
+      "title": "Taxes and dues",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Liability depended on recipient, tenure, assessment and occasion (S10, S12, S13). A one-off levy, a rent, tithe and market toll are different obligations. Record actual collection separately from what was owed.",
+      "measurements": [
+        {
+          "id": "R1-025",
+          "topic": "G1.14",
+          "quantity": "Carlisle 1377 poll-tax levy",
+          "unit": "d/liable person",
+          "low": 4,
+          "typical": 4,
+          "high": 4,
+          "region": "Carlisle, England",
+          "period": "1377 levy",
+          "sources": [
+            "S13"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "edited historical account",
+          "confidence": "high",
+          "original_confidence": "high for that levy",
+          "notes": "One event, age and exemptions matter; do not repeat annually."
+        },
+        {
+          "id": "R1-026",
+          "topic": "G1.14",
+          "quantity": "Total burden of rent, tithe, labour and tolls",
+          "unit": "share of output",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S10",
+            "S12"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "local-custom research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "The game's communal harvest tenth is not automatically a parish tithe or a national tax."
+        }
+      ]
+    },
+    {
+      "id": "G1.15",
+      "title": "Markets and trade",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Markets and fairs had particular grants, locations and operating histories (S11). A charter is not proof a market functioned at the chosen date. Goods, money, unsold stock and return travel remain finite.",
+      "measurements": [
+        {
+          "id": "R1-027",
+          "topic": "G1.15",
+          "quantity": "Selected weekly market interval",
+          "unit": "days",
+          "low": 7,
+          "typical": 7,
+          "high": 7,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S11"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "conditional institution design",
+          "confidence": "high",
+          "original_confidence": "high only after verifying a particular market",
+          "notes": "Not every settlement has a market, and a grant is not proof of operation."
+        },
+        {
+          "id": "R1-028",
+          "topic": "G1.15",
+          "quantity": "Market distance, fair duration and merchant demand",
+          "unit": "km, days and quantity",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S11"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "place-specific research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Attach researched place/date evidence before assigning routes or finite demand."
+        }
+      ]
+    },
+    {
+      "id": "G1.16",
+      "title": "Transport",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Account for distance, route, load, terrain, weather and rests. ORBIS uses sustained travel-day model rates, not hourly medieval road speeds.",
+      "measurements": [
+        {
+          "id": "R1-029",
+          "topic": "G1.16",
+          "quantity": "Walking speed and carried load calibration",
+          "unit": "km/h and kg/person",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "Authored Greywater/game baseline",
+          "period": "Versioned model, not historical measurement",
+          "sources": [
+            "ENGINE_V1"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "The current 25 kg carrying cap is a game assumption; no source-backed universal road speed is supplied."
+        },
+        {
+          "id": "R2-019",
+          "topic": "G1.16",
+          "quantity": "Ox cart",
+          "unit": "km/travel-day",
+          "low": 12,
+          "typical": 12,
+          "high": 12,
+          "region": "Roman imperial network",
+          "period": "research model published 2012",
+          "sources": [
+            "S29"
+          ],
+          "locator": "p.20",
+          "basis": "research model parameter",
+          "confidence": "medium",
+          "notes": "Sustained daytime travel."
+        },
+        {
+          "id": "R2-020",
+          "topic": "G1.16",
+          "quantity": "Porter/heavily loaded mule",
+          "unit": "km/travel-day",
+          "low": 20,
+          "typical": 20,
+          "high": 20,
+          "region": "Roman imperial network",
+          "period": "research model published 2012",
+          "sources": [
+            "S29"
+          ],
+          "locator": "p.20",
+          "basis": "research model parameter",
+          "confidence": "medium",
+          "notes": "Load mass unspecified."
+        },
+        {
+          "id": "R2-021",
+          "topic": "G1.16",
+          "quantity": "Foot/moderate pack",
+          "unit": "km/travel-day",
+          "low": 30,
+          "typical": 30,
+          "high": 30,
+          "region": "Roman imperial network",
+          "period": "research model published 2012",
+          "sources": [
+            "S29"
+          ],
+          "locator": "p.20",
+          "basis": "research model parameter",
+          "confidence": "medium",
+          "notes": "No medieval road-tier coefficient established."
+        }
+      ]
+    },
+    {
+      "id": "G1.17",
+      "title": "Seasons, weather and disasters",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Sowing and harvest met seasonal constraints; the reconstructed 1315–1317 crisis was correlated across years and places (S09). It supplies no independent annual famine probability or daily weather distribution.",
+      "measurements": [
+        {
+          "id": "R1-030",
+          "topic": "G1.17",
+          "quantity": "Great Famine core episode",
+          "unit": "calendar years",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "Northwestern Europe, spatially varying",
+          "period": "1315–1317 episode",
+          "sources": [
+            "S09"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "historical climate study",
+          "confidence": "high",
+          "original_confidence": "high for the dated episode",
+          "notes": "Year numbers identify the episode; they are not low/typical/high annual probabilities. Dated episode 1315–1317, not low/typical/high probabilities."
+        },
+        {
+          "id": "R1-031",
+          "topic": "G1.17",
+          "quantity": "Bad-year recurrence and local weather distribution",
+          "unit": "probability/year",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "Northwestern Europe, spatially varying",
+          "period": "1315–1317 episode",
+          "sources": [
+            "S09"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "regional research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Do not turn one correlated multiyear crisis into an independent yearly die roll."
+        }
+      ]
+    },
+    {
+      "id": "G1.18",
+      "title": "Fuel",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Separate household heat/cooking from fuel already charged to workshops. The London aggregate reconstruction includes industry and must not be multiplied by household size as a domestic ration.",
+      "measurements": [
+        {
+          "id": "R1-032",
+          "topic": "G1.18",
+          "quantity": "Charcoal conversion sensitivity",
+          "unit": "percent wood mass retained",
+          "low": 10,
+          "typical": 20,
+          "high": 25,
+          "region": "Modern traditional-kiln comparator, Asia",
+          "period": "1953 study",
+          "sources": [
+            "S17"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "modern traditional-kiln analogue",
+          "confidence": "low",
+          "original_confidence": "medium as an analogue; low as medieval calibration",
+          "notes": "Specify dry/green basis. The existing five-to-one conversion is the 20% scenario, not proof of hourly throughput."
+        },
+        {
+          "id": "R1-033",
+          "topic": "G1.18",
+          "quantity": "Domestic annual fuel demand",
+          "unit": "kg/household/year",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S21"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Industry, baking and brewing must be separate from heating and cooking demand."
+        },
+        {
+          "id": "R2-018",
+          "topic": "G1.18",
+          "quantity": "London aggregate fuel reconstruction",
+          "unit": "paper tons dry-wood-equivalent/person/year",
+          "low": null,
+          "typical": 1.76,
+          "high": null,
+          "region": "London/hinterland",
+          "period": "c.1300/1400 reconstruction",
+          "sources": [
+            "S28"
+          ],
+          "locator": "fuel-demand estimate",
+          "basis": "historical model",
+          "confidence": "low",
+          "notes": "Industry included; later comparator; no kg candidate."
+        }
+      ]
+    },
+    {
+      "id": "G1.19",
+      "title": "Skills, training and literacy",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Apprenticeship joined household service and productive work with training and institutional access (S22). Contract years are not effective practice hours. Informal rural learning differed; no universal exponential gain curve is measured here.",
+      "measurements": [
+        {
+          "id": "R1-034",
+          "topic": "G1.19",
+          "quantity": "Formal London apprenticeship planning range",
+          "unit": "years",
+          "low": 7,
+          "typical": 8,
+          "high": 10,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S22"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "historical training context; representative midpoint",
+          "confidence": "medium",
+          "original_confidence": "medium",
+          "notes": "Contract terms are not a universal skill curve; rural and other-regional learning differs."
+        },
+        {
+          "id": "R1-035",
+          "topic": "G1.19",
+          "quantity": "Skill gain, decay and literacy prevalence",
+          "unit": "points/hour and percent",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "England / source-specific comparator",
+          "period": "Source-specific; not automatically northern France",
+          "sources": [
+            "S22"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "No historical evidence supports a universal points-per-hour equation."
+        },
+        {
+          "id": "R2-022",
+          "topic": "G1.19",
+          "quantity": "London customary apprenticeship minimum",
+          "unit": "contract years",
+          "low": 7,
+          "typical": null,
+          "high": null,
+          "region": "London, England",
+          "period": "late thirteenth century onward",
+          "sources": [
+            "S22"
+          ],
+          "locator": "printed p.135; CLB[D] p.ix",
+          "basis": "legal/customary minimum",
+          "confidence": "medium",
+          "notes": "Not an empirical skill-gain curve."
+        }
+      ]
+    },
+    {
+      "id": "G1.20",
+      "title": "Fights and contests",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Fatality records preserve selected incidents, not every blow or near miss. Actual contests depend on participants, circumstances and intervention. Keep historical evidence separate from Ian's lethality choice and Claude's resolver.",
+      "measurements": [
+        {
+          "id": "R1-036",
+          "topic": "G1.20",
+          "quantity": "Fatality conditional on a brawl or blow",
+          "unit": "probability/contest",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "Named English cities",
+          "period": "Medieval coroners: source-specific series",
+          "sources": [
+            "S06"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "not inferable from homicide counts",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Do not convert annual deaths into a combat probability. U2 remains for the user's decision with Claude's options."
+        }
+      ]
+    },
+    {
+      "id": "G1.21",
+      "title": "Social life, culture and faith",
+      "status": "Draft evidence and explicit gaps; not complete historical calibration",
+      "practice": "Religious calendars could date agreements and organize gatherings (S42). Estate rations and monastic accounts describe particular practices, not every lay household. Local observance, belief, capacity and participation need separate records.",
+      "measurements": [
+        {
+          "id": "R1-037",
+          "topic": "G1.21",
+          "quantity": "Universal days forbidden to work",
+          "unit": "days/year",
+          "low": null,
+          "typical": null,
+          "high": null,
+          "region": "Unqualified local profile",
+          "period": "No qualified historical period",
+          "sources": [
+            "S16"
+          ],
+          "locator": "Retained first-pass row; full source locators in SOURCES_V2",
+          "basis": "local-practice research gap",
+          "confidence": "low",
+          "original_confidence": "unqualified",
+          "notes": "Feasts, fasts, occupations, household observance and exemptions vary."
+        },
+        {
+          "id": "R2-015",
+          "topic": "G1.21",
+          "quantity": "Working weeks in ploughing argument",
+          "unit": "weeks/year",
+          "low": 44,
+          "typical": 44,
+          "high": 44,
+          "region": "England",
+          "period": "c.1275 comparator",
+          "sources": [
+            "S26"
+          ],
+          "locator": "Plowing",
+          "basis": "prescription",
+          "confidence": "medium",
+          "notes": "Eight weeks include holy days and other impediments."
+        }
+      ]
+    }
+  ]
+}
