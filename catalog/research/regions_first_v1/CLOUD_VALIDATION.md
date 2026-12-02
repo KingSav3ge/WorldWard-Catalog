@@ -22,6 +22,21 @@ binding. Actor inputs, evaluator expectations, source admission, test assertions
 and Engine/App pins remain unchanged. The original command in that historical
 README is retained as provenance; use the current commands below.
 
+After that repair, the direct sustained command exposed a second rename
+regression: `component_dir` was imported only inside the child-host script,
+leaving the parent evaluator without it. That child also started from the
+selected App directory without a path to the Catalog layout helper. Import
+the helper in the parent and add the verified Catalog's `tools/tests` directory
+to the child's search path before its helper import. Engine/App module roots
+are still checked against the admitted sources. No environment override or
+test assertion is removed.
+
+At the intermediate Cloud commit `222deb741785ad5c1a9f41467fa57c9da15b2b23`,
+all 24 other historical source selections passed in fresh interpreters:
+146 tests, zero skips. Their external report records full Engine/App commits,
+commands, test counts and log hashes. Obtain each tested Catalog SHA from
+`git rev-parse HEAD`.
+
 ## Reproduction
 
 Use Python 3.12+ without `-O`, with `-B`. Keep the tested Catalog checkout
