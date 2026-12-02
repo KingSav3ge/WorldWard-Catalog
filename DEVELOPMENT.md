@@ -74,3 +74,24 @@ unavailable through the coordinator bridge. Resume the existing owner, not a
 replacement project/chat. The earlier Vercel source-copy denial remains binding:
 do not retry or route around that transfer. No external deployment is part of
 this work. DLVA is separate and receives no WorldWard files.
+
+## Regions-first research handoff
+
+WorldWard Arise's research/content continuation follows Ian's supplied
+NEEDS_LIST_REGIONS_FIRST.md. The packet at catalog/research/regions_first_v1/
+supports R1 with sourced climate/ecology/resource observations and explicit gaps,
+eleven resource constraints, sixteen conditional habitat passages and the
+existing U1 option handoff. Values are unselected evidence sidecars, not an
+Engine region schema or adopted coefficients.
+
+Main sources inspected: Catalog aa0f1a4345cf5cfe2c3581402f2c078f2b8f763f and
+Engine 638e0ae2e7117b486b52c82133cd886ec19f828f. The original Greywater cast and
+provisional abilities remain references, not an initialized R1 population.
+Earlier research draft PR 17 is separate and unchanged.
+
+General threshold/balance changes wait until features are in. Claude owns R1
+dynamics and tests, R2 capacity/U7 preparation, then settlement/trade/play stages.
+Emergent retains browser/AI work. This Catalog branch does not run or qualify a
+region. Validation scope is recorded in the packet and actual results accompany
+the exact branch commit. Branch-only publication: no new PR, VERSION.json edit,
+merge or joined release; the Conductor owns joining and release.

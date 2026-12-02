@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "status": "Research sidecar; not an Engine resource schema",
+  "runtime_adoption": false,
+  "resources": [
+    {
+      "id": "timber",
+      "habitat": [
+        "woodland"
+      ],
+      "sources": [
+        "FR",
+        "FRY"
+      ],
+      "stock_basis": "Living woody stock, species, size and condition; usable stems are a subset.",
+      "renewal": "Age/site-dependent increment, recruitment and mortality unresolved.",
+      "conservation": "Timber and branch/brush outputs must share an accounted biomass source.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "loose_wood_brush",
+      "habitat": [
+        "woodland",
+        "scrub"
+      ],
+      "sources": [
+        "FR",
+        "FRY"
+      ],
+      "stock_basis": "Deadwood, branches and small woody material are distinct from the entire standing tree.",
+      "renewal": "Litterfall, breakage, decay and recovery unresolved.",
+      "conservation": "Do not give the same biomass again as a separate unlimited fuel resource.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "building_stone",
+      "habitat": [
+        "rock exposure or accessible deposit"
+      ],
+      "sources": [
+        "LIME",
+        "GAP"
+      ],
+      "stock_basis": "Lithology, block quality, exposure and workable depth need selection.",
+      "renewal": "Finite accessible deposit; weathering is not a reviewed extraction replacement rate.",
+      "conservation": "Generic stone does not establish building quality or lime suitability.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "calcareous_stone",
+      "habitat": [
+        "selected calcareous geological unit"
+      ],
+      "sources": [
+        "LIME"
+      ],
+      "stock_basis": "Carbonate composition and impurities matter.",
+      "renewal": "Accessible mass and extraction rate unresolved.",
+      "conservation": "A calcareous subset must not duplicate the same total stone reserve.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "clay",
+      "habitat": [
+        "selected clay-bearing deposit"
+      ],
+      "sources": [
+        "CLAY"
+      ],
+      "stock_basis": "Composition and workable behavior need identification.",
+      "renewal": "Finite accessible stock/rate unresolved.",
+      "conservation": "Raw clay is not a finished brick or a guaranteed pottery body.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "iron_ore",
+      "habitat": [
+        "selected ore-bearing occurrence"
+      ],
+      "sources": [
+        "METAL",
+        "GAP"
+      ],
+      "stock_basis": "Ore grade, depth, exposure and recovery unresolved.",
+      "renewal": "No generic rock-to-iron replenishment.",
+      "conservation": "Ore, smelting feed and refined iron are separate quantities.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "peat",
+      "habitat": [
+        "selected waterlogged organic deposit"
+      ],
+      "sources": [
+        "PEAT"
+      ],
+      "stock_basis": "Depth, area, density and hydrological state need local evidence.",
+      "renewal": "Formation-depth comparator is not cut-fuel regrowth.",
+      "conservation": "No dry fuel mass or annual harvest is inferred from bog area alone.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "salt_source",
+      "habitat": [
+        "selected brine, salt-bearing strata or appropriate coastal source"
+      ],
+      "sources": [
+        "SALT"
+      ],
+      "stock_basis": "Salinity/concentration, access and processing remain separate.",
+      "renewal": "Source flow or finite deposit and process cost unresolved.",
+      "conservation": "A freshwater tag does not supply salt; a source is not prepared edible salt.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "freshwater_fish",
+      "habitat": [
+        "selected freshwater habitat"
+      ],
+      "sources": [
+        "FISH"
+      ],
+      "stock_basis": "Species and population evidence required; trout need appropriate water/substrate.",
+      "renewal": "Reproduction, survival, movement and food web unresolved.",
+      "conservation": "Water area alone does not supply a fish density or replenish catches instantly.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "game_animals",
+      "habitat": [
+        "selected species/habitat and dated local presence"
+      ],
+      "sources": [
+        "ROE",
+        "ROE_WEB"
+      ],
+      "stock_basis": "Age/sex cohorts and accessible habitat matter.",
+      "renewal": "Offspring per birth is not an annual net population multiplier.",
+      "conservation": "Do not copy modern distribution or infer a harvestable surplus from births.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    },
+    {
+      "id": "wild_fruit_seed",
+      "habitat": [
+        "selected reproductive plants"
+      ],
+      "sources": [
+        "HAZEL"
+      ],
+      "stock_basis": "Species, mature plants and the year's actual crop need evidence.",
+      "renewal": "Phenology, wildlife use, decay and regeneration unresolved.",
+      "conservation": "A first-fruit window does not supply kilograms or guarantee a successful gathering.",
+      "initial_quantity": null,
+      "renewal_rate": null,
+      "confidence": "Bounded research/authoring constraint; local amounts unqualified",
+      "runtime_adoption": false
+    }
+  ]
+}

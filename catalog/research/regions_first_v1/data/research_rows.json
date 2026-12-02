@@ -1,0 +1,1195 @@
+{
+  "schema_version": 1,
+  "status": "Research observations; not an Engine loader format",
+  "runtime_adoption": false,
+  "rows": [
+    {
+      "id": "R1-001",
+      "quantity": "jan: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 6.66,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-002",
+      "quantity": "jan: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 1.21,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-003",
+      "quantity": "jan: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 121.48,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-004",
+      "quantity": "jan: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 11.32,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-005",
+      "quantity": "feb: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 7.16,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-006",
+      "quantity": "feb: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 1.13,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-007",
+      "quantity": "feb: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 96.15,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-008",
+      "quantity": "feb: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 10.69,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-009",
+      "quantity": "mar: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 9.22,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-010",
+      "quantity": "mar: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 2.19,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-011",
+      "quantity": "mar: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 85.06,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-012",
+      "quantity": "mar: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 7.84,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-013",
+      "quantity": "apr: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 12.03,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-014",
+      "quantity": "apr: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 3.76,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-015",
+      "quantity": "apr: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 71.71,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-016",
+      "quantity": "apr: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 4.03,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-017",
+      "quantity": "may: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 15.13,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-018",
+      "quantity": "may: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 6.26,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-019",
+      "quantity": "may: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 70.96,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-020",
+      "quantity": "may: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 1.2,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-021",
+      "quantity": "jun: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 17.68,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-022",
+      "quantity": "jun: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 9.08,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-023",
+      "quantity": "jun: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 77.19,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-024",
+      "quantity": "jun: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 0.07,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-025",
+      "quantity": "jul: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 19.62,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-026",
+      "quantity": "jul: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 11.02,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-027",
+      "quantity": "jul: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 82.46,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-028",
+      "quantity": "jul: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 0,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-029",
+      "quantity": "aug: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 19.3,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-030",
+      "quantity": "aug: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 10.97,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-031",
+      "quantity": "aug: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 93.75,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-032",
+      "quantity": "aug: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 0.01,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-033",
+      "quantity": "sep: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 16.85,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-034",
+      "quantity": "sep: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 9.05,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-035",
+      "quantity": "sep: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 90.88,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-036",
+      "quantity": "sep: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 0.12,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-037",
+      "quantity": "oct: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 13.08,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-038",
+      "quantity": "oct: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 6.42,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-039",
+      "quantity": "oct: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 122.52,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-040",
+      "quantity": "oct: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 1.64,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-041",
+      "quantity": "nov: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 9.41,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-042",
+      "quantity": "nov: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 3.56,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-043",
+      "quantity": "nov: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 123.34,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-044",
+      "quantity": "nov: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 5.51,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-045",
+      "quantity": "dec: mean_daily_max_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 7.02,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-046",
+      "quantity": "dec: mean_daily_min_c",
+      "unit": "°C",
+      "low": null,
+      "typical": 1.42,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-047",
+      "quantity": "dec: rainfall_mm",
+      "unit": "mm/month",
+      "low": null,
+      "typical": 127.16,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-048",
+      "quantity": "dec: air_frost_days",
+      "unit": "days/month",
+      "low": null,
+      "typical": 10.95,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Monthly average table",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "A climatic normal, not an extreme, percentile or medieval value."
+    },
+    {
+      "id": "R1-049",
+      "quantity": "Annual rainfall normal",
+      "unit": "mm/year",
+      "low": null,
+      "typical": 1162.67,
+      "high": null,
+      "source": "MO",
+      "region": "UK aggregate",
+      "period": "1991–2020",
+      "locator": "Annual row",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Modern aggregate. Rounding can separate annual and summed monthly figures."
+    },
+    {
+      "id": "R1-050",
+      "quantity": "OWDA grid spacing",
+      "unit": "degrees",
+      "low": null,
+      "typical": 0.5,
+      "high": null,
+      "source": "OWDA",
+      "region": "Europe / Mediterranean domain",
+      "period": "Common Era reconstruction",
+      "locator": "Results",
+      "kind": "method",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Spatial resolution, not region size or local weather precision."
+    },
+    {
+      "id": "R1-051",
+      "quantity": "Peat accumulation depth",
+      "unit": "mm/year",
+      "low": 0.5,
+      "typical": null,
+      "high": 1,
+      "source": "PEAT",
+      "region": "UK peatlands comparator",
+      "period": "Modern synthesis",
+      "locator": "p.3",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Approximate reference interval; hydrology and disturbance matter. Not a harvest rate."
+    },
+    {
+      "id": "R1-052",
+      "quantity": "Roe first possible birth age",
+      "unit": "years",
+      "low": null,
+      "typical": 2,
+      "high": null,
+      "source": "ROE",
+      "region": "Britain comparator",
+      "period": "Modern guidance",
+      "locator": "Breeding",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Conditional individual fecundity; not every doe reproduces."
+    },
+    {
+      "id": "R1-053",
+      "quantity": "Roe offspring per birth",
+      "unit": "kids/birth",
+      "low": 1,
+      "typical": null,
+      "high": 3,
+      "source": "ROE",
+      "region": "Britain comparator",
+      "period": "Modern guidance",
+      "locator": "Breeding",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Leaflet: normally one or two, exceptional triplets; webpage differs. No unique typical value selected."
+    },
+    {
+      "id": "R1-054",
+      "quantity": "Roe birthing window",
+      "unit": "calendar month",
+      "low": 4,
+      "typical": null,
+      "high": 6,
+      "source": "ROE",
+      "region": "Britain comparator",
+      "period": "Modern guidance",
+      "locator": "Breeding",
+      "kind": "seasonal_window",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Late April through June; month encoding loses day-level detail."
+    },
+    {
+      "id": "R1-055",
+      "quantity": "Roe rut window",
+      "unit": "calendar month",
+      "low": 7,
+      "typical": null,
+      "high": 8,
+      "source": "ROE",
+      "region": "Britain comparator",
+      "period": "Modern guidance",
+      "locator": "Breeding",
+      "kind": "seasonal_window",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Mid-July to early August in leaflet; no fixed conception day."
+    },
+    {
+      "id": "R1-056",
+      "quantity": "Brown trout usual spawning window",
+      "unit": "calendar month",
+      "low": 10,
+      "typical": null,
+      "high": 12,
+      "source": "FISH",
+      "region": "British freshwater comparator",
+      "period": "Modern guidance",
+      "locator": "1.3, Table 1",
+      "kind": "seasonal_window",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Mid-October through December in this source; local windows vary."
+    },
+    {
+      "id": "R1-057",
+      "quantity": "Hazel first ripe-fruit recording window",
+      "unit": "calendar month",
+      "low": 8,
+      "typical": null,
+      "high": 10,
+      "source": "HAZEL",
+      "region": "UK observer network",
+      "period": "Records from 1999",
+      "locator": "Expected date range",
+      "kind": "seasonal_window",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Early August to mid-October; first observed event, not a whole crop season."
+    },
+    {
+      "id": "R1-058",
+      "quantity": "Clay minerals in brick-clay raw feed",
+      "unit": "percent",
+      "low": 20,
+      "typical": null,
+      "high": 80,
+      "source": "CLAY",
+      "region": "UK brick industry comparator",
+      "period": "2022",
+      "locator": "Extraction and processing, p.11",
+      "kind": "modern_comparator",
+      "confidence": {
+        "transcription": "high",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "Industrial material definition, not a probability of finding workable clay."
+    },
+    {
+      "id": "R1-059",
+      "quantity": "Medieval local daily rainfall/spell distribution",
+      "unit": "mm/day and spell days",
+      "low": null,
+      "typical": null,
+      "high": null,
+      "source": "GAP",
+      "region": "Chosen locality required",
+      "period": "Chosen historical period required",
+      "locator": "R1_HANDOFF.md",
+      "kind": "evidence_gap",
+      "confidence": {
+        "transcription": "not_applicable",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "No empirical value supplied; not zero."
+    },
+    {
+      "id": "R1-060",
+      "quantity": "Unmanaged woodland growth by age/site",
+      "unit": "m³/ha/year",
+      "low": null,
+      "typical": null,
+      "high": null,
+      "source": "GAP",
+      "region": "Chosen locality required",
+      "period": "Chosen historical period required",
+      "locator": "R1_HANDOFF.md",
+      "kind": "evidence_gap",
+      "confidence": {
+        "transcription": "not_applicable",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "No empirical value supplied; not zero."
+    },
+    {
+      "id": "R1-061",
+      "quantity": "Wildlife carrying capacity by species/habitat",
+      "unit": "animals/km²",
+      "low": null,
+      "typical": null,
+      "high": null,
+      "source": "GAP",
+      "region": "Chosen locality required",
+      "period": "Chosen historical period required",
+      "locator": "R1_HANDOFF.md",
+      "kind": "evidence_gap",
+      "confidence": {
+        "transcription": "not_applicable",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "No empirical value supplied; not zero."
+    },
+    {
+      "id": "R1-062",
+      "quantity": "Wildlife age-specific annual survival",
+      "unit": "fraction/year",
+      "low": null,
+      "typical": null,
+      "high": null,
+      "source": "GAP",
+      "region": "Chosen locality required",
+      "period": "Chosen historical period required",
+      "locator": "R1_HANDOFF.md",
+      "kind": "evidence_gap",
+      "confidence": {
+        "transcription": "not_applicable",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "No empirical value supplied; not zero."
+    },
+    {
+      "id": "R1-063",
+      "quantity": "Wild-food yield after wildlife consumption",
+      "unit": "kg/ha/year",
+      "low": null,
+      "typical": null,
+      "high": null,
+      "source": "GAP",
+      "region": "Chosen locality required",
+      "period": "Chosen historical period required",
+      "locator": "R1_HANDOFF.md",
+      "kind": "evidence_gap",
+      "confidence": {
+        "transcription": "not_applicable",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "No empirical value supplied; not zero."
+    },
+    {
+      "id": "R1-064",
+      "quantity": "Mineral accessible stock and occurrence probability",
+      "unit": "kg and probability",
+      "low": null,
+      "typical": null,
+      "high": null,
+      "source": "GAP",
+      "region": "Chosen locality required",
+      "period": "Chosen historical period required",
+      "locator": "R1_HANDOFF.md",
+      "kind": "evidence_gap",
+      "confidence": {
+        "transcription": "not_applicable",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "No empirical value supplied; not zero."
+    },
+    {
+      "id": "R1-065",
+      "quantity": "Northern French local land-cover proportions",
+      "unit": "fraction of area",
+      "low": null,
+      "typical": null,
+      "high": null,
+      "source": "GAP",
+      "region": "Chosen locality required",
+      "period": "Chosen historical period required",
+      "locator": "R1_HANDOFF.md",
+      "kind": "evidence_gap",
+      "confidence": {
+        "transcription": "not_applicable",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "No empirical value supplied; not zero."
+    },
+    {
+      "id": "R1-066",
+      "quantity": "Roman Italian local ecology/seasonality profile",
+      "unit": "setting-specific units",
+      "low": null,
+      "typical": null,
+      "high": null,
+      "source": "GAP",
+      "region": "Chosen locality required",
+      "period": "Chosen historical period required",
+      "locator": "R1_HANDOFF.md",
+      "kind": "evidence_gap",
+      "confidence": {
+        "transcription": "not_applicable",
+        "application_to_medieval_site": "unqualified"
+      },
+      "note": "No empirical value supplied; not zero."
+    }
+  ]
+}
