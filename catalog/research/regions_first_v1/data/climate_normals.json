@@ -1,0 +1,154 @@
+{
+  "schema_version": 1,
+  "status": "Unselected modern comparator",
+  "runtime_adoption": false,
+  "region": "UK aggregate; not a single English/French site",
+  "period": "1991–2020",
+  "uncertainty_distribution": null,
+  "months": [
+    {
+      "month": "jan",
+      "mean_daily_max_c": 6.66,
+      "mean_daily_min_c": 1.21,
+      "rainfall_mm": 121.48,
+      "air_frost_days": 11.32,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "feb",
+      "mean_daily_max_c": 7.16,
+      "mean_daily_min_c": 1.13,
+      "rainfall_mm": 96.15,
+      "air_frost_days": 10.69,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "mar",
+      "mean_daily_max_c": 9.22,
+      "mean_daily_min_c": 2.19,
+      "rainfall_mm": 85.06,
+      "air_frost_days": 7.84,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "apr",
+      "mean_daily_max_c": 12.03,
+      "mean_daily_min_c": 3.76,
+      "rainfall_mm": 71.71,
+      "air_frost_days": 4.03,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "may",
+      "mean_daily_max_c": 15.13,
+      "mean_daily_min_c": 6.26,
+      "rainfall_mm": 70.96,
+      "air_frost_days": 1.2,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "jun",
+      "mean_daily_max_c": 17.68,
+      "mean_daily_min_c": 9.08,
+      "rainfall_mm": 77.19,
+      "air_frost_days": 0.07,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "jul",
+      "mean_daily_max_c": 19.62,
+      "mean_daily_min_c": 11.02,
+      "rainfall_mm": 82.46,
+      "air_frost_days": 0,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "aug",
+      "mean_daily_max_c": 19.3,
+      "mean_daily_min_c": 10.97,
+      "rainfall_mm": 93.75,
+      "air_frost_days": 0.01,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "sep",
+      "mean_daily_max_c": 16.85,
+      "mean_daily_min_c": 9.05,
+      "rainfall_mm": 90.88,
+      "air_frost_days": 0.12,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "oct",
+      "mean_daily_max_c": 13.08,
+      "mean_daily_min_c": 6.42,
+      "rainfall_mm": 122.52,
+      "air_frost_days": 1.64,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "nov",
+      "mean_daily_max_c": 9.41,
+      "mean_daily_min_c": 3.56,
+      "rainfall_mm": 123.34,
+      "air_frost_days": 5.51,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    },
+    {
+      "month": "dec",
+      "mean_daily_max_c": 7.02,
+      "mean_daily_min_c": 1.42,
+      "rainfall_mm": 127.16,
+      "air_frost_days": 10.95,
+      "source": "MO",
+      "confidence": {
+        "transcription": "high",
+        "medieval_local_applicability": "low"
+      }
+    }
+  ]
+}

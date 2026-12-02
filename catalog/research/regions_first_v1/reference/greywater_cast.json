@@ -1,0 +1,379 @@
+{
+  "schema_version": 1,
+  "id": "greywater-reach-cast-1",
+  "status": "authored fictional cast for Greywater Reach (living-world model)",
+  "areas": {
+    "commons": {
+      "forage_g": 0,
+      "regrow_g_per_day": 0
+    },
+    "woods": {
+      "forage_g": 60000,
+      "regrow_g_per_day": 3000
+    },
+    "reedbed": {
+      "forage_g": 15000,
+      "regrow_g_per_day": 800
+    },
+    "fields": {
+      "forage_g": 20000,
+      "regrow_g_per_day": 1000
+    },
+    "clearing": {
+      "forage_g": 12000,
+      "regrow_g_per_day": 600
+    }
+  },
+  "households": {
+    "steward-home": {
+      "name": "Elin's household",
+      "home": "commons",
+      "stock": {
+        "barley": 90000,
+        "pulses": 20000,
+        "timber": 60000,
+        "axe": 1,
+        "sickle": 1,
+        "spade": 1,
+        "money": 960
+      }
+    },
+    "oren-home": {
+      "name": "Oren's household",
+      "home": "commons",
+      "stock": {
+        "barley": 70000,
+        "timber": 120000,
+        "axe": 2,
+        "spade": 1,
+        "knife": 2,
+        "money": 480
+      }
+    },
+    "mira-home": {
+      "name": "Mira's household",
+      "home": "commons",
+      "stock": {
+        "barley": 25000,
+        "forage": 4000,
+        "billhook": 1,
+        "sickle": 1,
+        "knife": 1,
+        "money": 60
+      }
+    },
+    "bram-home": {
+      "name": "Bram and Wenna's household",
+      "home": "commons",
+      "stock": {
+        "barley": 30000,
+        "thatch": 80000,
+        "sickle": 2,
+        "knife": 1,
+        "money": 240
+      }
+    }
+  },
+  "people": {
+    "elin": {
+      "name": "Elin",
+      "age": 46,
+      "sex": "f",
+      "job": "steward",
+      "need": "adult",
+      "traits": {
+        "generosity": 55,
+        "diligence": 70,
+        "caution": 65,
+        "sociability": 50,
+        "pride": 60
+      },
+      "household": "steward-home"
+    },
+    "tam": {
+      "name": "Tam",
+      "age": 17,
+      "sex": "m",
+      "job": "woodcutter",
+      "need": "adult_heavy",
+      "traits": {
+        "generosity": 60,
+        "diligence": 45,
+        "caution": 30,
+        "sociability": 70,
+        "pride": 40
+      },
+      "household": "steward-home"
+    },
+    "ada": {
+      "name": "Ada",
+      "age": 71,
+      "sex": "f",
+      "job": "elder",
+      "need": "elder",
+      "traits": {
+        "generosity": 75,
+        "diligence": 40,
+        "caution": 70,
+        "sociability": 60,
+        "pride": 30
+      },
+      "household": "steward-home"
+    },
+    "oren": {
+      "name": "Oren",
+      "age": 38,
+      "sex": "m",
+      "job": "woodcutter",
+      "need": "adult_heavy",
+      "traits": {
+        "generosity": 45,
+        "diligence": 75,
+        "caution": 55,
+        "sociability": 40,
+        "pride": 55
+      },
+      "household": "oren-home"
+    },
+    "sela": {
+      "name": "Sela",
+      "age": 35,
+      "sex": "f",
+      "job": "farmer",
+      "need": "adult",
+      "traits": {
+        "generosity": 60,
+        "diligence": 65,
+        "caution": 50,
+        "sociability": 65,
+        "pride": 35
+      },
+      "household": "oren-home"
+    },
+    "nell": {
+      "name": "Nell",
+      "age": 9,
+      "sex": "f",
+      "job": "child",
+      "need": "child",
+      "traits": {
+        "generosity": 70,
+        "diligence": 30,
+        "caution": 30,
+        "sociability": 80,
+        "pride": 20
+      },
+      "household": "oren-home"
+    },
+    "pip": {
+      "name": "Pip",
+      "age": 4,
+      "sex": "m",
+      "job": "child",
+      "need": "small_child",
+      "traits": {
+        "generosity": 50,
+        "diligence": 10,
+        "caution": 20,
+        "sociability": 70,
+        "pride": 10
+      },
+      "household": "oren-home"
+    },
+    "mira": {
+      "name": "Mira",
+      "age": 29,
+      "sex": "f",
+      "job": "forager",
+      "need": "adult",
+      "traits": {
+        "generosity": 65,
+        "diligence": 60,
+        "caution": 40,
+        "sociability": 55,
+        "pride": 50
+      },
+      "household": "mira-home"
+    },
+    "jory": {
+      "name": "Jory",
+      "age": 24,
+      "sex": "m",
+      "job": "hurdler",
+      "need": "adult_heavy",
+      "traits": {
+        "generosity": 40,
+        "diligence": 50,
+        "caution": 35,
+        "sociability": 60,
+        "pride": 65
+      },
+      "household": "mira-home"
+    },
+    "bram": {
+      "name": "Bram",
+      "age": 52,
+      "sex": "m",
+      "job": "thatcher",
+      "need": "adult",
+      "traits": {
+        "generosity": 30,
+        "diligence": 60,
+        "caution": 75,
+        "sociability": 30,
+        "pride": 70
+      },
+      "household": "bram-home"
+    },
+    "wenna": {
+      "name": "Wenna",
+      "age": 50,
+      "sex": "f",
+      "job": "farmer",
+      "need": "adult",
+      "traits": {
+        "generosity": 70,
+        "diligence": 55,
+        "caution": 60,
+        "sociability": 60,
+        "pride": 40
+      },
+      "household": "bram-home"
+    }
+  },
+  "kin": [
+    [
+      "elin",
+      "tam",
+      "parent"
+    ],
+    [
+      "ada",
+      "elin",
+      "parent"
+    ],
+    [
+      "oren",
+      "sela",
+      "spouse"
+    ],
+    [
+      "oren",
+      "nell",
+      "parent"
+    ],
+    [
+      "sela",
+      "nell",
+      "parent"
+    ],
+    [
+      "oren",
+      "pip",
+      "parent"
+    ],
+    [
+      "sela",
+      "pip",
+      "parent"
+    ],
+    [
+      "nell",
+      "pip",
+      "sibling"
+    ],
+    [
+      "mira",
+      "jory",
+      "sibling"
+    ],
+    [
+      "bram",
+      "wenna",
+      "spouse"
+    ]
+  ],
+  "affinity": [
+    [
+      "elin",
+      "oren",
+      40
+    ],
+    [
+      "sela",
+      "mira",
+      60
+    ],
+    [
+      "tam",
+      "jory",
+      50
+    ],
+    [
+      "wenna",
+      "ada",
+      55
+    ],
+    [
+      "bram",
+      "elin",
+      -10
+    ],
+    [
+      "jory",
+      "bram",
+      -20
+    ],
+    [
+      "mira",
+      "wenna",
+      35
+    ],
+    [
+      "oren",
+      "bram",
+      15
+    ]
+  ],
+  "fields": {
+    "oren-home": [
+      {
+        "area_m2": 800,
+        "crop": "barley",
+        "sown_day": -18
+      },
+      {
+        "area_m2": 600,
+        "crop": "barley",
+        "sown_day": -5
+      }
+    ],
+    "steward-home": [
+      {
+        "area_m2": 600,
+        "crop": "barley",
+        "sown_day": -25
+      },
+      {
+        "area_m2": 400,
+        "crop": "pulses",
+        "sown_day": -10
+      }
+    ],
+    "mira-home": [
+      {
+        "area_m2": 300,
+        "crop": "barley",
+        "sown_day": -12
+      }
+    ],
+    "bram-home": [
+      {
+        "area_m2": 400,
+        "crop": "barley",
+        "sown_day": -22
+      }
+    ]
+  },
+  "currency": "medieval_english"
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "status": "Proposed research/content; not adopted",
+  "runtime_adoption": false,
+  "task_source": "NEEDS_LIST_REGIONS_FIRST.md supplied by Ian as steering during the authorized continuation",
+  "task_source_published": false,
+  "catalog_base": "aa0f1a4345cf5cfe2c3581402f2c078f2b8f763f",
+  "engine_reference": {
+    "repository": "KingSav3ge/Fulcrum-Engine",
+    "commit": "638e0ae2e7117b486b52c82133cd886ec19f828f",
+    "representation": "Semantic JSON snapshots; original Git blobs remain authoritative",
+    "files": [
+      {
+        "path": "FulcrumEngine/data/abilities.json",
+        "git_blob_sha": "381f0388482e5ad250ba370c1fdacd9b02ef02d4",
+        "snapshot": "reference/abilities.json",
+        "snapshot_sha256": "a5e8c5ffcaa2b36915cfd62955336554326c47a25d72888243357fdc6c411aa6",
+        "canonical_json_sha256": "ae844e8f8c72bb9e86f128abd2be201c919fc22287d2c7085ba236ccc0456d2c"
+      },
+      {
+        "path": "FulcrumEngine/data/greywater_cast.json",
+        "git_blob_sha": "4cbd198b0ee5cd5a7748efac5eba599e938ff34a",
+        "snapshot": "reference/greywater_cast.json",
+        "snapshot_sha256": "dcf6a38a97ee07b5f8b4cfc127b56902fe00957fe9cdd4a03b46e41ec0d6ef2b",
+        "canonical_json_sha256": "11fd0a0f6e10de046bb91833c28ae42eedf14ca2b8ae896d78eb8ecae91f21a7"
+      },
+      {
+        "path": "FulcrumEngine/data/jobs.json",
+        "git_blob_sha": "8a8ed5ff774892b423c08e54a82da8d3d0860ef2",
+        "snapshot": "reference/jobs.json",
+        "snapshot_sha256": "8cceee21f4e42a895666d04c8dbc3650315db03f7d35c57297ce5cea2772cf93",
+        "canonical_json_sha256": "bf7bc425ea4aedda2801c39bcb101d41def2c2c9fa88bab3c039e6d5049493c6"
+      }
+    ]
+  },
+  "prior_delivery": {
+    "commit": "3cc9a511ca20730f2d8f69190db419860d7b37c7",
+    "pr": 17,
+    "state_at_inspection": "Open draft; unchanged by this branch"
+  },
+  "publication": {
+    "repository": "KingSav3ge/WorldWard-Catalog",
+    "branch": "arise/needs-regions-first-v1",
+    "new_pull_request": false,
+    "joined_release": false
+  },
+  "scope": {
+    "immediate": [
+      "G1.17 and physical/ecological evidence for R1",
+      "G2.4 conditional descriptions",
+      "G3.3 existing option handoff"
+    ],
+    "deferred": [
+      "G3.1 general threshold changes",
+      "G3.4 general balance target selection",
+      "R2 capacities/U7 until Claude's region results",
+      "Settlement population/trade until their region stages"
+    ]
+  }
+}

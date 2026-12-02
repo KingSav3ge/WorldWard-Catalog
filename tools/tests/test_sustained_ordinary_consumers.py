@@ -15,6 +15,7 @@ import unittest
 from urllib.error import HTTPError
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
+from _layout import component_dir  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 FIXTURE = ROOT / 'catalog/evaluation/sustained_ordinary_v1'
@@ -34,8 +35,9 @@ from pathlib import Path
 import socket
 import sys
 from unittest.mock import patch
-from _layout import component_dir  # noqa: E402
 app, engine, catalog, folder, ready = map(Path, sys.argv[1:])
+sys.path.insert(0, str(catalog / 'tools/tests'))
+from _layout import component_dir
 os.environ['IRGS_ENGINE_ROOT'] = str(component_dir(engine, 'FulcrumEngine'))
 os.environ['IRGS_CATALOG_ROOT'] = str(component_dir(catalog, 'catalog'))
 sys.path[:0] = [str(component_dir(app, 'WorldWard')), str(component_dir(engine, 'FulcrumEngine') / 'runtime')]

@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "status": "Original conditional prose; no world mutation",
+  "runtime_adoption": false,
+  "passages": [
+    {
+      "id": "R1-H01",
+      "cover": "open_ground",
+      "variant": "ordinary",
+      "text": "Vegetation opens onto a stretch of lower ground. The rise beyond it is visible from here.",
+      "conditions": [
+        "open ground and the rise are both visible",
+        "no cultivation status is inferred"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H02",
+      "cover": "open_ground",
+      "variant": "after_rain",
+      "text": "Water lies in the shallow hollows between the plants. Small patches of bare earth show at their edges.",
+      "conditions": [
+        "standing water, hollows and exposed soil were actually observed"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H03",
+      "cover": "grassland",
+      "variant": "ordinary",
+      "text": "Grasses cover the slope, with scattered taller stems moving above the rest.",
+      "conditions": [
+        "grassy slope and moving stems are visible",
+        "wind or movement is present"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H04",
+      "cover": "grassland",
+      "variant": "dry_cover",
+      "text": "Pale stems stand among the green cover. Some lower patches have browned.",
+      "conditions": [
+        "the stated mixed color and browning are visible",
+        "no drought diagnosis or grazing yield is inferred"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H05",
+      "cover": "woodland",
+      "variant": "ordinary",
+      "text": "Tree trunks break up the view ahead. Fallen leaves cover much of the ground between them.",
+      "conditions": [
+        "trunks and leaf litter are visible",
+        "suitable leafy ground cover exists"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H06",
+      "cover": "woodland",
+      "variant": "new_growth",
+      "text": "Fresh shoots rise among the older stems. Gaps remain where there is little young growth.",
+      "conditions": [
+        "new shoots and regeneration gaps are visible",
+        "no growth rate or timber volume is revealed"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H07",
+      "cover": "heath_moor",
+      "variant": "ordinary",
+      "text": "Low woody plants spread between patches of shorter vegetation. The ground remains open above them.",
+      "conditions": [
+        "the stated low woody and open cover is visible"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H08",
+      "cover": "heath_moor",
+      "variant": "flowering",
+      "text": "Small flowers show across parts of the low cover. Other patches have none.",
+      "conditions": [
+        "flowers and non-flowering patches are visible",
+        "a calendar month alone is insufficient"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H09",
+      "cover": "marsh",
+      "variant": "ordinary",
+      "text": "Upright wetland plants cluster around patches of standing water.",
+      "conditions": [
+        "wetland stems and water patches are visible",
+        "no safe crossing or potable water is implied"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H10",
+      "cover": "marsh",
+      "variant": "lower_water",
+      "text": "Dark marks remain on the stems above the present water surface. More of the margins is exposed.",
+      "conditions": [
+        "stem marks, current water and exposed margins are visible",
+        "the passage does not identify the cause or make a route passable"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H11",
+      "cover": "bog",
+      "variant": "ordinary",
+      "text": "Shallow pools lie among uneven mats of low vegetation.",
+      "conditions": [
+        "pools and the vegetation pattern are visible",
+        "peat depth and fuel quality remain unknown"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H12",
+      "cover": "bog",
+      "variant": "exposed_surface",
+      "text": "The water has drawn back from some pool edges, leaving a dark strip of exposed surface.",
+      "conditions": [
+        "a lower waterline and exposed strips are established by observation",
+        "no fuel reserve or long-term drying rate is revealed"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H13",
+      "cover": "water",
+      "variant": "ordinary",
+      "text": "The water surface and the near bank are visible. Plants reach out over parts of the margin.",
+      "conditions": [
+        "surface, near bank and marginal plants are visible",
+        "no fish, depth or ownership is invented"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H14",
+      "cover": "water",
+      "variant": "strong_flow",
+      "text": "Water moves quickly past the bank. Small pieces of loose vegetation travel with it.",
+      "conditions": [
+        "the current and drifting vegetation are visible",
+        "no crossing outcome is supplied"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H15",
+      "cover": "rock",
+      "variant": "ordinary",
+      "text": "A broken face of rock stands above a scatter of smaller fragments.",
+      "conditions": [
+        "rock face and fragments are visible",
+        "no mineral identification or workable reserve is inferred"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    },
+    {
+      "id": "R1-H16",
+      "cover": "rock",
+      "variant": "wet_face",
+      "text": "Water darkens parts of the rock face and gathers in narrow seams.",
+      "conditions": [
+        "wet rock and water-filled seams are visible",
+        "no spring flow, purity or underground deposit is inferred"
+      ],
+      "effects": [],
+      "grants_access": false,
+      "sets_private_knowledge": false,
+      "missing_support": [
+        "Engine-provided actor-scoped terrain/observation facts",
+        "Reviewed passage selection and App presentation"
+      ],
+      "source": "AUTHOR",
+      "status": "Proposed; inactive"
+    }
+  ]
+}
